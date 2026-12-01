@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Car Price Prediction using Machine Learning">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050A1F"/>
+      <stop offset="52%" stop-color="#111A45"/>
+      <stop offset="100%" stop-color="#241A55"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="84%" cy="24%" r="70%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M52 0 H0 V52" fill="none" stroke="#A78BFA" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="titleClip"><rect x="56" y="190" width="760" height="370" rx="8"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#halo)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="64" y="54" width="350" height="40" rx="20" fill="#070B25" fill-opacity="0.78" stroke="#818CF8" stroke-opacity="0.55"/>
+    <text x="88" y="81" fill="#E0E7FF" font-size="18" font-weight="700" letter-spacing="1.4">IEEE PROJECTS MADURAI • 2028</text>
+    <text x="72" y="132" fill="#818CF8" font-size="20" font-weight="700" letter-spacing="1.1">MACHINE LEARNING · MACHINE</text>
+
+    <rect x="960" y="54" width="256" height="40" rx="20" fill="#070B25" fill-opacity="0.78" stroke="#22D3EE" stroke-opacity="0.45"/>
+    <text x="1088" y="81" text-anchor="middle" fill="#DBEAFE" font-size="19" font-weight="700" letter-spacing="1">IEEE_CSE_72</text>
+
+    <rect x="64" y="204" width="5" height="330" rx="3" fill="#818CF8"/>
+    <g clip-path="url(#titleClip)">
+      <text font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="url(#title)"><tspan x="72" y="290">Car Price Prediction using</tspan><tspan x="72" y="344">Machine Learning</tspan></text>
+    </g>
+
+    
+    <rect x="850" y="168" width="372" height="382" rx="28" fill="#0A0D2B" fill-opacity="0.72" stroke="#818CF8" stroke-opacity="0.38" stroke-width="2"/>
+    <circle cx="1035" cy="360" r="142" fill="#22D3EE" fill-opacity="0.08"/>
+  
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="955" cy="285" r="13" fill="#818CF8"/><circle cx="955" cy="415" r="13" fill="#22D3EE"/>
+        <circle cx="1105" cy="260" r="13" fill="#22D3EE"/><circle cx="1105" cy="360" r="13" fill="#818CF8"/><circle cx="1105" cy="460" r="13" fill="#22D3EE"/>
+        <circle cx="1030" cy="360" r="18" fill="#15153F" stroke="#818CF8" stroke-width="4"/>
+        <path d="M968 285 L1015 348 M968 415 L1015 372 M1045 352 L1092 265 M1045 368 L1092 455" stroke="#22D3EE" stroke-width="3" opacity="0.8"/>
+        <path d="M920 485 C970 455 1000 470 1040 430 C1080 390 1110 410 1150 375" fill="none" stroke="#818CF8" stroke-width="4"/>
+      </g>
+
+    <rect x="48" y="612" width="1184" height="66" rx="18" fill="#070B25" fill-opacity="0.82" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <text x="72" y="654" fill="#E0E7FF" font-size="19">TECHNOLOGIES · Python, Machine Learning, Flask, React, MySQL</text>
+    <text x="1208" y="654" text-anchor="end" fill="#22D3EE" font-size="17" font-weight="700">FINAL YEAR PROJECT</text>
+  </g>
+</svg>

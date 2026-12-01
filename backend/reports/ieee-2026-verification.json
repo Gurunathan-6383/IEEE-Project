@@ -1,0 +1,94 @@
+{
+  "checked_at": "2026-11-27T10:56:55.368Z",
+  "database": "ieee_projects_madurai_new",
+  "checks": {
+    "totals": {
+      "total": 497,
+      "active": "70",
+      "archived": "427",
+      "coded": 70,
+      "unique_codes": 70
+    },
+    "departments": [
+      {
+        "id": 1,
+        "name": "CSE / IT",
+        "slug": "cse-it",
+        "active": 20
+      },
+      {
+        "id": 3,
+        "name": "ECE",
+        "slug": "ece",
+        "active": 10
+      },
+      {
+        "id": 4,
+        "name": "EEE",
+        "slug": "eee",
+        "active": 10
+      },
+      {
+        "id": 5,
+        "name": "Mechanical",
+        "slug": "mechanical",
+        "active": 10
+      },
+      {
+        "id": 6,
+        "name": "Civil",
+        "slug": "civil",
+        "active": 10
+      },
+      {
+        "id": 8,
+        "name": "Cybersecurity",
+        "slug": "cyber-security",
+        "active": 10
+      }
+    ],
+    "active_project_count": 70,
+    "counters": [
+      {
+        "prefix": "IEEE_CIVIL",
+        "next_value": 11
+      },
+      {
+        "prefix": "IEEE_CSE",
+        "next_value": 21
+      },
+      {
+        "prefix": "IEEE_CYBER",
+        "next_value": 11
+      },
+      {
+        "prefix": "IEEE_ECE",
+        "next_value": 11
+      },
+      {
+        "prefix": "IEEE_EEE",
+        "next_value": 12
+      },
+      {
+        "prefix": "IEEE_MECH",
+        "next_value": 11
+      }
+    ],
+    "project_image_rows": 87,
+    "image_rows_for_new_projects": 70,
+    "preserved": {
+      "orders": 1,
+      "order_items": 1,
+      "students": 1,
+      "legacy_project": {
+        "id": 1,
+        "title": "AI Powered Crop Disease Detection",
+        "status": 0,
+        "archived_at": "2026-11-27T10:44:53.000Z"
+      }
+    },
+    "missing_image_files": []
+  },
+  "failures": [],
+  "status": "passed"
+}

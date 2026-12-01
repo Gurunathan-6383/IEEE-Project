@@ -1,0 +1,787 @@
+{
+  "startedAt": "2026-11-30T05:59:28.998Z",
+  "created": [
+    {
+      "code": "AS_CS_01",
+      "title": "Smart Campus Navigation System Using Web and Mobile Technologies",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_02",
+      "title": "AI-Based Student Attendance Management Using Face Recognition",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_03",
+      "title": "Online Code Plagiarism Detection System for Programming Assignments",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_04",
+      "title": "Cloud-Based File Storage and Secure Sharing Platform",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_05",
+      "title": "Intelligent Chatbot for College Admission and Student Support",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_06",
+      "title": "Real-Time Collaborative Code Editor with Version Control",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_07",
+      "title": "Cybersecurity Awareness Training Platform with Phishing Simulation",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_08",
+      "title": "Personalized E-Learning Recommendation System Using Machine Learning",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_09",
+      "title": "Blockchain-Based Academic Certificate Verification System",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_CS_10",
+      "title": "IoT-Enabled Smart Library Management and Book Tracking System",
+      "deptId": 10,
+      "domain": "Computer Science"
+    },
+    {
+      "code": "AS_IT_01",
+      "title": "IT Asset Management System with QR Code Tracking",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_02",
+      "title": "Network Intrusion Detection Dashboard Using Machine Learning",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_03",
+      "title": "Cloud Helpdesk Ticketing System with SLA Monitoring",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_04",
+      "title": "Secure Employee Onboarding and Access Management Portal",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_05",
+      "title": "IT Infrastructure Monitoring System with Alert Notifications",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_06",
+      "title": "Data Backup and Disaster Recovery Management Platform",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_07",
+      "title": "Web-Based Vulnerability Assessment Reporting Tool",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_08",
+      "title": "Automated Software License Compliance Management System",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_09",
+      "title": "Service Request Automation Using Workflow Management",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_IT_10",
+      "title": "Remote Device Management System for Educational Institutions",
+      "deptId": 31,
+      "domain": "Information Technology"
+    },
+    {
+      "code": "AS_BCA_01",
+      "title": "Online Job Portal with Resume Parsing and Skill Matching",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_02",
+      "title": "Expense Tracker and Personal Finance Management Application",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_03",
+      "title": "Inventory and Billing Management System for Small Businesses",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_04",
+      "title": "Online Examination System with Automated Evaluation",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_05",
+      "title": "Hospital Appointment Booking and Patient Record System",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_06",
+      "title": "Event Management System with Online Registration and Payments",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_07",
+      "title": "Food Ordering and Delivery Management Web Application",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_08",
+      "title": "Student Project Management and Progress Tracking Portal",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_09",
+      "title": "Online Voting System for College Elections",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_BCA_10",
+      "title": "Customer Relationship Management System for Service Businesses",
+      "deptId": 11,
+      "domain": "Computer Applications (BCA / MCA)"
+    },
+    {
+      "code": "AS_AI_01",
+      "title": "AI-Powered Resume Screening and Candidate Ranking System",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_02",
+      "title": "Intelligent Fake News Detection Using Natural Language Processing",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_03",
+      "title": "AI-Based Crop Disease Detection from Leaf Images",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_04",
+      "title": "Voice-Enabled Virtual Assistant for Student Services",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_05",
+      "title": "Predictive Student Performance Analysis Using Machine Learning",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_06",
+      "title": "AI Chatbot for Mental Health Support and Resource Guidance",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_07",
+      "title": "Image Caption Generation Using Deep Learning",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_08",
+      "title": "AI-Based Traffic Sign Recognition for Driver Assistance",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_09",
+      "title": "Sentiment Analysis System for Product Reviews",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_AI_10",
+      "title": "AI-Powered Document Summarization and Keyword Extraction Tool",
+      "deptId": 32,
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "code": "AS_DS_01",
+      "title": "Sales Forecasting Dashboard Using Time Series Analysis",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_02",
+      "title": "Customer Churn Prediction System for Subscription Services",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_03",
+      "title": "Social Media Trend Analysis and Visualization Platform",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_04",
+      "title": "Crime Data Analysis and Hotspot Prediction System",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_05",
+      "title": "Healthcare Data Analytics for Disease Risk Prediction",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_06",
+      "title": "Movie Recommendation System Using Collaborative Filtering",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_07",
+      "title": "Air Quality Analysis and Prediction Dashboard",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_08",
+      "title": "Financial Fraud Detection Using Anomaly Detection Techniques",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_09",
+      "title": "Student Dropout Prediction Using Educational Data Mining",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_DS_10",
+      "title": "E-Commerce Product Demand Forecasting System",
+      "deptId": 13,
+      "domain": "Data Science"
+    },
+    {
+      "code": "AS_CF_01",
+      "title": "Personal Budget Planning and Expense Analytics System",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_02",
+      "title": "GST Billing and Invoice Management Software for Small Businesses",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_03",
+      "title": "Stock Market Trend Analysis and Portfolio Tracking Application",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_04",
+      "title": "Digital Payment Expense Monitoring and Fraud Alert System",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_05",
+      "title": "Small Business Accounting and Profit Analysis Platform",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_06",
+      "title": "Loan Eligibility Prediction and Financial Advisory System",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_07",
+      "title": "E-Commerce Sales and Revenue Analytics Dashboard",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_08",
+      "title": "Cryptocurrency Price Tracking and Risk Analysis Tool",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_09",
+      "title": "Supplier Payment and Accounts Payable Management System",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_CF_10",
+      "title": "Financial Literacy Learning Platform with Interactive Simulations",
+      "deptId": 15,
+      "domain": "Commerce & Finance"
+    },
+    {
+      "code": "AS_BA_01",
+      "title": "Employee Performance Evaluation and HR Analytics System",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_02",
+      "title": "Customer Feedback Analysis and Business Improvement Dashboard",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_03",
+      "title": "Project Task Management and Team Collaboration Platform",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_04",
+      "title": "Supply Chain Inventory Optimization System",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_05",
+      "title": "Digital Marketing Campaign Performance Analytics Tool",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_06",
+      "title": "Business Process Workflow Automation System",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_07",
+      "title": "CRM-Based Lead Management and Sales Tracking Platform",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_08",
+      "title": "Employee Leave and Attendance Management System",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_09",
+      "title": "Startup Business Plan Evaluation and Risk Assessment Tool",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_BA_10",
+      "title": "Customer Segmentation System for Targeted Marketing",
+      "deptId": 33,
+      "domain": "Business Administration / Management"
+    },
+    {
+      "code": "AS_MATH_01",
+      "title": "Mathematical Modeling and Simulation of Population Growth",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_02",
+      "title": "Numerical Methods Visualization Tool for Engineering Problems",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_03",
+      "title": "Graph Theory Based Route Optimization System",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_04",
+      "title": "Statistical Probability Simulator for Educational Learning",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_05",
+      "title": "Linear Algebra Learning Platform with Interactive Visualizations",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_06",
+      "title": "Cryptography Algorithms Demonstration and Analysis Tool",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_07",
+      "title": "Optimization Model for Transportation Cost Minimization",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_08",
+      "title": "Mathematical Quiz and Adaptive Learning Assessment System",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_09",
+      "title": "Differential Equation Solver with Step-by-Step Visualization",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_MATH_10",
+      "title": "Operations Research Model for Resource Allocation",
+      "deptId": 16,
+      "domain": "Mathematics"
+    },
+    {
+      "code": "AS_STAT_01",
+      "title": "Survey Data Analysis and Visualization Dashboard",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_02",
+      "title": "Statistical Quality Control Monitoring System",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_03",
+      "title": "Predictive Analytics System Using Regression Models",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_04",
+      "title": "Public Health Data Statistical Analysis Platform",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_05",
+      "title": "Sports Performance Analysis Using Statistical Methods",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_06",
+      "title": "Customer Satisfaction Survey Analysis Tool",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_07",
+      "title": "Time Series Forecasting for Business Demand Planning",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_08",
+      "title": "Statistical Sampling and Hypothesis Testing Learning Tool",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_09",
+      "title": "Election Data Analysis and Prediction Dashboard",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_STAT_10",
+      "title": "Agricultural Yield Analysis Using Statistical Modeling",
+      "deptId": 34,
+      "domain": "Statistics"
+    },
+    {
+      "code": "AS_PHY_01",
+      "title": "Virtual Physics Laboratory Simulation Platform",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_02",
+      "title": "Solar Energy Output Prediction Using Environmental Data",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_03",
+      "title": "Optics Experiment Simulation and Visualization Tool",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_04",
+      "title": "IoT-Based Weather Monitoring and Physics Data Logger",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_05",
+      "title": "Projectile Motion Simulation and Learning Application",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_06",
+      "title": "Electric Circuit Analysis and Simulation Tool",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_07",
+      "title": "Smart Energy Consumption Monitoring Using Physics Sensors",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_08",
+      "title": "Acoustic Noise Level Monitoring and Analysis System",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_09",
+      "title": "Quantum Concepts Learning Visualization Platform",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_PHY_10",
+      "title": "Physics Formula Calculator and Experiment Assistant",
+      "deptId": 17,
+      "domain": "Physics"
+    },
+    {
+      "code": "AS_CHEM_01",
+      "title": "Chemical Inventory and Laboratory Safety Management System",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_02",
+      "title": "Virtual Chemistry Lab Experiment Simulation Platform",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_03",
+      "title": "Water Quality Analysis and Chemical Parameter Monitoring System",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_04",
+      "title": "Molecular Structure Visualization and Learning Tool",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_05",
+      "title": "Chemical Reaction Rate Prediction Using Data Analysis",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_06",
+      "title": "Pharmaceutical Compound Data Management System",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_07",
+      "title": "Smart Lab Equipment Tracking and Maintenance System",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_08",
+      "title": "Environmental Pollution Chemical Analysis Dashboard",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_09",
+      "title": "Periodic Table Learning and Compound Explorer Application",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_CHEM_10",
+      "title": "Chemical Waste Management and Compliance Tracking System",
+      "deptId": 18,
+      "domain": "Chemistry"
+    },
+    {
+      "code": "AS_ECO_01",
+      "title": "Inflation Trend Analysis and Visualization Dashboard",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_02",
+      "title": "GDP and Economic Indicator Forecasting System",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_03",
+      "title": "Household Expense Impact Analysis Tool",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_04",
+      "title": "Agricultural Market Price Prediction System",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_05",
+      "title": "Unemployment Data Analysis and Policy Insight Platform",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_06",
+      "title": "Microfinance Loan Impact Assessment System",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_07",
+      "title": "Stock and Commodity Market Correlation Analysis Tool",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_08",
+      "title": "Public Budget Allocation Analysis Dashboard",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_09",
+      "title": "E-Commerce Pricing and Demand Elasticity Analysis System",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ECO_10",
+      "title": "Economic Survey Data Collection and Analysis Platform",
+      "deptId": 35,
+      "domain": "Economics"
+    },
+    {
+      "code": "AS_ENG_01",
+      "title": "AI-Based Grammar Correction and Writing Assistant",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_02",
+      "title": "English Vocabulary Learning Platform with Adaptive Quizzes",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_03",
+      "title": "Speech-to-Text Language Practice and Pronunciation Tool",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_04",
+      "title": "Automated Essay Scoring and Feedback System",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_05",
+      "title": "Digital Language Lab Management System",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_06",
+      "title": "Plagiarism Detection Tool for Academic Writing",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_07",
+      "title": "Reading Comprehension Assessment Platform",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_08",
+      "title": "Multilingual Translation and Language Learning Assistant",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_09",
+      "title": "Literature Analysis and Text Visualization Tool",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    },
+    {
+      "code": "AS_ENG_10",
+      "title": "Online English Communication Skill Assessment System",
+      "deptId": 36,
+      "domain": "English / Language Studies"
+    }
+  ],
+  "skipped": [],
+  "finishedAt": "2026-11-30T05:59:29.302Z"
+}

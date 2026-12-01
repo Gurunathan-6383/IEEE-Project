@@ -1,0 +1,312 @@
+﻿{
+  "totalProjects": 427,
+  "summary": {
+    "legacyBscCs": 84,
+    "removedDomain": 96,
+    "legacyBscIt": 48,
+    "legacyEngineering": 48,
+    "legacyArtsAiStudent": 48
+  },
+  "samples": [
+    {
+      "id": 15,
+      "column": "short_description",
+      "pattern": "legacyBscCs",
+      "department": "B.Sc Computer Science / IT",
+      "domain": "Data Science",
+      "title": "Student Performance Predictor",
+      "match": "B.Sc Computer Science",
+      "value": "Student Performance Predictor applies exploratory data analysis with predictive dashboards to student performance, placements, library use and weather records using historical and real-time records, helping B.Sc Computer Science students de"
+    },
+    {
+      "id": 15,
+      "column": "description",
+      "pattern": "legacyBscCs",
+      "department": "B.Sc Computer Science / IT",
+      "domain": "Data Science",
+      "title": "Student Performance Predictor",
+      "match": "B.Sc Computer Science",
+      "value": "Student Performance Predictor is a final year IEEE project built for the B.Sc Computer Science stream. The system focuses on student performance, placements, library use and weather records and uses exploratory data analysis with predictive"
+    },
+    {
+      "id": 15,
+      "column": "applications",
+      "pattern": "legacyBscCs",
+      "department": "B.Sc Computer Science / IT",
+      "domain": "Data Science",
+      "title": "Student Performance Predictor",
+      "match": "B.Sc Computer Science",
+      "value": "ΓÇó student performance, placements, library use and weather records\nΓÇó B.Sc Computer Science final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development"
+    },
+    {
+      "id": 28,
+      "column": "abstract",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "NLP",
+      "title": "AI-Based Crop Advisory Chatbot",
+      "match": "General Projects",
+      "value": "This project presents AI-Based Crop Advisory Chatbot, a practical solution for crop advisory, digital libraries, transport kiosks and solar plants in the General Projects domain. Existing processes depend on manual recording and delayed ana"
+    },
+    {
+      "id": 28,
+      "column": "system_architecture",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "NLP",
+      "title": "AI-Based Crop Advisory Chatbot",
+      "match": "General Projects",
+      "value": "Architecture workflow:\n\n1. User or sensor input is captured through the front-end interface.\n2. The data validation layer checks format, duplicates and access permissions.\n3. The General Projects processing module applies practical full-sta"
+    },
+    {
+      "id": 28,
+      "column": "modules",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "NLP",
+      "title": "AI-Based Crop Advisory Chatbot",
+      "match": "General Projects",
+      "value": "ΓÇó User Registration and Authentication Module\nΓÇó Data Input / Collection Module\nΓÇó General Projects Processing Module\nΓÇó practical full-stack prototyping with meaningful analytics Analysis Module\nΓÇó Dashboard and Report Generation Module\nΓÇó Admi"
+    },
+    {
+      "id": 28,
+      "column": "technologies_detail",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "NLP",
+      "title": "AI-Based Crop Advisory Chatbot",
+      "match": "general projects",
+      "value": "ΓÇó Python: used for building, processing and presenting the general projects workflow\nΓÇó Rasa: used for building, processing and presenting the general projects workflow\nΓÇó Flask: used for building, processing and presenting the general projec"
+    },
+    {
+      "id": 29,
+      "column": "abstract",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Digital Library Search Portal",
+      "match": "General Projects",
+      "value": "This project presents Digital Library Search Portal, a practical solution for crop advisory, digital libraries, transport kiosks and solar plants in the General Projects domain. Existing processes depend on manual recording and delayed anal"
+    },
+    {
+      "id": 29,
+      "column": "system_architecture",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Digital Library Search Portal",
+      "match": "General Projects",
+      "value": "Architecture workflow:\n\n1. User or sensor input is captured through the front-end interface.\n2. The data validation layer checks format, duplicates and access permissions.\n3. The General Projects processing module applies practical full-sta"
+    },
+    {
+      "id": 29,
+      "column": "modules",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Digital Library Search Portal",
+      "match": "General Projects",
+      "value": "ΓÇó User Registration and Authentication Module\nΓÇó Data Input / Collection Module\nΓÇó General Projects Processing Module\nΓÇó practical full-stack prototyping with meaningful analytics Analysis Module\nΓÇó Dashboard and Report Generation Module\nΓÇó Admi"
+    },
+    {
+      "id": 29,
+      "column": "technologies_detail",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Digital Library Search Portal",
+      "match": "general projects",
+      "value": "ΓÇó React: used for building, processing and presenting the general projects workflow\nΓÇó Node.js: used for building, processing and presenting the general projects workflow\nΓÇó Elasticsearch: used for building, processing and presenting the gene"
+    },
+    {
+      "id": 30,
+      "column": "abstract",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Smart Public Transport Information Kiosk",
+      "match": "General Projects",
+      "value": "This project presents Smart Public Transport Information Kiosk, a practical solution for crop advisory, digital libraries, transport kiosks and solar plants in the General Projects domain. Existing processes depend on manual recording and d"
+    },
+    {
+      "id": 30,
+      "column": "system_architecture",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Smart Public Transport Information Kiosk",
+      "match": "General Projects",
+      "value": "Architecture workflow:\n\n1. User or sensor input is captured through the front-end interface.\n2. The data validation layer checks format, duplicates and access permissions.\n3. The General Projects processing module applies practical full-sta"
+    },
+    {
+      "id": 30,
+      "column": "modules",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Smart Public Transport Information Kiosk",
+      "match": "General Projects",
+      "value": "ΓÇó User Registration and Authentication Module\nΓÇó Data Input / Collection Module\nΓÇó General Projects Processing Module\nΓÇó practical full-stack prototyping with meaningful analytics Analysis Module\nΓÇó Dashboard and Report Generation Module\nΓÇó Admi"
+    },
+    {
+      "id": 30,
+      "column": "technologies_detail",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Smart Public Transport Information Kiosk",
+      "match": "general projects",
+      "value": "ΓÇó React: used for building, processing and presenting the general projects workflow\nΓÇó Node.js: used for building, processing and presenting the general projects workflow\nΓÇó MySQL: used for building, processing and presenting the general proj"
+    },
+    {
+      "id": 31,
+      "column": "abstract",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "IoT",
+      "title": "Solar Plant Performance Dashboard",
+      "match": "General Projects",
+      "value": "This project presents Solar Plant Performance Dashboard, a practical solution for crop advisory, digital libraries, transport kiosks and solar plants in the General Projects domain. Existing processes depend on manual recording and delayed "
+    },
+    {
+      "id": 31,
+      "column": "system_architecture",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "IoT",
+      "title": "Solar Plant Performance Dashboard",
+      "match": "General Projects",
+      "value": "Architecture workflow:\n\n1. User or sensor input is captured through the front-end interface.\n2. The data validation layer checks format, duplicates and access permissions.\n3. The General Projects processing module applies practical full-sta"
+    },
+    {
+      "id": 31,
+      "column": "modules",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "IoT",
+      "title": "Solar Plant Performance Dashboard",
+      "match": "General Projects",
+      "value": "ΓÇó User Registration and Authentication Module\nΓÇó Data Input / Collection Module\nΓÇó General Projects Processing Module\nΓÇó practical full-stack prototyping with meaningful analytics Analysis Module\nΓÇó Dashboard and Report Generation Module\nΓÇó Admi"
+    },
+    {
+      "id": 31,
+      "column": "technologies_detail",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "IoT",
+      "title": "Solar Plant Performance Dashboard",
+      "match": "general projects",
+      "value": "ΓÇó React: used for building, processing and presenting the general projects workflow\nΓÇó Node.js: used for building, processing and presenting the general projects workflow\nΓÇó InfluxDB: used for building, processing and presenting the general p"
+    },
+    {
+      "id": 35,
+      "column": "abstract",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "IoT",
+      "title": "Smart Irrigation Advisory System",
+      "match": "Interdisciplinary",
+      "value": "This project presents Smart Irrigation Advisory System, a practical solution for irrigation, disaster relief, food supply and financial alerts in the Interdisciplinary domain. Existing processes depend on manual recording and delayed analys"
+    },
+    {
+      "id": 35,
+      "column": "system_architecture",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "IoT",
+      "title": "Smart Irrigation Advisory System",
+      "match": "Interdisciplinary",
+      "value": "Architecture workflow:\n\n1. User or sensor input is captured through the front-end interface.\n2. The data validation layer checks format, duplicates and access permissions.\n3. The Interdisciplinary processing module applies integrated softwa"
+    },
+    {
+      "id": 35,
+      "column": "modules",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "IoT",
+      "title": "Smart Irrigation Advisory System",
+      "match": "Interdisciplinary",
+      "value": "ΓÇó User Registration and Authentication Module\nΓÇó Data Input / Collection Module\nΓÇó Interdisciplinary Processing Module\nΓÇó integrated software systems combining IoT and analytics Analysis Module\nΓÇó Dashboard and Report Generation Module\nΓÇó Admin "
+    },
+    {
+      "id": 35,
+      "column": "technologies_detail",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "IoT",
+      "title": "Smart Irrigation Advisory System",
+      "match": "interdisciplinary",
+      "value": "ΓÇó ESP32: used for building, processing and presenting the interdisciplinary workflow\nΓÇó Python: used for building, processing and presenting the interdisciplinary workflow\nΓÇó React: used for building, processing and presenting the interdiscip"
+    },
+    {
+      "id": 36,
+      "column": "abstract",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Disaster Relief Resource Coordinator",
+      "match": "Interdisciplinary",
+      "value": "This project presents Disaster Relief Resource Coordinator, a practical solution for irrigation, disaster relief, food supply and financial alerts in the Interdisciplinary domain. Existing processes depend on manual recording and delayed an"
+    },
+    {
+      "id": 36,
+      "column": "system_architecture",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Disaster Relief Resource Coordinator",
+      "match": "Interdisciplinary",
+      "value": "Architecture workflow:\n\n1. User or sensor input is captured through the front-end interface.\n2. The data validation layer checks format, duplicates and access permissions.\n3. The Interdisciplinary processing module applies integrated softwa"
+    },
+    {
+      "id": 36,
+      "column": "modules",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Disaster Relief Resource Coordinator",
+      "match": "Interdisciplinary",
+      "value": "ΓÇó User Registration and Authentication Module\nΓÇó Data Input / Collection Module\nΓÇó Interdisciplinary Processing Module\nΓÇó integrated software systems combining IoT and analytics Analysis Module\nΓÇó Dashboard and Report Generation Module\nΓÇó Admin "
+    },
+    {
+      "id": 36,
+      "column": "technologies_detail",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Disaster Relief Resource Coordinator",
+      "match": "interdisciplinary",
+      "value": "ΓÇó React: used for building, processing and presenting the interdisciplinary workflow\nΓÇó Node.js: used for building, processing and presenting the interdisciplinary workflow\nΓÇó MySQL: used for building, processing and presenting the interdisci"
+    },
+    {
+      "id": 37,
+      "column": "abstract",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Food Supply Chain Traceability Portal",
+      "match": "Interdisciplinary",
+      "value": "This project presents Food Supply Chain Traceability Portal, a practical solution for irrigation, disaster relief, food supply and financial alerts in the Interdisciplinary domain. Existing processes depend on manual recording and delayed a"
+    },
+    {
+      "id": 37,
+      "column": "system_architecture",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Food Supply Chain Traceability Portal",
+      "match": "Interdisciplinary",
+      "value": "Architecture workflow:\n\n1. User or sensor input is captured through the front-end interface.\n2. The data validation layer checks format, duplicates and access permissions.\n3. The Interdisciplinary processing module applies integrated softwa"
+    },
+    {
+      "id": 37,
+      "column": "modules",
+      "pattern": "removedDomain",
+      "department": "CSE / IT",
+      "domain": "Web Development",
+      "title": "Food Supply Chain Traceability Portal",
+      "match": "Interdisciplinary",
+      "value": "ΓÇó User Registration and Authentication Module\nΓÇó Data Input / Collection Module\nΓÇó Interdisciplinary Processing Module\nΓÇó integrated software systems combining IoT and analytics Analysis Module\nΓÇó Dashboard and Report Generation Module\nΓÇó Admin "
+    }
+  ]
+}

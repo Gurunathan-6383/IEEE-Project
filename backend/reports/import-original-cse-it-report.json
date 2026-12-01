@@ -1,0 +1,1037 @@
+{
+  "migratedAt": "2026-11-30T05:06:52.871Z",
+  "archivedAiGenerated": [
+    {
+      "id": 431,
+      "oldCode": "IEEE_CSE_01",
+      "title": "Multi-Agent AI System for Autonomous Task Planning and Execution"
+    },
+    {
+      "id": 432,
+      "oldCode": "IEEE_CSE_02",
+      "title": "AI-Based Deepfake Image and Video Detection"
+    },
+    {
+      "id": 433,
+      "oldCode": "IEEE_CSE_03",
+      "title": "Explainable AI for Early Disease Prediction"
+    },
+    {
+      "id": 434,
+      "oldCode": "IEEE_CSE_04",
+      "title": "Intelligent Code Review and Vulnerability Detection Using LLM"
+    },
+    {
+      "id": 435,
+      "oldCode": "IEEE_CSE_05",
+      "title": "RAG-Based AI Assistant for College Documents"
+    },
+    {
+      "id": 436,
+      "oldCode": "IEEE_CSE_06",
+      "title": "Federated Learning for Privacy-Preserving Machine Learning"
+    },
+    {
+      "id": 437,
+      "oldCode": "IEEE_CSE_07",
+      "title": "AI-Based Crop Disease Detection and Severity Analysis"
+    },
+    {
+      "id": 438,
+      "oldCode": "IEEE_CSE_08",
+      "title": "Smart Resume Ranking and Job Recommendation System"
+    },
+    {
+      "id": 439,
+      "oldCode": "IEEE_CSE_09",
+      "title": "AI-Based Real-Time Traffic Congestion Prediction"
+    },
+    {
+      "id": 440,
+      "oldCode": "IEEE_CSE_10",
+      "title": "Multimodal Emotion Recognition Using Audio and Facial Features"
+    },
+    {
+      "id": 441,
+      "oldCode": "IEEE_CSE_11",
+      "title": "AI-Based Personalized Learning Recommendation System"
+    },
+    {
+      "id": 442,
+      "oldCode": "IEEE_CSE_12",
+      "title": "Cloud-Based Intelligent Document Processing System"
+    },
+    {
+      "id": 443,
+      "oldCode": "IEEE_CSE_13",
+      "title": "Smart Data Analytics Platform for Predictive Business Intelligence"
+    },
+    {
+      "id": 444,
+      "oldCode": "IEEE_CSE_14",
+      "title": "AI-Based Customer Support Automation Using RAG"
+    },
+    {
+      "id": 445,
+      "oldCode": "IEEE_CSE_15",
+      "title": "Secure Cloud File Sharing with AI-Based Threat Detection"
+    },
+    {
+      "id": 446,
+      "oldCode": "IEEE_CSE_16",
+      "title": "Intelligent Web Application Vulnerability Assessment System"
+    },
+    {
+      "id": 447,
+      "oldCode": "IEEE_CSE_17",
+      "title": "Blockchain-Based Digital Certificate Verification System"
+    },
+    {
+      "id": 448,
+      "oldCode": "IEEE_CSE_18",
+      "title": "AI-Based E-Commerce Product Recommendation Engine"
+    },
+    {
+      "id": 449,
+      "oldCode": "IEEE_CSE_19",
+      "title": "Automated Database Query Optimization Using Machine Learning"
+    },
+    {
+      "id": 450,
+      "oldCode": "IEEE_CSE_20",
+      "title": "Smart Workflow Automation Using AI Agents"
+    }
+  ],
+  "reused": [],
+  "created": [
+    {
+      "id": 502,
+      "title": "A Decentralized Voting system using Blockchain"
+    },
+    {
+      "id": 503,
+      "title": "UPI Fraud Detection Using Machine Learning"
+    },
+    {
+      "id": 504,
+      "title": "Alzheimer’s & Depression Prediction Using EEG Signals"
+    },
+    {
+      "id": 505,
+      "title": "BloodEye: Blood Group Detection with Eye Images"
+    },
+    {
+      "id": 506,
+      "title": "DeepFlix: AI Powered OTT Content Recommendation System"
+    },
+    {
+      "id": 507,
+      "title": "FingerDiab: Fingerprint-Based Diabetes Prediction System"
+    },
+    {
+      "id": 508,
+      "title": "LegalAI: AI Based Legal Assistant with RAG & LangChain"
+    },
+    {
+      "id": 509,
+      "title": "Student Certificate Validation using Blockchain"
+    },
+    {
+      "id": 510,
+      "title": "Intelligent Traffic Management System with Ambulance Detection and Vehicle Count"
+    },
+    {
+      "id": 511,
+      "title": "Realtime Intrusion Detection system using Machine Learning"
+    },
+    {
+      "id": 512,
+      "title": "AI-powered Medical Assistant Chatbot with Disease Prediction and Overdose Detection"
+    },
+    {
+      "id": 513,
+      "title": "Third Eye: AI based Forensic Sketch drawing and Recognition system"
+    },
+    {
+      "id": 514,
+      "title": "DeepFake Face Detection using Machine Learning"
+    },
+    {
+      "id": 515,
+      "title": "Realtime Flight Accident Prediction using Machine Learning"
+    },
+    {
+      "id": 516,
+      "title": "Online Voting Using Face Recognition and Blockchain"
+    },
+    {
+      "id": 517,
+      "title": "Blockchain based UPI Payment System"
+    },
+    {
+      "id": 518,
+      "title": "PregnancyAI: Predictive System for Fetal Health and Pregnancy Risks Using ML with Chatbot Support"
+    },
+    {
+      "id": 519,
+      "title": "AI-based Learning Assistant Using Machine Learning"
+    },
+    {
+      "id": 520,
+      "title": "Disaster Management with Sentiment and Earthquake/Tsunami Prediction System"
+    },
+    {
+      "id": 521,
+      "title": "Prediction of the Electronic Gadget Addiction of Students Using Machine Learning"
+    },
+    {
+      "id": 522,
+      "title": "Blockchain based Blood Bank Management System"
+    },
+    {
+      "id": 523,
+      "title": "Realtime UPI Fraud Detection Using Machine Learning"
+    },
+    {
+      "id": 524,
+      "title": "FutureCrop: AI-Powered Price Prediction for Agri and Vegetable Markets"
+    },
+    {
+      "id": 525,
+      "title": "Smart Career Advisor: A Machine Learning based Recommendation System"
+    },
+    {
+      "id": 526,
+      "title": "Flood and Landslide Prediction using Machine Learning"
+    },
+    {
+      "id": 527,
+      "title": "Blood Group Detection using Image Processing and Fingerprint"
+    },
+    {
+      "id": 528,
+      "title": "Alzheimer’s Disease Detection using Machine Learning"
+    },
+    {
+      "id": 529,
+      "title": "Question Paper Leakage Prevention Using Blockchain"
+    },
+    {
+      "id": 530,
+      "title": "Food Recognition and Calorie Estimation using Machine Learning"
+    },
+    {
+      "id": 531,
+      "title": "AgriBot – An Intelligent Chatbot For Farmers With Crop And Disease Prediction"
+    },
+    {
+      "id": 532,
+      "title": "Student Engagement Prediction in online Classes using Image Processing"
+    },
+    {
+      "id": 533,
+      "title": "Cyberbullying Prediction Using Machine Learning"
+    },
+    {
+      "id": 534,
+      "title": "Secure Cyber Fraud App Detection Using Machine Learning"
+    },
+    {
+      "id": 535,
+      "title": "Diabetic Retinopathy Prediction Using Machine Learning"
+    },
+    {
+      "id": 536,
+      "title": "Oral Cancer Detection using Deep Learning"
+    },
+    {
+      "id": 537,
+      "title": "Secure Banking Transactions Using Blockchain Technology"
+    },
+    {
+      "id": 538,
+      "title": "AI-based Multi Disease Detection using Machine Learning"
+    },
+    {
+      "id": 539,
+      "title": "Audio DeepFake Detection Using Machine Learning"
+    },
+    {
+      "id": 540,
+      "title": "AI Car with Real-time detection of Damaged Road and Lane Detection"
+    },
+    {
+      "id": 541,
+      "title": "Blood Cancer Detection using Deep Learning"
+    },
+    {
+      "id": 542,
+      "title": "A Blockchain-Based Credible and Secure Education Data Management"
+    },
+    {
+      "id": 543,
+      "title": "Innovative Flood and Landslide Prediction using Machine Learning"
+    },
+    {
+      "id": 544,
+      "title": "Heart Attack Risk Prediction using Retinal Eye Images"
+    },
+    {
+      "id": 545,
+      "title": "Realtime Face Speech Emotion Recognition in Worker Stress Analysis"
+    },
+    {
+      "id": 546,
+      "title": "Mental Health Detection Machine Learning"
+    },
+    {
+      "id": 547,
+      "title": "Vitamin Deficiency Detection using Image Processing"
+    },
+    {
+      "id": 548,
+      "title": "Intelligent Traffic System for Urban Conditions using Real-time Vehicle Tracking"
+    },
+    {
+      "id": 549,
+      "title": "Medicine Overdose Prediction Using Machine Learning"
+    },
+    {
+      "id": 550,
+      "title": "Election Results Prediction Using Machine Learning and Twitter"
+    },
+    {
+      "id": 551,
+      "title": "Patient Electronic Health Records using Blockchain Security Framework"
+    },
+    {
+      "id": 552,
+      "title": "Respiratory Disease Classification Using Lung Sounds with CNN-LSTM"
+    },
+    {
+      "id": 553,
+      "title": "Breast Cancer Detection using Deep Learning Ultrasound Images"
+    },
+    {
+      "id": 554,
+      "title": "Secure Organ Donation using Blockchain Technology"
+    },
+    {
+      "id": 555,
+      "title": "Student Teacher Performance Prediction Using Machine Learning"
+    },
+    {
+      "id": 556,
+      "title": "Predicting Poverty Level from Satellite Imagery"
+    },
+    {
+      "id": 557,
+      "title": "Subjective Answer Evaluation using Machine Learning"
+    },
+    {
+      "id": 558,
+      "title": "PHISHSIM: Phishing Website Detection With a Feature-Free Tool"
+    },
+    {
+      "id": 559,
+      "title": "Train Delay Prediction using ML"
+    },
+    {
+      "id": 560,
+      "title": "Secure Supply Chain Management using Blockchain"
+    },
+    {
+      "id": 561,
+      "title": "Human Authentication using Walking Style"
+    },
+    {
+      "id": 562,
+      "title": "Food Recognition and Calorie Measurement using Artificial Intelligence"
+    },
+    {
+      "id": 563,
+      "title": "Parkinson’s Disease Detection Using Spiral Images (Hand Drawings)"
+    },
+    {
+      "id": 564,
+      "title": "WildTrackAI – Applies Computer Vision to Animal Footprint Classification"
+    },
+    {
+      "id": 565,
+      "title": "Secure Land Registry System using Blockchain"
+    },
+    {
+      "id": 566,
+      "title": "Medicinal Plant Classification using Machine Learning"
+    },
+    {
+      "id": 567,
+      "title": "Drug Recommendation System based on Sentiment Analysis of Drug Reviews using ML"
+    },
+    {
+      "id": 568,
+      "title": "Stress Detection In IT Professionals by Image Processing and Artificial Intelligence"
+    },
+    {
+      "id": 569,
+      "title": "Employee Attrition Prediction Using RNN"
+    },
+    {
+      "id": 570,
+      "title": "Diabetic Retinopathy Detection Using Machine Learning"
+    },
+    {
+      "id": 571,
+      "title": "Employee Layoff Prediction using Recurrent Neural Network"
+    },
+    {
+      "id": 572,
+      "title": "Fake Job Post Detection using Machine Learning"
+    },
+    {
+      "id": 573,
+      "title": "Car Price Prediction using Machine Learning"
+    },
+    {
+      "id": 574,
+      "title": "Potato Disease Detection using Machine Learning"
+    },
+    {
+      "id": 575,
+      "title": "Vehicle Speed Detection Using Deep Learning Approach"
+    },
+    {
+      "id": 576,
+      "title": "Credit card Fraud Detection using Machine learning"
+    },
+    {
+      "id": 577,
+      "title": "Stress Detection In IT Professional by Image Processing and Machine Learning"
+    },
+    {
+      "id": 578,
+      "title": "Chronic Kidney Disease prediction using Machine Learning"
+    },
+    {
+      "id": 579,
+      "title": "Traffic Sign Detection Under Challenging Weather Conditions"
+    },
+    {
+      "id": 580,
+      "title": "Brain Tumor Classifications using Deep learning"
+    },
+    {
+      "id": 581,
+      "title": "COVID-19 Detection from Chest X-Ray Images"
+    },
+    {
+      "id": 582,
+      "title": "Crime Type and Occurrence Prediction Using Machine Learning Algorithm"
+    },
+    {
+      "id": 583,
+      "title": "Cyberbullying Detection on Social Networks Using Machine Learning"
+    },
+    {
+      "id": 584,
+      "title": "Road Accident Prediction Using Data Mining Techniques"
+    },
+    {
+      "id": 585,
+      "title": "Election Prediction Based on Social Media Data"
+    },
+    {
+      "id": 586,
+      "title": "Disaster Information Detection from Twitter"
+    },
+    {
+      "id": 587,
+      "title": "Fake News Detection Using Word Embeddings"
+    },
+    {
+      "id": 588,
+      "title": "Fake Review Detection Using Multidimensional Representations"
+    },
+    {
+      "id": 589,
+      "title": "Face Anti-Spoofing Using Multimodal Data"
+    },
+    {
+      "id": 590,
+      "title": "Fake Profile Detection for Matrimonial Sites"
+    },
+    {
+      "id": 591,
+      "title": "Heart Disease Prediction System using CNN"
+    },
+    {
+      "id": 592,
+      "title": "Personalized Recommendation Using Machine Learning"
+    },
+    {
+      "id": 593,
+      "title": "Lung Nodule Segmentation Using Multi-Crop CNN"
+    },
+    {
+      "id": 594,
+      "title": "Chest X-Ray Tuberculosis Detection Using Deep Learning"
+    },
+    {
+      "id": 595,
+      "title": "Cyclone Prediction and Rainfall Prediction using Machine Learning"
+    },
+    {
+      "id": 596,
+      "title": "Intrusion Detection System Using Machine Learning"
+    },
+    {
+      "id": 597,
+      "title": "Fraud App Detection Using Machine Learning"
+    },
+    {
+      "id": 598,
+      "title": "Lung Cancer Detection using Machine Learning"
+    },
+    {
+      "id": 599,
+      "title": "EHRChain: Blockchain-Based Electronic Health Records"
+    },
+    {
+      "id": 600,
+      "title": "House Price Prediction using Machine Learning"
+    },
+    {
+      "id": 601,
+      "title": "Blockchain-Based Supply Chain Management for Indian Agriculture"
+    },
+    {
+      "id": 602,
+      "title": "Drowsiness Detection Based on Eye State Analysis"
+    },
+    {
+      "id": 603,
+      "title": "Face Anti-Spoofing Using Deep Reinforcement Learning"
+    },
+    {
+      "id": 604,
+      "title": "Agricultural Crop Recommendation Based on Productivity and Season"
+    }
+  ],
+  "finalCodes": [
+    {
+      "code": "IEEE_CSE_01",
+      "id": 502,
+      "title": "A Decentralized Voting system using Blockchain"
+    },
+    {
+      "code": "IEEE_CSE_02",
+      "id": 503,
+      "title": "UPI Fraud Detection Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_03",
+      "id": 504,
+      "title": "Alzheimer’s & Depression Prediction Using EEG Signals"
+    },
+    {
+      "code": "IEEE_CSE_04",
+      "id": 505,
+      "title": "BloodEye: Blood Group Detection with Eye Images"
+    },
+    {
+      "code": "IEEE_CSE_05",
+      "id": 506,
+      "title": "DeepFlix: AI Powered OTT Content Recommendation System"
+    },
+    {
+      "code": "IEEE_CSE_06",
+      "id": 507,
+      "title": "FingerDiab: Fingerprint-Based Diabetes Prediction System"
+    },
+    {
+      "code": "IEEE_CSE_07",
+      "id": 508,
+      "title": "LegalAI: AI Based Legal Assistant with RAG & LangChain"
+    },
+    {
+      "code": "IEEE_CSE_08",
+      "id": 509,
+      "title": "Student Certificate Validation using Blockchain"
+    },
+    {
+      "code": "IEEE_CSE_09",
+      "id": 510,
+      "title": "Intelligent Traffic Management System with Ambulance Detection and Vehicle Count"
+    },
+    {
+      "code": "IEEE_CSE_10",
+      "id": 511,
+      "title": "Realtime Intrusion Detection system using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_11",
+      "id": 512,
+      "title": "AI-powered Medical Assistant Chatbot with Disease Prediction and Overdose Detection"
+    },
+    {
+      "code": "IEEE_CSE_12",
+      "id": 513,
+      "title": "Third Eye: AI based Forensic Sketch drawing and Recognition system"
+    },
+    {
+      "code": "IEEE_CSE_13",
+      "id": 514,
+      "title": "DeepFake Face Detection using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_14",
+      "id": 515,
+      "title": "Realtime Flight Accident Prediction using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_15",
+      "id": 516,
+      "title": "Online Voting Using Face Recognition and Blockchain"
+    },
+    {
+      "code": "IEEE_CSE_16",
+      "id": 517,
+      "title": "Blockchain based UPI Payment System"
+    },
+    {
+      "code": "IEEE_CSE_17",
+      "id": 518,
+      "title": "PregnancyAI: Predictive System for Fetal Health and Pregnancy Risks Using ML with Chatbot Support"
+    },
+    {
+      "code": "IEEE_CSE_18",
+      "id": 519,
+      "title": "AI-based Learning Assistant Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_19",
+      "id": 520,
+      "title": "Disaster Management with Sentiment and Earthquake/Tsunami Prediction System"
+    },
+    {
+      "code": "IEEE_CSE_20",
+      "id": 521,
+      "title": "Prediction of the Electronic Gadget Addiction of Students Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_21",
+      "id": 522,
+      "title": "Blockchain based Blood Bank Management System"
+    },
+    {
+      "code": "IEEE_CSE_22",
+      "id": 523,
+      "title": "Realtime UPI Fraud Detection Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_23",
+      "id": 524,
+      "title": "FutureCrop: AI-Powered Price Prediction for Agri and Vegetable Markets"
+    },
+    {
+      "code": "IEEE_CSE_24",
+      "id": 525,
+      "title": "Smart Career Advisor: A Machine Learning based Recommendation System"
+    },
+    {
+      "code": "IEEE_CSE_25",
+      "id": 526,
+      "title": "Flood and Landslide Prediction using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_26",
+      "id": 527,
+      "title": "Blood Group Detection using Image Processing and Fingerprint"
+    },
+    {
+      "code": "IEEE_CSE_27",
+      "id": 528,
+      "title": "Alzheimer’s Disease Detection using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_28",
+      "id": 529,
+      "title": "Question Paper Leakage Prevention Using Blockchain"
+    },
+    {
+      "code": "IEEE_CSE_29",
+      "id": 530,
+      "title": "Food Recognition and Calorie Estimation using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_30",
+      "id": 531,
+      "title": "AgriBot – An Intelligent Chatbot For Farmers With Crop And Disease Prediction"
+    },
+    {
+      "code": "IEEE_CSE_31",
+      "id": 532,
+      "title": "Student Engagement Prediction in online Classes using Image Processing"
+    },
+    {
+      "code": "IEEE_CSE_32",
+      "id": 533,
+      "title": "Cyberbullying Prediction Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_33",
+      "id": 534,
+      "title": "Secure Cyber Fraud App Detection Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_34",
+      "id": 535,
+      "title": "Diabetic Retinopathy Prediction Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_35",
+      "id": 536,
+      "title": "Oral Cancer Detection using Deep Learning"
+    },
+    {
+      "code": "IEEE_CSE_36",
+      "id": 537,
+      "title": "Secure Banking Transactions Using Blockchain Technology"
+    },
+    {
+      "code": "IEEE_CSE_37",
+      "id": 538,
+      "title": "AI-based Multi Disease Detection using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_38",
+      "id": 539,
+      "title": "Audio DeepFake Detection Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_39",
+      "id": 540,
+      "title": "AI Car with Real-time detection of Damaged Road and Lane Detection"
+    },
+    {
+      "code": "IEEE_CSE_40",
+      "id": 541,
+      "title": "Blood Cancer Detection using Deep Learning"
+    },
+    {
+      "code": "IEEE_CSE_41",
+      "id": 542,
+      "title": "A Blockchain-Based Credible and Secure Education Data Management"
+    },
+    {
+      "code": "IEEE_CSE_42",
+      "id": 543,
+      "title": "Innovative Flood and Landslide Prediction using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_43",
+      "id": 544,
+      "title": "Heart Attack Risk Prediction using Retinal Eye Images"
+    },
+    {
+      "code": "IEEE_CSE_44",
+      "id": 545,
+      "title": "Realtime Face Speech Emotion Recognition in Worker Stress Analysis"
+    },
+    {
+      "code": "IEEE_CSE_45",
+      "id": 546,
+      "title": "Mental Health Detection Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_46",
+      "id": 547,
+      "title": "Vitamin Deficiency Detection using Image Processing"
+    },
+    {
+      "code": "IEEE_CSE_47",
+      "id": 548,
+      "title": "Intelligent Traffic System for Urban Conditions using Real-time Vehicle Tracking"
+    },
+    {
+      "code": "IEEE_CSE_48",
+      "id": 549,
+      "title": "Medicine Overdose Prediction Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_49",
+      "id": 550,
+      "title": "Election Results Prediction Using Machine Learning and Twitter"
+    },
+    {
+      "code": "IEEE_CSE_50",
+      "id": 551,
+      "title": "Patient Electronic Health Records using Blockchain Security Framework"
+    },
+    {
+      "code": "IEEE_CSE_51",
+      "id": 552,
+      "title": "Respiratory Disease Classification Using Lung Sounds with CNN-LSTM"
+    },
+    {
+      "code": "IEEE_CSE_52",
+      "id": 553,
+      "title": "Breast Cancer Detection using Deep Learning Ultrasound Images"
+    },
+    {
+      "code": "IEEE_CSE_53",
+      "id": 554,
+      "title": "Secure Organ Donation using Blockchain Technology"
+    },
+    {
+      "code": "IEEE_CSE_54",
+      "id": 555,
+      "title": "Student Teacher Performance Prediction Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_55",
+      "id": 556,
+      "title": "Predicting Poverty Level from Satellite Imagery"
+    },
+    {
+      "code": "IEEE_CSE_56",
+      "id": 557,
+      "title": "Subjective Answer Evaluation using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_57",
+      "id": 558,
+      "title": "PHISHSIM: Phishing Website Detection With a Feature-Free Tool"
+    },
+    {
+      "code": "IEEE_CSE_58",
+      "id": 559,
+      "title": "Train Delay Prediction using ML"
+    },
+    {
+      "code": "IEEE_CSE_59",
+      "id": 560,
+      "title": "Secure Supply Chain Management using Blockchain"
+    },
+    {
+      "code": "IEEE_CSE_60",
+      "id": 561,
+      "title": "Human Authentication using Walking Style"
+    },
+    {
+      "code": "IEEE_CSE_61",
+      "id": 562,
+      "title": "Food Recognition and Calorie Measurement using Artificial Intelligence"
+    },
+    {
+      "code": "IEEE_CSE_62",
+      "id": 563,
+      "title": "Parkinson’s Disease Detection Using Spiral Images (Hand Drawings)"
+    },
+    {
+      "code": "IEEE_CSE_63",
+      "id": 564,
+      "title": "WildTrackAI – Applies Computer Vision to Animal Footprint Classification"
+    },
+    {
+      "code": "IEEE_CSE_64",
+      "id": 565,
+      "title": "Secure Land Registry System using Blockchain"
+    },
+    {
+      "code": "IEEE_CSE_65",
+      "id": 566,
+      "title": "Medicinal Plant Classification using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_66",
+      "id": 567,
+      "title": "Drug Recommendation System based on Sentiment Analysis of Drug Reviews using ML"
+    },
+    {
+      "code": "IEEE_CSE_67",
+      "id": 568,
+      "title": "Stress Detection In IT Professionals by Image Processing and Artificial Intelligence"
+    },
+    {
+      "code": "IEEE_CSE_68",
+      "id": 569,
+      "title": "Employee Attrition Prediction Using RNN"
+    },
+    {
+      "code": "IEEE_CSE_69",
+      "id": 570,
+      "title": "Diabetic Retinopathy Detection Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_70",
+      "id": 571,
+      "title": "Employee Layoff Prediction using Recurrent Neural Network"
+    },
+    {
+      "code": "IEEE_CSE_71",
+      "id": 572,
+      "title": "Fake Job Post Detection using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_72",
+      "id": 573,
+      "title": "Car Price Prediction using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_73",
+      "id": 574,
+      "title": "Potato Disease Detection using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_74",
+      "id": 575,
+      "title": "Vehicle Speed Detection Using Deep Learning Approach"
+    },
+    {
+      "code": "IEEE_CSE_75",
+      "id": 576,
+      "title": "Credit card Fraud Detection using Machine learning"
+    },
+    {
+      "code": "IEEE_CSE_76",
+      "id": 577,
+      "title": "Stress Detection In IT Professional by Image Processing and Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_77",
+      "id": 578,
+      "title": "Chronic Kidney Disease prediction using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_78",
+      "id": 579,
+      "title": "Traffic Sign Detection Under Challenging Weather Conditions"
+    },
+    {
+      "code": "IEEE_CSE_79",
+      "id": 580,
+      "title": "Brain Tumor Classifications using Deep learning"
+    },
+    {
+      "code": "IEEE_CSE_80",
+      "id": 581,
+      "title": "COVID-19 Detection from Chest X-Ray Images"
+    },
+    {
+      "code": "IEEE_CSE_81",
+      "id": 582,
+      "title": "Crime Type and Occurrence Prediction Using Machine Learning Algorithm"
+    },
+    {
+      "code": "IEEE_CSE_82",
+      "id": 583,
+      "title": "Cyberbullying Detection on Social Networks Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_83",
+      "id": 584,
+      "title": "Road Accident Prediction Using Data Mining Techniques"
+    },
+    {
+      "code": "IEEE_CSE_84",
+      "id": 585,
+      "title": "Election Prediction Based on Social Media Data"
+    },
+    {
+      "code": "IEEE_CSE_85",
+      "id": 586,
+      "title": "Disaster Information Detection from Twitter"
+    },
+    {
+      "code": "IEEE_CSE_86",
+      "id": 587,
+      "title": "Fake News Detection Using Word Embeddings"
+    },
+    {
+      "code": "IEEE_CSE_87",
+      "id": 588,
+      "title": "Fake Review Detection Using Multidimensional Representations"
+    },
+    {
+      "code": "IEEE_CSE_88",
+      "id": 589,
+      "title": "Face Anti-Spoofing Using Multimodal Data"
+    },
+    {
+      "code": "IEEE_CSE_89",
+      "id": 590,
+      "title": "Fake Profile Detection for Matrimonial Sites"
+    },
+    {
+      "code": "IEEE_CSE_90",
+      "id": 591,
+      "title": "Heart Disease Prediction System using CNN"
+    },
+    {
+      "code": "IEEE_CSE_91",
+      "id": 592,
+      "title": "Personalized Recommendation Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_92",
+      "id": 593,
+      "title": "Lung Nodule Segmentation Using Multi-Crop CNN"
+    },
+    {
+      "code": "IEEE_CSE_93",
+      "id": 594,
+      "title": "Chest X-Ray Tuberculosis Detection Using Deep Learning"
+    },
+    {
+      "code": "IEEE_CSE_94",
+      "id": 595,
+      "title": "Cyclone Prediction and Rainfall Prediction using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_95",
+      "id": 596,
+      "title": "Intrusion Detection System Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_96",
+      "id": 597,
+      "title": "Fraud App Detection Using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_97",
+      "id": 598,
+      "title": "Lung Cancer Detection using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_98",
+      "id": 599,
+      "title": "EHRChain: Blockchain-Based Electronic Health Records"
+    },
+    {
+      "code": "IEEE_CSE_99",
+      "id": 600,
+      "title": "House Price Prediction using Machine Learning"
+    },
+    {
+      "code": "IEEE_CSE_100",
+      "id": 601,
+      "title": "Blockchain-Based Supply Chain Management for Indian Agriculture"
+    },
+    {
+      "code": "IEEE_CSE_101",
+      "id": 602,
+      "title": "Drowsiness Detection Based on Eye State Analysis"
+    },
+    {
+      "code": "IEEE_CSE_102",
+      "id": 603,
+      "title": "Face Anti-Spoofing Using Deep Reinforcement Learning"
+    },
+    {
+      "code": "IEEE_CSE_103",
+      "id": 604,
+      "title": "Agricultural Crop Recommendation Based on Productivity and Season"
+    }
+  ]
+}

@@ -1,0 +1,473 @@
+﻿{
+  "tables": {
+    "categories": "CREATE TABLE `categories` (\n  `id` int(11) NOT NULL AUTO_INCREMENT,\n  `name` varchar(100) NOT NULL,\n  `slug` varchar(100) NOT NULL,\n  `description` text DEFAULT NULL,\n  `icon` varchar(50) DEFAULT 'folder',\n  `sort_order` int(11) DEFAULT 0,\n  `created_at` datetime DEFAULT current_timestamp(),\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `slug` (`slug`)\n) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+    "departments": "CREATE TABLE `departments` (\n  `id` int(11) NOT NULL AUTO_INCREMENT,\n  `category_id` int(11) NOT NULL,\n  `name` varchar(120) NOT NULL,\n  `slug` varchar(140) NOT NULL,\n  `description` text DEFAULT NULL,\n  `sort_order` int(11) DEFAULT 0,\n  `created_at` datetime DEFAULT current_timestamp(),\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `uniq_department` (`category_id`,`slug`),\n  CONSTRAINT `departments_ibfk_1` FOREIGN KEY (`category_id`) REFERENCES `categories` (`id`) ON DELETE CASCADE\n) ENGINE=InnoDB AUTO_INCREMENT=28 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+    "domains": "CREATE TABLE `domains` (\n  `id` int(11) NOT NULL AUTO_INCREMENT,\n  `department_id` int(11) NOT NULL,\n  `name` varchar(120) NOT NULL,\n  `slug` varchar(140) NOT NULL,\n  `sort_order` int(11) DEFAULT 0,\n  `created_at` datetime DEFAULT current_timestamp(),\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `uniq_domain` (`department_id`,`slug`),\n  CONSTRAINT `domains_ibfk_1` FOREIGN KEY (`department_id`) REFERENCES `departments` (`id`) ON DELETE CASCADE\n) ENGINE=InnoDB AUTO_INCREMENT=118 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci",
+    "projects": "CREATE TABLE `projects` (\n  `id` int(11) NOT NULL AUTO_INCREMENT,\n  `title` varchar(200) NOT NULL,\n  `slug` varchar(220) NOT NULL,\n  `category_id` int(11) DEFAULT NULL,\n  `department_id` int(11) DEFAULT NULL,\n  `domain_id` int(11) DEFAULT NULL,\n  `short_description` text DEFAULT NULL,\n  `description` text DEFAULT NULL,\n  `technology` varchar(255) DEFAULT NULL,\n  `image_url` varchar(500) DEFAULT NULL,\n  `price` decimal(10,2) NOT NULL DEFAULT 0.00,\n  `duration` varchar(80) DEFAULT '3 - 6 months',\n  `project_level` varchar(40) DEFAULT 'Final Year',\n  `featured` tinyint(1) DEFAULT 0,\n  `status` tinyint(1) DEFAULT 1,\n  `created_at` datetime DEFAULT current_timestamp(),\n  `updated_at` datetime DEFAULT current_timestamp() ON UPDATE current_timestamp(),\n  `abstract` text DEFAULT NULL,\n  `problem_statement` text DEFAULT NULL,\n  `existing_system` text DEFAULT NULL,\n  `proposed_system` text DEFAULT NULL,\n  `system_architecture` text DEFAULT NULL,\n  `objectives` text DEFAULT NULL,\n  `features` text DEFAULT NULL,\n  `modules` text DEFAULT NULL,\n  `technologies_detail` text DEFAULT NULL,\n  `software_requirements` text DEFAULT NULL,\n  `hardware_requirements` text DEFAULT NULL,\n  `advantages` text DEFAULT NULL,\n  `applications` text DEFAULT NULL,\n  `future_scope` text DEFAULT NULL,\n  `demo_video_url` varchar(500) DEFAULT NULL,\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `slug` (`slug`),\n  KEY `category_id` (`category_id`),\n  KEY `department_id` (`department_id`),\n  KEY `domain_id` (`domain_id`),\n  CONSTRAINT `projects_ibfk_1` FOREIGN KEY (`category_id`) REFERENCES `categories` (`id`) ON DELETE SET NULL,\n  CONSTRAINT `projects_ibfk_2` FOREIGN KEY (`department_id`) REFERENCES `departments` (`id`) ON DELETE SET NULL,\n  CONSTRAINT `projects_ibfk_3` FOREIGN KEY (`domain_id`) REFERENCES `domains` (`id`) ON DELETE SET NULL\n) ENGINE=InnoDB AUTO_INCREMENT=431 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci"
+  },
+  "categoryRows": [
+    {
+      "id": 1,
+      "name": "Engineering Projects",
+      "slug": "engineering",
+      "description": "Final year projects for B.E. / B.Tech students across all major branches.",
+      "icon": "cpu",
+      "sort_order": 0,
+      "created_at": "2026-11-26T09:54:30.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Arts & Science Projects",
+      "slug": "arts-science",
+      "description": "Practical, low-cost projects for B.Sc, BCA and other arts & science degrees.",
+      "icon": "book",
+      "sort_order": 1,
+      "created_at": "2026-11-26T09:54:30.000Z"
+    },
+    {
+      "id": 3,
+      "name": "Medical Projects",
+      "slug": "medical",
+      "description": "Healthcare and biomedical final year projects with real-world impact.",
+      "icon": "heart",
+      "sort_order": 2,
+      "created_at": "2026-11-26T09:54:30.000Z"
+    }
+  ],
+  "departmentRows": [
+    {
+      "id": 1,
+      "name": "CSE / IT",
+      "slug": "cse-it",
+      "category_id": 1,
+      "category": "Engineering Projects",
+      "project_count": 60,
+      "domain_count": 12
+    },
+    {
+      "id": 3,
+      "name": "ECE",
+      "slug": "ece",
+      "category_id": 1,
+      "category": "Engineering Projects",
+      "project_count": 24,
+      "domain_count": 6
+    },
+    {
+      "id": 4,
+      "name": "EEE",
+      "slug": "eee",
+      "category_id": 1,
+      "category": "Engineering Projects",
+      "project_count": 20,
+      "domain_count": 5
+    },
+    {
+      "id": 5,
+      "name": "Mechanical",
+      "slug": "mechanical",
+      "category_id": 1,
+      "category": "Engineering Projects",
+      "project_count": 20,
+      "domain_count": 5
+    },
+    {
+      "id": 6,
+      "name": "Civil",
+      "slug": "civil",
+      "category_id": 1,
+      "category": "Engineering Projects",
+      "project_count": 16,
+      "domain_count": 4
+    },
+    {
+      "id": 8,
+      "name": "Cyber Security",
+      "slug": "cyber-security",
+      "category_id": 1,
+      "category": "Engineering Projects",
+      "project_count": 20,
+      "domain_count": 5
+    },
+    {
+      "id": 10,
+      "name": "B.Sc Computer Science / IT",
+      "slug": "b-sc-computer-science-it",
+      "category_id": 2,
+      "category": "Arts & Science Projects",
+      "project_count": 44,
+      "domain_count": 7
+    },
+    {
+      "id": 11,
+      "name": "BCA",
+      "slug": "bca",
+      "category_id": 2,
+      "category": "Arts & Science Projects",
+      "project_count": 16,
+      "domain_count": 4
+    },
+    {
+      "id": 13,
+      "name": "Data Science",
+      "slug": "data-science",
+      "category_id": 2,
+      "category": "Arts & Science Projects",
+      "project_count": 32,
+      "domain_count": 7
+    },
+    {
+      "id": 15,
+      "name": "Commerce",
+      "slug": "commerce",
+      "category_id": 2,
+      "category": "Arts & Science Projects",
+      "project_count": 17,
+      "domain_count": 4
+    },
+    {
+      "id": 16,
+      "name": "Mathematics",
+      "slug": "mathematics",
+      "category_id": 2,
+      "category": "Arts & Science Projects",
+      "project_count": 12,
+      "domain_count": 3
+    },
+    {
+      "id": 17,
+      "name": "Physics",
+      "slug": "physics",
+      "category_id": 2,
+      "category": "Arts & Science Projects",
+      "project_count": 13,
+      "domain_count": 3
+    },
+    {
+      "id": 18,
+      "name": "Chemistry",
+      "slug": "chemistry",
+      "category_id": 2,
+      "category": "Arts & Science Projects",
+      "project_count": 12,
+      "domain_count": 3
+    },
+    {
+      "id": 19,
+      "name": "Biotechnology",
+      "slug": "biotechnology",
+      "category_id": 2,
+      "category": "Arts & Science Projects",
+      "project_count": 12,
+      "domain_count": 3
+    },
+    {
+      "id": 21,
+      "name": "Biomedical",
+      "slug": "biomedical",
+      "category_id": 3,
+      "category": "Medical Projects",
+      "project_count": 16,
+      "domain_count": 4
+    },
+    {
+      "id": 22,
+      "name": "Healthcare",
+      "slug": "healthcare",
+      "category_id": 3,
+      "category": "Medical Projects",
+      "project_count": 16,
+      "domain_count": 4
+    },
+    {
+      "id": 23,
+      "name": "Medical Image Processing",
+      "slug": "medical-image-processing",
+      "category_id": 3,
+      "category": "Medical Projects",
+      "project_count": 17,
+      "domain_count": 4
+    },
+    {
+      "id": 24,
+      "name": "AI in Healthcare",
+      "slug": "ai-in-healthcare",
+      "category_id": 3,
+      "category": "Medical Projects",
+      "project_count": 16,
+      "domain_count": 4
+    },
+    {
+      "id": 25,
+      "name": "Health Monitoring",
+      "slug": "health-monitoring",
+      "category_id": 3,
+      "category": "Medical Projects",
+      "project_count": 16,
+      "domain_count": 4
+    },
+    {
+      "id": 26,
+      "name": "Medical Technology",
+      "slug": "medical-technology",
+      "category_id": 3,
+      "category": "Medical Projects",
+      "project_count": 12,
+      "domain_count": 3
+    },
+    {
+      "id": 27,
+      "name": "Hospital Management",
+      "slug": "hospital-management",
+      "category_id": 3,
+      "category": "Medical Projects",
+      "project_count": 16,
+      "domain_count": 4
+    }
+  ],
+  "removedDomainRows": [],
+  "dataScienceRows": [
+    {
+      "id": 228,
+      "title": "Retail Sales Analytics Dashboard",
+      "domain": "Data Analytics"
+    },
+    {
+      "id": 229,
+      "title": "Public Transport Passenger Analytics",
+      "domain": "Data Analytics"
+    },
+    {
+      "id": 230,
+      "title": "Campus Library Usage Analytics",
+      "domain": "Data Analytics"
+    },
+    {
+      "id": 231,
+      "title": "Local Business Review Analytics",
+      "domain": "Data Analytics"
+    },
+    {
+      "id": 232,
+      "title": "Customer Churn Prediction Model",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 233,
+      "title": "House Price Prediction Model",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 234,
+      "title": "Loan Default Risk Classifier",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 235,
+      "title": "Movie Recommendation Engine",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 236,
+      "title": "Interactive Census Data Dashboard",
+      "domain": "Visualization"
+    },
+    {
+      "id": 237,
+      "title": "Public Health Data Visualization Dashboard",
+      "domain": "Visualization"
+    },
+    {
+      "id": 238,
+      "title": "Sports Performance Visualization Dashboard",
+      "domain": "Visualization"
+    },
+    {
+      "id": 239,
+      "title": "Election Result Visualization Dashboard",
+      "domain": "Visualization"
+    },
+    {
+      "id": 240,
+      "title": "Social Media Trend Aggregation Dashboard",
+      "domain": "Big Data"
+    },
+    {
+      "id": 241,
+      "title": "E-Commerce Clickstream Analytics",
+      "domain": "Big Data"
+    },
+    {
+      "id": 242,
+      "title": "Smart City Sensor Data Pipeline",
+      "domain": "Big Data"
+    },
+    {
+      "id": 243,
+      "title": "Public Health Record Analytics Pipeline",
+      "domain": "Big Data"
+    },
+    {
+      "id": 244,
+      "title": "AI-Based Intelligent Tutoring System",
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "id": 245,
+      "title": "AI-Powered Resume Screening Assistant",
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "id": 246,
+      "title": "AI-Driven Inventory Planner",
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "id": 247,
+      "title": "AI-Based Smart Traffic Advisor",
+      "domain": "Artificial Intelligence"
+    },
+    {
+      "id": 248,
+      "title": "Spam Email Classifier",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 249,
+      "title": "Credit Scoring Model",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 250,
+      "title": "Predictive Maintenance for Office Equipment",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 251,
+      "title": "Student Engagement Prediction",
+      "domain": "Machine Learning"
+    },
+    {
+      "id": 252,
+      "title": "Automatic Essay Scoring System",
+      "domain": "NLP"
+    },
+    {
+      "id": 253,
+      "title": "Multilingual Document Summarizer",
+      "domain": "NLP"
+    },
+    {
+      "id": 254,
+      "title": "Sentiment Analysis for Product Reviews",
+      "domain": "NLP"
+    },
+    {
+      "id": 255,
+      "title": "Grammar Correction Assistant",
+      "domain": "NLP"
+    },
+    {
+      "id": 256,
+      "title": "Handwritten Digit Recognition System",
+      "domain": "Computer Vision"
+    },
+    {
+      "id": 257,
+      "title": "Face Attendance System for Small Classes",
+      "domain": "Computer Vision"
+    },
+    {
+      "id": 258,
+      "title": "Object Counting from CCTV Frames",
+      "domain": "Computer Vision"
+    },
+    {
+      "id": 259,
+      "title": "Document Scanner with Perspective Correction",
+      "domain": "Computer Vision"
+    }
+  ],
+  "bcaRows": [
+    {
+      "id": 16,
+      "title": "Digital Library for Rural Schools",
+      "domain": "Web Development"
+    },
+    {
+      "id": 197,
+      "title": "College Assignment Submission Portal",
+      "domain": "Web Development"
+    },
+    {
+      "id": 198,
+      "title": "Local Business Directory Website",
+      "domain": "Web Development"
+    },
+    {
+      "id": 199,
+      "title": "Online Notice and Event Portal",
+      "domain": "Web Development"
+    },
+    {
+      "id": 200,
+      "title": "College Timetable Mobile App",
+      "domain": "Mobile App Development"
+    },
+    {
+      "id": 201,
+      "title": "Campus Tour Guide Mobile App",
+      "domain": "Mobile App Development"
+    },
+    {
+      "id": 202,
+      "title": "Local Language Learning App",
+      "domain": "Mobile App Development"
+    },
+    {
+      "id": 203,
+      "title": "Small Shop Billing Mobile App",
+      "domain": "Mobile App Development"
+    },
+    {
+      "id": 204,
+      "title": "Hostel Room Allocation Database",
+      "domain": "Database Systems"
+    },
+    {
+      "id": 205,
+      "title": "Customer Membership Database",
+      "domain": "Database Systems"
+    },
+    {
+      "id": 206,
+      "title": "Grocery Store Inventory Database",
+      "domain": "Database Systems"
+    },
+    {
+      "id": 207,
+      "title": "Vehicle Service Record Database",
+      "domain": "Database Systems"
+    },
+    {
+      "id": 208,
+      "title": "Agile Project Tracking Tool",
+      "domain": "Software Engineering"
+    },
+    {
+      "id": 209,
+      "title": "Bug Reporting and Issue Tracker",
+      "domain": "Software Engineering"
+    },
+    {
+      "id": 210,
+      "title": "Requirement Traceability Matrix Tool",
+      "domain": "Software Engineering"
+    },
+    {
+      "id": 211,
+      "title": "Software Test Case Management System",
+      "domain": "Software Engineering"
+    }
+  ]
+}

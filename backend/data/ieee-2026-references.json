@@ -1,0 +1,3892 @@
+{
+  "IEEE_CSE_01": {
+    "project_title": "Multi-Agent AI System for Autonomous Task Planning and Execution",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:12.820Z",
+    "selected": {
+      "title": "Optimizing Parallel Task Execution for Multi-Agent Mission Planning",
+      "year": 2023,
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2023.3254900",
+      "url": "https://doi.org/10.1109/access.2023.3254900",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Optimizing Parallel Task Execution for Multi-Agent Mission Planning",
+        "year": 2023,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2023.3254900",
+        "url": "https://doi.org/10.1109/access.2023.3254900",
+        "score": 0.83
+      },
+      {
+        "title": "Autonomous Task Planning for Heterogeneous Multi-Agent Systems",
+        "year": 2023,
+        "venue": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+        "doi": "10.1109/icra48891.2023.10161180",
+        "url": "https://doi.org/10.1109/icra48891.2023.10161180",
+        "score": 0.83
+      },
+      {
+        "title": "Adaptive Agentic AI Frameworks for Autonomous Task Planning and Parallel Execution",
+        "year": 2026,
+        "venue": "2026 International Artificial Intelligence Technology Conference (AITC)",
+        "doi": "10.1109/aitc70732.2026.11666578",
+        "url": "https://doi.org/10.1109/aitc70732.2026.11666578",
+        "score": 0.67
+      },
+      {
+        "title": "Multi-Agent Planning and Execution Monitoring : Application to Highway Traffic",
+        "year": null,
+        "venue": "Proceedings of the Third AnnualConference of AI, Simulation, and Planning in High Autonomy Syslems 'Integrating Perception, Planning and Action'.",
+        "doi": "10.1109/aihas.1992.636885",
+        "url": "https://doi.org/10.1109/aihas.1992.636885",
+        "score": 0.67
+      },
+      {
+        "title": "A multi-robot task planning system minimizing the total execution time for hospital service",
+        "year": 2010,
+        "venue": "ICCAS 2010",
+        "doi": "10.1109/iccas.2010.5669880",
+        "url": "https://doi.org/10.1109/iccas.2010.5669880",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CSE_02": {
+    "project_title": "AI-Based Deepfake Image and Video Detection",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:14.452Z",
+    "selected": {
+      "title": "Deepfake Video Detection Based on Image Source Anomaly",
+      "year": 2024,
+      "venue": "2024 IEEE 2nd International Conference on Image Processing and Computer Applications (ICIPCA)",
+      "doi": "10.1109/icipca61593.2024.10709022",
+      "url": "https://doi.org/10.1109/icipca61593.2024.10709022",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Deepfake Video Detection Based on Image Source Anomaly",
+        "year": 2024,
+        "venue": "2024 IEEE 2nd International Conference on Image Processing and Computer Applications (ICIPCA)",
+        "doi": "10.1109/icipca61593.2024.10709022",
+        "url": "https://doi.org/10.1109/icipca61593.2024.10709022",
+        "score": 1
+      },
+      {
+        "title": "Quad-Stream Multimodal Deepfake Detection: Addressing Domain Shift Across Image, Video and Audio Modalities",
+        "year": 2026,
+        "venue": "2026 IEEE Conference on Generative AI for Secure Systems (GAISS)",
+        "doi": "10.1109/gaiss66401.2026.11779692",
+        "url": "https://doi.org/10.1109/gaiss66401.2026.11779692",
+        "score": 1
+      },
+      {
+        "title": "Attention-Based Deep Learning Framework for Robust Deepfake Image and Video Detection",
+        "year": 2026,
+        "venue": "2026 International Conference on Secure IoT and Cybersecurity (ICOSICS)",
+        "doi": "10.1109/icosics70095.2026.11746747",
+        "url": "https://doi.org/10.1109/icosics70095.2026.11746747",
+        "score": 1
+      },
+      {
+        "title": "Adversarial Robustness of CNN-Based Architectures for Deepfake Image Detection",
+        "year": 2026,
+        "venue": "2026 IEEE World AI IoT Congress (AIIoT)",
+        "doi": "10.1109/aiiot68874.2026.11569588",
+        "url": "https://doi.org/10.1109/aiiot68874.2026.11569588",
+        "score": 0.75
+      },
+      {
+        "title": "Generalized Deepfake Detection for Video Communication",
+        "year": 2025,
+        "venue": "2025 International Conference on Visual Communications and Image Processing (VCIP)",
+        "doi": "10.1109/vcip67698.2025.11396908",
+        "url": "https://doi.org/10.1109/vcip67698.2025.11396908",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_CSE_03": {
+    "project_title": "Explainable AI for Early Disease Prediction",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:16.254Z",
+    "selected": {
+      "title": "Explainable AI-Based Early Disease Prediction System",
+      "year": 2026,
+      "venue": "2026 Conference on Latest Innovations in Computing and Knowledge (CLICK)",
+      "doi": "10.1109/click68749.2026.11741704",
+      "url": "https://doi.org/10.1109/click68749.2026.11741704",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Explainable AI-Based Early Disease Prediction System",
+        "year": 2026,
+        "venue": "2026 Conference on Latest Innovations in Computing and Knowledge (CLICK)",
+        "doi": "10.1109/click68749.2026.11741704",
+        "url": "https://doi.org/10.1109/click68749.2026.11741704",
+        "score": 1
+      },
+      {
+        "title": "Explainable AI Framework for Early Lifestyle Disease Prediction",
+        "year": 2026,
+        "venue": "2026 International Conference on Computing Theory and Wireless Communications (ICCTWC)",
+        "doi": "10.1109/icctwc68241.2026.11583201",
+        "url": "https://doi.org/10.1109/icctwc68241.2026.11583201",
+        "score": 1
+      },
+      {
+        "title": "Adaptive Explainable AI Framework for Personalized Risk Assessment and Early Disease Prediction",
+        "year": 2026,
+        "venue": "2026 International Conference on AI-Driven Innovations &amp; Applications (IC-AIDA)",
+        "doi": "10.1109/ic-aida68291.2026.11564111",
+        "url": "https://doi.org/10.1109/ic-aida68291.2026.11564111",
+        "score": 1
+      },
+      {
+        "title": "Leveraging Explainable AI for Early Risk Prediction and Type Classification for Leukemia: Insights using Clinical Data from Pakistan_supp1-3531294.pdf",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/jbhi.2025.3531294/mm1",
+        "url": "https://doi.org/10.1109/jbhi.2025.3531294/mm1",
+        "score": 0.75
+      },
+      {
+        "title": "Explainable AI-Based Early Prostate Cancer Prediction Using Machine Learning Models",
+        "year": 2026,
+        "venue": "2026 International Conference on Next Generation Electronics (NELEX)",
+        "doi": "10.1109/nelex69209.2026.11590197",
+        "url": "https://doi.org/10.1109/nelex69209.2026.11590197",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_CSE_04": {
+    "project_title": "Intelligent Code Review and Vulnerability Detection Using LLM",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:17.816Z",
+    "selected": {
+      "title": "Intelligent Code Review and Vulnerability Localization Based on Large-Scale Pre-Trained Language Models (LLM)",
+      "year": 2026,
+      "venue": "2026 2nd International Conference on Electrical Automation and Artificial Intelligence (ICEAAI)",
+      "doi": "10.1109/iceaai68945.2026.11442374",
+      "url": "https://doi.org/10.1109/iceaai68945.2026.11442374",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Intelligent Code Review and Vulnerability Localization Based on Large-Scale Pre-Trained Language Models (LLM)",
+        "year": 2026,
+        "venue": "2026 2nd International Conference on Electrical Automation and Artificial Intelligence (ICEAAI)",
+        "doi": "10.1109/iceaai68945.2026.11442374",
+        "url": "https://doi.org/10.1109/iceaai68945.2026.11442374",
+        "score": 0.83
+      },
+      {
+        "title": "CID4IoT: IoT-Oriented Command Injection Vulnerability Detection Based on Critical Code Extraction and LLM-Analysis_supp1-3662325.pdf",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/jiot.2026.3662325/mm1",
+        "url": "https://doi.org/10.1109/jiot.2026.3662325/mm1",
+        "score": 0.67
+      },
+      {
+        "title": "LLM Agentic Workflow for Automated Vulnerability Detection and Remediation in Infrastructure-as-Code",
+        "year": 2025,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2025.3560911",
+        "url": "https://doi.org/10.1109/access.2025.3560911",
+        "score": 0.67
+      },
+      {
+        "title": "Exploration On Prompting LLM With Code-Specific Information For Vulnerability Detection",
+        "year": 2024,
+        "venue": "2024 IEEE International Conference on Software Services Engineering (SSE)",
+        "doi": "10.1109/sse62657.2024.00049",
+        "url": "https://doi.org/10.1109/sse62657.2024.00049",
+        "score": 0.67
+      },
+      {
+        "title": "LLaVul: A Multimodal LLM for Interpretable Vulnerability Reasoning about Source Code",
+        "year": 2025,
+        "venue": "2025 5th Intelligent Cybersecurity Conference (ICSC)",
+        "doi": "10.1109/icsc65596.2025.11140501",
+        "url": "https://doi.org/10.1109/icsc65596.2025.11140501",
+        "score": 0.5
+      }
+    ]
+  },
+  "IEEE_CSE_05": {
+    "project_title": "RAG-Based AI Assistant for College Documents",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:19.462Z",
+    "selected": {
+      "title": "LearnForge: An AI-Powered Intelligent Learning Assistant with RAG-Based Document Intelligence",
+      "year": 2026,
+      "venue": "2026 2nd International Conference on Intelligent Systems and Computational Networks (ICISCN)",
+      "doi": "10.1109/iciscn67954.2026.11566245",
+      "url": "https://doi.org/10.1109/iciscn67954.2026.11566245",
+      "score": 0.5
+    },
+    "candidates": [
+      {
+        "title": "LearnForge: An AI-Powered Intelligent Learning Assistant with RAG-Based Document Intelligence",
+        "year": 2026,
+        "venue": "2026 2nd International Conference on Intelligent Systems and Computational Networks (ICISCN)",
+        "doi": "10.1109/iciscn67954.2026.11566245",
+        "url": "https://doi.org/10.1109/iciscn67954.2026.11566245",
+        "score": 0.5
+      },
+      {
+        "title": "AI-Powered DevOps Troubleshooting Assistant Using RAG and Infrastructure Log Analysis",
+        "year": 2026,
+        "venue": "2026 IEEE Conference on Generative AI for Secure Systems (GAISS)",
+        "doi": "10.1109/gaiss66401.2026.11779603",
+        "url": "https://doi.org/10.1109/gaiss66401.2026.11779603",
+        "score": 0.5
+      },
+      {
+        "title": "CareReport: An Empathetic AI-based RAG-driven Medical Report Assistant",
+        "year": 2025,
+        "venue": "2025 International Conference on Intelligent Systems and Pioneering Innovations in Robotics and Electric Mobility (INSPIRE)",
+        "doi": "10.1109/inspire67328.2025.11300586",
+        "url": "https://doi.org/10.1109/inspire67328.2025.11300586",
+        "score": 0.5
+      },
+      {
+        "title": "AI Medical Health Assistant: Rag Approach",
+        "year": 2025,
+        "venue": "2025 International Conference on Information, Implementation, and Innovation in Technology (I2ITCON)",
+        "doi": "10.1109/i2itcon65200.2025.11210469",
+        "url": "https://doi.org/10.1109/i2itcon65200.2025.11210469",
+        "score": 0.5
+      },
+      {
+        "title": "RAG Enabled AI Based Healthcare Assistant for Cardiovascular Symptom Analysis and Recommendation",
+        "year": 2026,
+        "venue": "2026 International Conference on Data Science and Business Systems (ICDSBS)",
+        "doi": "10.1109/icdsbs69077.2026.11634682",
+        "url": "https://doi.org/10.1109/icdsbs69077.2026.11634682",
+        "score": 0.5
+      }
+    ]
+  },
+  "IEEE_CSE_06": {
+    "project_title": "Federated Learning for Privacy-Preserving Machine Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:21.067Z",
+    "selected": {
+      "title": "Privacy Preserving Machine Learning Workflow: from Anonymization to Personalized Differential Privacy Budgets in Federated Learning",
+      "year": 2026,
+      "venue": "2026 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+      "doi": "10.1109/flics70075.2026.11621941",
+      "url": "https://doi.org/10.1109/flics70075.2026.11621941",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Privacy Preserving Machine Learning Workflow: from Anonymization to Personalized Differential Privacy Budgets in Federated Learning",
+        "year": 2026,
+        "venue": "2026 2nd International Conference on Federated Learning and Intelligent Computing Systems (FLICS)",
+        "doi": "10.1109/flics70075.2026.11621941",
+        "url": "https://doi.org/10.1109/flics70075.2026.11621941",
+        "score": 1
+      },
+      {
+        "title": "Preserving User Privacy for Machine Learning: Local Differential Privacy or Federated Machine Learning?",
+        "year": 2020,
+        "venue": "IEEE Intelligent Systems",
+        "doi": "10.1109/mis.2020.3010335",
+        "url": "https://doi.org/10.1109/mis.2020.3010335",
+        "score": 1
+      },
+      {
+        "title": "Federated Learning: Achieving Scalable and Privacy-Preserving Machine Learning",
+        "year": 2023,
+        "venue": "2023 Seventh International Conference on Image Information Processing (ICIIP)",
+        "doi": "10.1109/iciip61524.2023.10537624",
+        "url": "https://doi.org/10.1109/iciip61524.2023.10537624",
+        "score": 1
+      },
+      {
+        "title": "Privacy-Preserving Machine Learning Using Federated Learning and Secure Aggregation",
+        "year": 2020,
+        "venue": "2020 12th International Conference on Electronics, Computers and Artificial Intelligence (ECAI)",
+        "doi": "10.1109/ecai50035.2020.9223127",
+        "url": "https://doi.org/10.1109/ecai50035.2020.9223127",
+        "score": 1
+      },
+      {
+        "title": "FedSent: Federated Learning-Based Privacy-Preserving English Sentiment Analysis",
+        "year": 2025,
+        "venue": "2025 6th International Conference on Machine Learning and Computer Application (ICMLCA)",
+        "doi": "10.1109/icmlca66850.2025.11336345",
+        "url": "https://doi.org/10.1109/icmlca66850.2025.11336345",
+        "score": 0.8
+      }
+    ]
+  },
+  "IEEE_CSE_07": {
+    "project_title": "AI-Based Crop Disease Detection and Severity Analysis",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:22.680Z",
+    "selected": {
+      "title": "Enhancing Disease Impact Analysis Through Deep Learning Methods for Temperature–Based Crop Disease Detection",
+      "year": 2024,
+      "venue": "2024 International Conference on Emerging Research in Computational Science (ICERCS)",
+      "doi": "10.1109/icercs63125.2024.10895798",
+      "url": "https://doi.org/10.1109/icercs63125.2024.10895798",
+      "score": 0.8
+    },
+    "candidates": [
+      {
+        "title": "Enhancing Disease Impact Analysis Through Deep Learning Methods for Temperature–Based Crop Disease Detection",
+        "year": 2024,
+        "venue": "2024 International Conference on Emerging Research in Computational Science (ICERCS)",
+        "doi": "10.1109/icercs63125.2024.10895798",
+        "url": "https://doi.org/10.1109/icercs63125.2024.10895798",
+        "score": 0.8
+      },
+      {
+        "title": "AI Based Automatic Crop Disease Detection System",
+        "year": 2021,
+        "venue": "2021 IEEE International Conference on Electronics, Computing and Communication Technologies (CONECCT)",
+        "doi": "10.1109/conecct52877.2021.9622700",
+        "url": "https://doi.org/10.1109/conecct52877.2021.9622700",
+        "score": 0.75
+      },
+      {
+        "title": "Explainable AI for Crop disease detection",
+        "year": 2022,
+        "venue": "2022 4th International Conference on Advances in Computing, Communication Control and Networking (ICAC3N)",
+        "doi": "10.1109/icac3n56670.2022.10074303",
+        "url": "https://doi.org/10.1109/icac3n56670.2022.10074303",
+        "score": 0.75
+      },
+      {
+        "title": "AI-Based Crop Disease Detection: Evaluation of Wheat Rust Disease Detection and Classification Using Deep Learning and Machine Learning Approaches",
+        "year": 2023,
+        "venue": "2023 31st Irish Conference on Artificial Intelligence and Cognitive Science (AICS)",
+        "doi": "10.1109/aics60730.2023.10470635",
+        "url": "https://doi.org/10.1109/aics60730.2023.10470635",
+        "score": 0.6
+      },
+      {
+        "title": "Edge AI-Based Real-Time Crop Disease Detection in Smart Agriculture",
+        "year": 2026,
+        "venue": "2026 IEEE 9th Information Technology and Mechatronics Engineering Conference (ITOEC)",
+        "doi": "10.1109/itoec69754.2026.11732700",
+        "url": "https://doi.org/10.1109/itoec69754.2026.11732700",
+        "score": 0.6
+      }
+    ]
+  },
+  "IEEE_CSE_08": {
+    "project_title": "Smart Resume Ranking and Job Recommendation System",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:24.308Z",
+    "selected": {
+      "title": "Smart Talents Recruiter - Resume Ranking and Recommendation System",
+      "year": 2018,
+      "venue": "2018 IEEE International Conference on Information and Automation for Sustainability (ICIAfS)",
+      "doi": "10.1109/iciafs.2018.8913392",
+      "url": "https://doi.org/10.1109/iciafs.2018.8913392",
+      "score": 0.8
+    },
+    "candidates": [
+      {
+        "title": "Smart Talents Recruiter - Resume Ranking and Recommendation System",
+        "year": 2018,
+        "venue": "2018 IEEE International Conference on Information and Automation for Sustainability (ICIAfS)",
+        "doi": "10.1109/iciafs.2018.8913392",
+        "url": "https://doi.org/10.1109/iciafs.2018.8913392",
+        "score": 0.8
+      },
+      {
+        "title": "Development of a Recommendation System for Resume Tracking and Job Suggestions",
+        "year": 2024,
+        "venue": "2024 3rd Edition of IEEE Delhi Section Flagship Conference (DELCON)",
+        "doi": "10.1109/delcon64804.2024.10866841",
+        "url": "https://doi.org/10.1109/delcon64804.2024.10866841",
+        "score": 0.6
+      },
+      {
+        "title": "CVision: An AI-Powered System for Smart Resume Enhancement and Job Role Alignment",
+        "year": 2025,
+        "venue": "2025 IEEE International Conference on Advanced Computing Technologies (ICACT)",
+        "doi": "10.1109/icact67549.2025.11351516",
+        "url": "https://doi.org/10.1109/icact67549.2025.11351516",
+        "score": 0.6
+      },
+      {
+        "title": "Resume Parser and Job Recommendation System using Machine Learning",
+        "year": 2024,
+        "venue": "2024 International Conference on Emerging Systems and Intelligent Computing (ESIC)",
+        "doi": "10.1109/esic60604.2024.10481635",
+        "url": "https://doi.org/10.1109/esic60604.2024.10481635",
+        "score": 0.6
+      },
+      {
+        "title": "AI- Powered Multi-Language Resume Analyzer And Job Recommendation System",
+        "year": 2026,
+        "venue": "2026 9th International Conference on Circuit, Power & Computing Technologies (ICCPCT)",
+        "doi": "10.1109/iccpct70290.2026.11654846",
+        "url": "https://doi.org/10.1109/iccpct70290.2026.11654846",
+        "score": 0.6
+      }
+    ]
+  },
+  "IEEE_CSE_09": {
+    "project_title": "AI-Based Real-Time Traffic Congestion Prediction",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:25.921Z",
+    "selected": {
+      "title": "GCN-LSTM-Assisted Real-Time Traffic Congestion Prediction: An Edge-Cloud Based Framework",
+      "year": 2025,
+      "venue": "2025 International Conference on Electronics and Computing, Communication Networking Automation Technologies (ICEC2NT)",
+      "doi": "10.1109/icec2nt65402.2025.11379941",
+      "url": "https://doi.org/10.1109/icec2nt65402.2025.11379941",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "GCN-LSTM-Assisted Real-Time Traffic Congestion Prediction: An Edge-Cloud Based Framework",
+        "year": 2025,
+        "venue": "2025 International Conference on Electronics and Computing, Communication Networking Automation Technologies (ICEC2NT)",
+        "doi": "10.1109/icec2nt65402.2025.11379941",
+        "url": "https://doi.org/10.1109/icec2nt65402.2025.11379941",
+        "score": 1
+      },
+      {
+        "title": "Congestion Aware Traffic Prediction System Based on Pipelined Time Variant Feature Selection for Improving Transportation of Real Time Service",
+        "year": 2023,
+        "venue": "2023 International Conference on Distributed Computing and Electrical Circuits and Electronics (ICDCECE)",
+        "doi": "10.1109/icdcece57866.2023.10150903",
+        "url": "https://doi.org/10.1109/icdcece57866.2023.10150903",
+        "score": 1
+      },
+      {
+        "title": "A Real-Time Urban Traffic Congestion Prediction Framework Based on Dynamic Risk Field and Multi-Source Data Fusion",
+        "year": 2025,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2025.3608954",
+        "url": "https://doi.org/10.1109/access.2025.3608954",
+        "score": 1
+      },
+      {
+        "title": "Edge AI for Smart Traffic Management Real-Time Deep Learning for Congestion Prediction and Optimization",
+        "year": 2025,
+        "venue": "2025 International Conference on Metaverse and Current Trends in Computing (ICMCTC)",
+        "doi": "10.1109/icmctc62214.2025.11196467",
+        "url": "https://doi.org/10.1109/icmctc62214.2025.11196467",
+        "score": 1
+      },
+      {
+        "title": "Edge-AI Enabled IoT Framework for Real-Time Urban Traffic Flow Prediction and Congestion Avoidance",
+        "year": 2026,
+        "venue": "2026 9th International Conference on Electronics, Materials Engineering &amp; Nano-Technology (IEMENTech)",
+        "doi": "10.1109/iementech202669403.2026.11434391",
+        "url": "https://doi.org/10.1109/iementech202669403.2026.11434391",
+        "score": 1
+      }
+    ]
+  },
+  "IEEE_CSE_10": {
+    "project_title": "Multimodal Emotion Recognition Using Audio and Facial Features",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:27.620Z",
+    "selected": {
+      "title": "Multimodal(Audio, Facial and Gesture) based Emotion Recognition challenge",
+      "year": 2020,
+      "venue": "2020 15th IEEE International Conference on Automatic Face and Gesture Recognition (FG 2020)",
+      "doi": "10.1109/fg47880.2020.00142",
+      "url": "https://doi.org/10.1109/fg47880.2020.00142",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Multimodal(Audio, Facial and Gesture) based Emotion Recognition challenge",
+        "year": 2020,
+        "venue": "2020 15th IEEE International Conference on Automatic Face and Gesture Recognition (FG 2020)",
+        "doi": "10.1109/fg47880.2020.00142",
+        "url": "https://doi.org/10.1109/fg47880.2020.00142",
+        "score": 0.83
+      },
+      {
+        "title": "Multimodal Infant Emotion Recognition Using Visual and Audio Features",
+        "year": 2024,
+        "venue": "2024 International Conference on Image Processing, Computer Vision and Machine Learning (ICICML)",
+        "doi": "10.1109/icicml63543.2024.10958090",
+        "url": "https://doi.org/10.1109/icicml63543.2024.10958090",
+        "score": 0.83
+      },
+      {
+        "title": "Multimodal Emotion Recognition: An Integrated Approach using Facial, Audio and Text Analysis",
+        "year": 2025,
+        "venue": "2025 Third International Conference on Augmented Intelligence and Sustainable Systems (ICAISS)",
+        "doi": "10.1109/icaiss61471.2025.11041993",
+        "url": "https://doi.org/10.1109/icaiss61471.2025.11041993",
+        "score": 0.83
+      },
+      {
+        "title": "Audio and Video-based Emotion Recognition using Multimodal Transformers",
+        "year": 2022,
+        "venue": "2022 26th International Conference on Pattern Recognition (ICPR)",
+        "doi": "10.1109/icpr56361.2022.9956730",
+        "url": "https://doi.org/10.1109/icpr56361.2022.9956730",
+        "score": 0.67
+      },
+      {
+        "title": "Multimodal Speech Emotion Recognition Using Audio and Text",
+        "year": 2018,
+        "venue": "2018 IEEE Spoken Language Technology Workshop (SLT)",
+        "doi": "10.1109/slt.2018.8639583",
+        "url": "https://doi.org/10.1109/slt.2018.8639583",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CSE_11": {
+    "project_title": "AI-Based Personalized Learning Recommendation System",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:29.199Z",
+    "selected": {
+      "title": "Design of English Learning AI System Based on Personalized Intelligent Recommendation",
+      "year": 2023,
+      "venue": "2023 IEEE 5th Eurasia Conference on IOT, Communication and Engineering (ECICE)",
+      "doi": "10.1109/ecice59523.2023.10383188",
+      "url": "https://doi.org/10.1109/ecice59523.2023.10383188",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Design of English Learning AI System Based on Personalized Intelligent Recommendation",
+        "year": 2023,
+        "venue": "2023 IEEE 5th Eurasia Conference on IOT, Communication and Engineering (ECICE)",
+        "doi": "10.1109/ecice59523.2023.10383188",
+        "url": "https://doi.org/10.1109/ecice59523.2023.10383188",
+        "score": 1
+      },
+      {
+        "title": "Personalized Recommendation Algorithm in AI-Assisted Learning System",
+        "year": 2024,
+        "venue": "2024 6th International Conference on Communications, Information System and Computer Engineering (CISCE)",
+        "doi": "10.1109/cisce62493.2024.10653402",
+        "url": "https://doi.org/10.1109/cisce62493.2024.10653402",
+        "score": 1
+      },
+      {
+        "title": "Research on AI based Personalized Recommendation System for Foreign Language Learning using k-Nearest Neighbours",
+        "year": 2025,
+        "venue": "2025 International Conference on Intelligent Systems and Computational Networks (ICISCN)",
+        "doi": "10.1109/iciscn64258.2025.10934182",
+        "url": "https://doi.org/10.1109/iciscn64258.2025.10934182",
+        "score": 1
+      },
+      {
+        "title": "DietGenie AI: A Deep Learning-Driven Personalized Dietary Recommendation System",
+        "year": 2025,
+        "venue": "2025 IEEE 4th International Conference for Advancement in Technology (ICONAT)",
+        "doi": "10.1109/iconat66879.2025.11362509",
+        "url": "https://doi.org/10.1109/iconat66879.2025.11362509",
+        "score": 1
+      },
+      {
+        "title": "Personalized Tourism Recommendation System Based on Collaborative Filtering and Recommendation Algorithms",
+        "year": 2024,
+        "venue": "2024 6th International Conference on Applied Machine Learning (ICAML)",
+        "doi": "10.1109/icaml64299.2024.00086",
+        "url": "https://doi.org/10.1109/icaml64299.2024.00086",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CSE_12": {
+    "project_title": "Cloud-Based Intelligent Document Processing System",
+    "status": "unavailable",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:30.807Z",
+    "selected": null,
+    "candidates": [
+      {
+        "title": "Design of Intelligent Zebra Crossing System Based on Cloud-network Convergence",
+        "year": 2022,
+        "venue": "2022 7th International Conference on Intelligent Computing and Signal Processing (ICSP)",
+        "doi": "10.1109/icsp54964.2022.9778393",
+        "url": "https://doi.org/10.1109/icsp54964.2022.9778393",
+        "score": 0.5
+      },
+      {
+        "title": "Cloud based Privacy Preserving efficient Document Storage and Retrieval Framework",
+        "year": 2015,
+        "venue": "2015 IEEE International Conference on Intelligent Computer Communication and Processing (ICCP)",
+        "doi": "10.1109/iccp.2015.7312713",
+        "url": "https://doi.org/10.1109/iccp.2015.7312713",
+        "score": 0.5
+      },
+      {
+        "title": "Image processing based degraded camera captured document enhancement for improved OCR accuracy",
+        "year": 2016,
+        "venue": "2016 6th International Conference - Cloud System and Big Data Engineering (Confluence)",
+        "doi": "10.1109/confluence.2016.7508160",
+        "url": "https://doi.org/10.1109/confluence.2016.7508160",
+        "score": 0.5
+      },
+      {
+        "title": "Document classification intelligent system in complex organizations",
+        "year": null,
+        "venue": "1997 IEEE International Conference on Intelligent Processing Systems (Cat. No.97TH8335)",
+        "doi": "10.1109/icips.1997.669385",
+        "url": "https://doi.org/10.1109/icips.1997.669385",
+        "score": 0.5
+      },
+      {
+        "title": "IoT-Based Intelligent Fish Farming Cloud System Using STM32 Microcontroller",
+        "year": 2025,
+        "venue": "2025 International Conference on Computers, Information Processing and Advanced Education (CIPAE)",
+        "doi": "10.1109/cipae66821.2025.00176",
+        "url": "https://doi.org/10.1109/cipae66821.2025.00176",
+        "score": 0.5
+      }
+    ],
+    "curated_reason": "Closest Crossref match was not a defensible match for this exact project concept."
+  },
+  "IEEE_CSE_13": {
+    "project_title": "Smart Data Analytics Platform for Predictive Business Intelligence",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:32.363Z",
+    "selected": {
+      "title": "AI-Driven Business Intelligence and Data Analytics Framework for Smart Tourism in Oman",
+      "year": 2026,
+      "venue": "2026 5th MEC International Conference on Advanced Data Analytics and Artificial Intelligence for Sustainable Smart Cities (ICADAAI)",
+      "doi": "10.1109/icadaai64945.2026.11679153",
+      "url": "https://doi.org/10.1109/icadaai64945.2026.11679153",
+      "score": 0.71
+    },
+    "candidates": [
+      {
+        "title": "AI-Driven Business Intelligence and Data Analytics Framework for Smart Tourism in Oman",
+        "year": 2026,
+        "venue": "2026 5th MEC International Conference on Advanced Data Analytics and Artificial Intelligence for Sustainable Smart Cities (ICADAAI)",
+        "doi": "10.1109/icadaai64945.2026.11679153",
+        "url": "https://doi.org/10.1109/icadaai64945.2026.11679153",
+        "score": 0.71
+      },
+      {
+        "title": "Proceedings on International Conference on Smart Data, Intelligence and Analytics (ICoSDIA 2026)",
+        "year": 2026,
+        "venue": "2026 International Conference on Smart Data, Intelligence, and Analytics (ICoSDIA)",
+        "doi": "10.1109/icosdia70683.2026.11690458",
+        "url": "https://doi.org/10.1109/icosdia70683.2026.11690458",
+        "score": 0.57
+      },
+      {
+        "title": "Proceedings on International Conference on Smart Data, Intelligence and Analytics (ICoSDIA 2026)",
+        "year": 2026,
+        "venue": "2026 International Conference on Smart Data, Intelligence, and Analytics (ICoSDIA)",
+        "doi": "10.1109/icosdia70683.2026.11690445",
+        "url": "https://doi.org/10.1109/icosdia70683.2026.11690445",
+        "score": 0.57
+      },
+      {
+        "title": "Proceedings on International Conference on Smart Data, Intelligence and Analytics (ICoSDIA 2026)",
+        "year": 2026,
+        "venue": "2026 International Conference on Smart Data, Intelligence, and Analytics (ICoSDIA)",
+        "doi": "10.1109/icosdia70683.2026.11690444",
+        "url": "https://doi.org/10.1109/icosdia70683.2026.11690444",
+        "score": 0.57
+      },
+      {
+        "title": "Predictive Analytics for Appliance Usage in Smart Homes",
+        "year": 2025,
+        "venue": "2025 International Conference on Business Intelligence for Technology Innovation (ICBITI)",
+        "doi": "10.1109/icbiti65527.2025.11500646",
+        "url": "https://doi.org/10.1109/icbiti65527.2025.11500646",
+        "score": 0.5
+      }
+    ]
+  },
+  "IEEE_CSE_14": {
+    "project_title": "AI-Based Customer Support Automation Using RAG",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:33.990Z",
+    "selected": {
+      "title": "CarbonWise CX: An Agentic AI Framework for Carbon-Aware Customer Support Analytics Using RAG and LLM-Based Code Generation",
+      "year": 2026,
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2026.3681110",
+      "url": "https://doi.org/10.1109/access.2026.3681110",
+      "score": 0.75
+    },
+    "candidates": [
+      {
+        "title": "CarbonWise CX: An Agentic AI Framework for Carbon-Aware Customer Support Analytics Using RAG and LLM-Based Code Generation",
+        "year": 2026,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2026.3681110",
+        "url": "https://doi.org/10.1109/access.2026.3681110",
+        "score": 0.75
+      },
+      {
+        "title": "Enterprise Service Cloud RAG Engine: Retrieval-Augmented Generation for AI-Powered Customer Support in Salesforce",
+        "year": 2026,
+        "venue": "2026 IEEE International Conference on Distributed Computing, VLSI, Electrical Circuits and Robotics (DISCOVER)",
+        "doi": "10.1109/discover70666.2026.11766540",
+        "url": "https://doi.org/10.1109/discover70666.2026.11766540",
+        "score": 0.75
+      },
+      {
+        "title": "Generative AI Based Chatbot for Customer IT Support Automation",
+        "year": 2025,
+        "venue": "2025 7th International Conference on Advancements in Computing (ICAC)",
+        "doi": "10.1109/icac69156.2025.11361517",
+        "url": "https://doi.org/10.1109/icac69156.2025.11361517",
+        "score": 0.75
+      },
+      {
+        "title": "Enhancing Conversational AI with LLMs for Customer Support Automation",
+        "year": 2024,
+        "venue": "2024 2nd International Conference on Self Sustainable Artificial Intelligence Systems (ICSSAS)",
+        "doi": "10.1109/icssas64001.2024.10760403",
+        "url": "https://doi.org/10.1109/icssas64001.2024.10760403",
+        "score": 0.75
+      },
+      {
+        "title": "A Modular RAG-Based Chatbot Framework for Grounded Technical Diagnostics and Automated Customer Support",
+        "year": 2026,
+        "venue": "2026 6th International Conference on Artificial Intelligence and Industrial Technology Applications (AIITA)",
+        "doi": "10.1109/aiita69518.2026.11567271",
+        "url": "https://doi.org/10.1109/aiita69518.2026.11567271",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_CSE_15": {
+    "project_title": "Secure Cloud File Sharing with AI-Based Threat Detection",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:35.908Z",
+    "selected": {
+      "title": "SaaS-based Secure File Sharing with AI-driven Threat Detection",
+      "year": 2026,
+      "venue": "2026 International Conference on Emerging Technologies and Future Innovations (ETFI)",
+      "doi": "10.1109/etfi68128.2026.11484095",
+      "url": "https://doi.org/10.1109/etfi68128.2026.11484095",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "SaaS-based Secure File Sharing with AI-driven Threat Detection",
+        "year": 2026,
+        "venue": "2026 International Conference on Emerging Technologies and Future Innovations (ETFI)",
+        "doi": "10.1109/etfi68128.2026.11484095",
+        "url": "https://doi.org/10.1109/etfi68128.2026.11484095",
+        "score": 0.83
+      },
+      {
+        "title": "Secure Cloud Storage and File Sharing",
+        "year": 2017,
+        "venue": "2017 IEEE International Conference on Smart Cloud (SmartCloud)",
+        "doi": "10.1109/smartcloud.2017.19",
+        "url": "https://doi.org/10.1109/smartcloud.2017.19",
+        "score": 0.8
+      },
+      {
+        "title": "Secure Remote Cloud File Sharing With Attribute-Based Access Control and Performance Optimization",
+        "year": 2023,
+        "venue": "IEEE Transactions on Cloud Computing",
+        "doi": "10.1109/tcc.2021.3104323",
+        "url": "https://doi.org/10.1109/tcc.2021.3104323",
+        "score": 0.67
+      },
+      {
+        "title": "Secure sharing of the part of file in private cloud",
+        "year": 2015,
+        "venue": "2015 Seventh International Conference on Advanced Computing (ICoAC)",
+        "doi": "10.1109/icoac.2015.7562782",
+        "url": "https://doi.org/10.1109/icoac.2015.7562782",
+        "score": 0.67
+      },
+      {
+        "title": "A Cloud-Based Secure File Sharing System with Blockchain-Based Immutable Logging",
+        "year": 2026,
+        "venue": "2026 Third International Conference on Networking and Communications (ICNWC)",
+        "doi": "10.1109/icnwc68145.2026.11518291",
+        "url": "https://doi.org/10.1109/icnwc68145.2026.11518291",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CSE_16": {
+    "project_title": "Intelligent Web Application Vulnerability Assessment System",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:37.567Z",
+    "selected": {
+      "title": "Hybrid Model for Web Application Vulnerability Assessment Using Decision Tree and Bayesian Belief Network",
+      "year": 2019,
+      "venue": "2019 IEEE International Conference on System, Computation, Automation and Networking (ICSCAN)",
+      "doi": "10.1109/icscan.2019.8878686",
+      "url": "https://doi.org/10.1109/icscan.2019.8878686",
+      "score": 0.8
+    },
+    "candidates": [
+      {
+        "title": "Hybrid Model for Web Application Vulnerability Assessment Using Decision Tree and Bayesian Belief Network",
+        "year": 2019,
+        "venue": "2019 IEEE International Conference on System, Computation, Automation and Networking (ICSCAN)",
+        "doi": "10.1109/icscan.2019.8878686",
+        "url": "https://doi.org/10.1109/icscan.2019.8878686",
+        "score": 0.8
+      },
+      {
+        "title": "Vulnerability Assessment and Penetration Testing of Web Application",
+        "year": 2017,
+        "venue": "2017 International Conference on Computing, Communication, Control and Automation (ICCUBEA)",
+        "doi": "10.1109/iccubea.2017.8463920",
+        "url": "https://doi.org/10.1109/iccubea.2017.8463920",
+        "score": 0.8
+      },
+      {
+        "title": "WEB-Based Interactive 3-D Design System Application",
+        "year": 2009,
+        "venue": "2009 Third International Symposium on Intelligent Information Technology Application",
+        "doi": "10.1109/iita.2009.413",
+        "url": "https://doi.org/10.1109/iita.2009.413",
+        "score": 0.67
+      },
+      {
+        "title": "Effort Estimates on Web Application Vulnerability Discovery",
+        "year": 2013,
+        "venue": "2013 46th Hawaii International Conference on System Sciences",
+        "doi": "10.1109/hicss.2013.190",
+        "url": "https://doi.org/10.1109/hicss.2013.190",
+        "score": 0.6
+      },
+      {
+        "title": "An Assessment Method for College Library Web Site Based on Neural Network",
+        "year": 2012,
+        "venue": "2012 Second International Conference on Intelligent System Design and Engineering Application",
+        "doi": "10.1109/isdea.2012.637",
+        "url": "https://doi.org/10.1109/isdea.2012.637",
+        "score": 0.4
+      }
+    ]
+  },
+  "IEEE_CSE_17": {
+    "project_title": "Blockchain-Based Digital Certificate Verification System",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:39.125Z",
+    "selected": {
+      "title": "Blockchain-Based Digital Certificate Verification System for Academic Credentials",
+      "year": 2026,
+      "venue": "2026 2nd International Conference on Distributed Systems, Computer Networks and Cybersecurity (ICDSCNC)",
+      "doi": "10.1109/icdscnc70670.2026.11746479",
+      "url": "https://doi.org/10.1109/icdscnc70670.2026.11746479",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Blockchain-Based Digital Certificate Verification System for Academic Credentials",
+        "year": 2026,
+        "venue": "2026 2nd International Conference on Distributed Systems, Computer Networks and Cybersecurity (ICDSCNC)",
+        "doi": "10.1109/icdscnc70670.2026.11746479",
+        "url": "https://doi.org/10.1109/icdscnc70670.2026.11746479",
+        "score": 1
+      },
+      {
+        "title": "BlockCert: A Blockchain-Assisted QR-Based Digital Certificate Issuance and Verification Framework",
+        "year": 2026,
+        "venue": "2026 International Conference on System, Computation, Automation and Networking (ICSCAN)",
+        "doi": "10.1109/icscan66520.2026.11588496",
+        "url": "https://doi.org/10.1109/icscan66520.2026.11588496",
+        "score": 1
+      },
+      {
+        "title": "Design and Analysis of Digital Certificate Verification and Validation using Blockchain-based Technology",
+        "year": 2023,
+        "venue": "2023 Eighth International Conference on Science Technology Engineering and Mathematics (ICONSTEM)",
+        "doi": "10.1109/iconstem56934.2023.10142400",
+        "url": "https://doi.org/10.1109/iconstem56934.2023.10142400",
+        "score": 1
+      },
+      {
+        "title": "BLOCOVID: A blockchain-based COVID-19 digital vaccination certificate verification system",
+        "year": 2022,
+        "venue": "2022 International Conference on Engineering and Emerging Technologies (ICEET)",
+        "doi": "10.1109/iceet56468.2022.10007366",
+        "url": "https://doi.org/10.1109/iceet56468.2022.10007366",
+        "score": 1
+      },
+      {
+        "title": "Blockchain based Certificate Verification System in Hiring Process",
+        "year": 2026,
+        "venue": "2026 7th International Conference on Smart Systems and Inventive Technology (ICSSIT)",
+        "doi": "10.1109/icssit69151.2026.11656606",
+        "url": "https://doi.org/10.1109/icssit69151.2026.11656606",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_CSE_18": {
+    "project_title": "AI-Based E-Commerce Product Recommendation Engine",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:40.788Z",
+    "selected": {
+      "title": "AI Driven E – Commerce Product Recommendation",
+      "year": 2023,
+      "venue": "2023 6th International Conference on Contemporary Computing and Informatics (IC3I)",
+      "doi": "10.1109/ic3i59117.2023.10397621",
+      "url": "https://doi.org/10.1109/ic3i59117.2023.10397621",
+      "score": 0.75
+    },
+    "candidates": [
+      {
+        "title": "AI Driven E – Commerce Product Recommendation",
+        "year": 2023,
+        "venue": "2023 6th International Conference on Contemporary Computing and Informatics (IC3I)",
+        "doi": "10.1109/ic3i59117.2023.10397621",
+        "url": "https://doi.org/10.1109/ic3i59117.2023.10397621",
+        "score": 0.75
+      },
+      {
+        "title": "E-commerce Product Recommendation Based on Product Specification and Similarity",
+        "year": 2021,
+        "venue": "2021 International Conference on Innovation and Intelligence for Informatics, Computing, and Technologies (3ICT)",
+        "doi": "10.1109/3ict53449.2021.9581471",
+        "url": "https://doi.org/10.1109/3ict53449.2021.9581471",
+        "score": 0.75
+      },
+      {
+        "title": "Product Rank Based Search Engine for E-Commerce",
+        "year": 2018,
+        "venue": "2018 3rd International Conference for Convergence in Technology (I2CT)",
+        "doi": "10.1109/i2ct.2018.8529503",
+        "url": "https://doi.org/10.1109/i2ct.2018.8529503",
+        "score": 0.75
+      },
+      {
+        "title": "Weighted product Taxonomy for Mobile-Commerce site in Recommendation of Product based on Heuristic Approach",
+        "year": 2019,
+        "venue": "2019 International Conference on Intelligent Computing and Control Systems (ICCS)",
+        "doi": "10.1109/iccs45141.2019.9065437",
+        "url": "https://doi.org/10.1109/iccs45141.2019.9065437",
+        "score": 0.75
+      },
+      {
+        "title": "E-Commerce Product Recommendation Method Based on Collaborative Filtering Technology",
+        "year": 2016,
+        "venue": "2016 International Conference on Smart Grid and Electrical Automation (ICSGEA)",
+        "doi": "10.1109/icsgea.2016.81",
+        "url": "https://doi.org/10.1109/icsgea.2016.81",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_CSE_19": {
+    "project_title": "Automated Database Query Optimization Using Machine Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:42.388Z",
+    "selected": {
+      "title": "Research on Improving the Performance of Query Optimization Framework Based on Machine Learning in Database Management System",
+      "year": 2025,
+      "venue": "2025 IEEE 4th World Conference on Applied Intelligence and Computing (AIC)",
+      "doi": "10.1109/aic66080.2025.11212142",
+      "url": "https://doi.org/10.1109/aic66080.2025.11212142",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Research on Improving the Performance of Query Optimization Framework Based on Machine Learning in Database Management System",
+        "year": 2025,
+        "venue": "2025 IEEE 4th World Conference on Applied Intelligence and Computing (AIC)",
+        "doi": "10.1109/aic66080.2025.11212142",
+        "url": "https://doi.org/10.1109/aic66080.2025.11212142",
+        "score": 0.83
+      },
+      {
+        "title": "Learning techniques for query optimization in federated database systems",
+        "year": null,
+        "venue": "International Workshop on Industrial Applications of Machine Intelligence and Vision",
+        "doi": "10.1109/miv.1989.40523",
+        "url": "https://doi.org/10.1109/miv.1989.40523",
+        "score": 0.67
+      },
+      {
+        "title": "Predicting if SQL Injection Query can get access to Database using machine learning techniques",
+        "year": 2025,
+        "venue": "2025 6th International Conference on Recent Advances in Information Technology (RAIT)",
+        "doi": "10.1109/rait65068.2025.11088918",
+        "url": "https://doi.org/10.1109/rait65068.2025.11088918",
+        "score": 0.67
+      },
+      {
+        "title": "Automated EJB client code generation using database query rewriting",
+        "year": null,
+        "venue": "Seventh International Database Engineering and Applications Symposium, 2003. Proceedings.",
+        "doi": "10.1109/ideas.2003.1214941",
+        "url": "https://doi.org/10.1109/ideas.2003.1214941",
+        "score": 0.5
+      },
+      {
+        "title": "Marathi Language Query Interface (MLQI) for GIS database using OpenAI",
+        "year": 2024,
+        "venue": "2024 Intelligent Systems and Machine Learning Conference (ISML)",
+        "doi": "10.1109/isml60050.2024.11007416",
+        "url": "https://doi.org/10.1109/isml60050.2024.11007416",
+        "score": 0.33
+      }
+    ]
+  },
+  "IEEE_CSE_20": {
+    "project_title": "Smart Workflow Automation Using AI Agents",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:43.954Z",
+    "selected": {
+      "title": "Smart CRM AI-Driven Sales, Fulfilment and Workflow Automation with Dynamics 365",
+      "year": 2025,
+      "venue": "2025 IEEE 11th International Conference on Computing, Engineering and Design (ICCED)",
+      "doi": "10.1109/icced68324.2025.11324954",
+      "url": "https://doi.org/10.1109/icced68324.2025.11324954",
+      "score": 0.75
+    },
+    "candidates": [
+      {
+        "title": "Smart CRM AI-Driven Sales, Fulfilment and Workflow Automation with Dynamics 365",
+        "year": 2025,
+        "venue": "2025 IEEE 11th International Conference on Computing, Engineering and Design (ICCED)",
+        "doi": "10.1109/icced68324.2025.11324954",
+        "url": "https://doi.org/10.1109/icced68324.2025.11324954",
+        "score": 0.75
+      },
+      {
+        "title": "AI-Driven UI Automation Using Stitch: A Workflow-Based Design Generation Approach",
+        "year": 2026,
+        "venue": "2026 3rd International Conference on Integrated Intelligence and Communication Systems (ICIICS)",
+        "doi": "10.1109/iciics67880.2026.11483530",
+        "url": "https://doi.org/10.1109/iciics67880.2026.11483530",
+        "score": 0.5
+      },
+      {
+        "title": "AI-Based Automated Tyre Cap Strip Defect Detection Using Raspberry Pi 3B, n8n Workflow Automation, and Google Gemini Vision",
+        "year": 2026,
+        "venue": "2026 10th International Conference on Computing, Communication, Control & Automation (ICCUBEA)",
+        "doi": "10.1109/iccubea69821.2026.11701828",
+        "url": "https://doi.org/10.1109/iccubea69821.2026.11701828",
+        "score": 0.5
+      },
+      {
+        "title": "A Privacy-Preserving On-Device Multi-Agent Architecture for AI PC (POMA) Workflow Automation",
+        "year": 2026,
+        "venue": "2026 IEEE International Conference on AI and Data Analytics (ICAD)",
+        "doi": "10.1109/icad69378.2026.11608651",
+        "url": "https://doi.org/10.1109/icad69378.2026.11608651",
+        "score": 0.5
+      },
+      {
+        "title": "Design of Multi Agent Autonomous Workflow Systems using Agentic AI Frameworks",
+        "year": 2026,
+        "venue": "2026 International Conference on AI-Driven Smart Systems and Ubiquitous Computing (ICAUC)",
+        "doi": "10.1109/icauc68182.2026.11441280",
+        "url": "https://doi.org/10.1109/icauc68182.2026.11441280",
+        "score": 0.25
+      }
+    ]
+  },
+  "IEEE_EEE_01": {
+    "project_title": "AI-Based Predictive Maintenance for Induction Motors",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:45.541Z",
+    "selected": {
+      "title": "AI-Based Predictive Maintenance for Induction Motors Using a Hybrid CNN-LSTM Architecture with Attention Mechanism",
+      "year": 2026,
+      "venue": "2026 International Conference on Signal, Systems, and Computing for Next-Gen Automation (ICSSCNA)",
+      "doi": "10.1109/icsscna68616.2026.11546882",
+      "url": "https://doi.org/10.1109/icsscna68616.2026.11546882",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "AI-Based Predictive Maintenance for Induction Motors Using a Hybrid CNN-LSTM Architecture with Attention Mechanism",
+        "year": 2026,
+        "venue": "2026 International Conference on Signal, Systems, and Computing for Next-Gen Automation (ICSSCNA)",
+        "doi": "10.1109/icsscna68616.2026.11546882",
+        "url": "https://doi.org/10.1109/icsscna68616.2026.11546882",
+        "score": 1
+      },
+      {
+        "title": "AI-Driven Sensorless Predictive Maintenance of Induction Motors from Variable Speed Drive Signals",
+        "year": 2026,
+        "venue": "2026 International Conference on Electrical Machines (ICEM)",
+        "doi": "10.1109/icem68283.2026.11757041",
+        "url": "https://doi.org/10.1109/icem68283.2026.11757041",
+        "score": 1
+      },
+      {
+        "title": "A Dual-Microcontroller IoT-Based Real-Time Monitoring System for Predictive Maintenance of Induction Motors",
+        "year": 2025,
+        "venue": "2025 International Electronics Symposium (IES)",
+        "doi": "10.1109/ies67184.2025.11160991",
+        "url": "https://doi.org/10.1109/ies67184.2025.11160991",
+        "score": 1
+      },
+      {
+        "title": "Condition Monitoring for Induction Motors: Vibration and Temperature Data Acquisition for Predictive Maintenance Analysis",
+        "year": 2025,
+        "venue": "TENCON 2025 - 2025 IEEE Region 10 Conference (TENCON)",
+        "doi": "10.1109/tencon66050.2025.11375054",
+        "url": "https://doi.org/10.1109/tencon66050.2025.11375054",
+        "score": 1
+      },
+      {
+        "title": "Vibration-Based Predictive Maintenance for Motors Using Edge AI",
+        "year": 2026,
+        "venue": "2026 International Conference on Recent Advances in Electrical, Electronics, Ubiquitous Communication, and Computational Intelligence (RAEEUCCI)",
+        "doi": "10.1109/raeeucci67649.2026.11504862",
+        "url": "https://doi.org/10.1109/raeeucci67649.2026.11504862",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_EEE_02": {
+    "project_title": "Grid-Connected Solar PV Fault Detection and Power Quality Monitoring",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:47.155Z",
+    "selected": {
+      "title": "Islanding Detection for Grid Connected Solar PV System",
+      "year": 2018,
+      "venue": "2018 8th IEEE India International Conference on Power Electronics (IICPE)",
+      "doi": "10.1109/iicpe.2018.8709587",
+      "url": "https://doi.org/10.1109/iicpe.2018.8709587",
+      "score": 0.8
+    },
+    "candidates": [
+      {
+        "title": "Islanding Detection for Grid Connected Solar PV System",
+        "year": 2018,
+        "venue": "2018 8th IEEE India International Conference on Power Electronics (IICPE)",
+        "doi": "10.1109/iicpe.2018.8709587",
+        "url": "https://doi.org/10.1109/iicpe.2018.8709587",
+        "score": 0.8
+      },
+      {
+        "title": "Online model-based fault detection for grid connected PV systems monitoring",
+        "year": 2017,
+        "venue": "2017 5th International Conference on Electrical Engineering - Boumerdes (ICEE-B)",
+        "doi": "10.1109/icee-b.2017.8192117",
+        "url": "https://doi.org/10.1109/icee-b.2017.8192117",
+        "score": 0.71
+      },
+      {
+        "title": "Grid-connected solar PV with Active Power Filter Services for Power Quality Improvement",
+        "year": 2022,
+        "venue": "2022 IEEE PES/IAS PowerAfrica",
+        "doi": "10.1109/powerafrica53997.2022.9905276",
+        "url": "https://doi.org/10.1109/powerafrica53997.2022.9905276",
+        "score": 0.63
+      },
+      {
+        "title": "A normalized neural network based controller for power quality improved grid connected solar PV systems",
+        "year": 2016,
+        "venue": "2016 IEEE 7th Power India International Conference (PIICON)",
+        "doi": "10.1109/poweri.2016.8077467",
+        "url": "https://doi.org/10.1109/poweri.2016.8077467",
+        "score": 0.63
+      },
+      {
+        "title": "A robust monitoring technique for fault detection in grid-connected PV plants",
+        "year": 2018,
+        "venue": "2018 7th International Conference on Renewable Energy Research and Applications (ICRERA)",
+        "doi": "10.1109/icrera.2018.8566768",
+        "url": "https://doi.org/10.1109/icrera.2018.8566768",
+        "score": 0.63
+      }
+    ]
+  },
+  "IEEE_EEE_03": {
+    "project_title": "Smart Energy Meter with Theft Detection Using IoT and Machine Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:48.864Z",
+    "selected": {
+      "title": "IoT-Based Smart Meter with Energy Theft Detection",
+      "year": 2023,
+      "venue": "2023 2nd International Conference on Smart Cities 4.0",
+      "doi": "10.1109/smartcities4.056956.2023.10525848",
+      "url": "https://doi.org/10.1109/smartcities4.056956.2023.10525848",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "IoT-Based Smart Meter with Energy Theft Detection",
+        "year": 2023,
+        "venue": "2023 2nd International Conference on Smart Cities 4.0",
+        "doi": "10.1109/smartcities4.056956.2023.10525848",
+        "url": "https://doi.org/10.1109/smartcities4.056956.2023.10525848",
+        "score": 1
+      },
+      {
+        "title": "IoT-Based Smart Energy Meter with Theft Detection Using ESP32",
+        "year": 2025,
+        "venue": "2025 13th International Conference on Intelligent Embedded, MicroElectronics, Communication and Optical Networks (IEMECON)",
+        "doi": "10.1109/iemecon69302.2025.11365845",
+        "url": "https://doi.org/10.1109/iemecon69302.2025.11365845",
+        "score": 0.86
+      },
+      {
+        "title": "IoT Based Smart Energy Meter for Power Theft Detection",
+        "year": 2026,
+        "venue": "2026 International Conference on Advancements in Smart, Secure and Intelligent Computing (ASSIC)",
+        "doi": "10.1109/assic70037.2026.11717274",
+        "url": "https://doi.org/10.1109/assic70037.2026.11717274",
+        "score": 0.86
+      },
+      {
+        "title": "Enhanced Low Cost Smart Energy Meter with Theft Detection using IoT",
+        "year": 2023,
+        "venue": "2023 3rd International Conference on Innovative Mechanisms for Industry Applications (ICIMIA)",
+        "doi": "10.1109/icimia60377.2023.10426078",
+        "url": "https://doi.org/10.1109/icimia60377.2023.10426078",
+        "score": 0.75
+      },
+      {
+        "title": "Edge AI-Enabled Smart Energy Meter Using STM32 and IoT for Real-Time Power Theft Detection with TinyML",
+        "year": 2026,
+        "venue": "2026 6th International Conference on Soft Computing for Security Applications (ICSCSA)",
+        "doi": "10.1109/icscsa69367.2026.11707900",
+        "url": "https://doi.org/10.1109/icscsa69367.2026.11707900",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_EEE_04": {
+    "project_title": "Lithium-Ion Battery State-of-Charge Estimation Using Hybrid EKF and Machine Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:50.488Z",
+    "selected": {
+      "title": "A Hybrid Kalman Filtering for State of Charge Estimation of Lithium-Ion Battery Used in Low-Powered Microcontroller: CCM-EKF Approach",
+      "year": 2020,
+      "venue": "2020 IEEE 8th Conference on Systems, Process and Control (ICSPC)",
+      "doi": "10.1109/icspc50992.2020.9305791",
+      "url": "https://doi.org/10.1109/icspc50992.2020.9305791",
+      "score": 0.8
+    },
+    "candidates": [
+      {
+        "title": "A Hybrid Kalman Filtering for State of Charge Estimation of Lithium-Ion Battery Used in Low-Powered Microcontroller: CCM-EKF Approach",
+        "year": 2020,
+        "venue": "2020 IEEE 8th Conference on Systems, Process and Control (ICSPC)",
+        "doi": "10.1109/icspc50992.2020.9305791",
+        "url": "https://doi.org/10.1109/icspc50992.2020.9305791",
+        "score": 0.8
+      },
+      {
+        "title": "State of Charge Estimation of Lithium-Ion Batteries Using Hybrid Machine Learning Technique",
+        "year": 2019,
+        "venue": "IECON 2019 - 45th Annual Conference of the IEEE Industrial Electronics Society",
+        "doi": "10.1109/iecon.2019.8927066",
+        "url": "https://doi.org/10.1109/iecon.2019.8927066",
+        "score": 0.8
+      },
+      {
+        "title": "EKF-Ah Based State of Charge Online Estimation for Lithium-ion Power Battery",
+        "year": 2009,
+        "venue": "2009 International Conference on Computational Intelligence and Security",
+        "doi": "10.1109/cis.2009.47",
+        "url": "https://doi.org/10.1109/cis.2009.47",
+        "score": 0.78
+      },
+      {
+        "title": "State of Charge Estimation Online Based on EKF-Ah Method for Lithium-Ion Power Battery",
+        "year": 2009,
+        "venue": "2009 2nd International Congress on Image and Signal Processing",
+        "doi": "10.1109/cisp.2009.5303451",
+        "url": "https://doi.org/10.1109/cisp.2009.5303451",
+        "score": 0.78
+      },
+      {
+        "title": "Enhancing State of Charge Estimation for Lithium-Ion Batteries in Noisy Environments Using a Hybrid LSTM-EKF Mode",
+        "year": 2025,
+        "venue": "2025 15th International Renewable Energy Congress (IREC)",
+        "doi": "10.1109/irec64614.2025.10926811",
+        "url": "https://doi.org/10.1109/irec64614.2025.10926811",
+        "score": 0.7
+      }
+    ]
+  },
+  "IEEE_EEE_05": {
+    "project_title": "IoT-Enabled Transformer Health Monitoring with Dissolved Gas Analysis",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:52.183Z",
+    "selected": {
+      "title": "IoT-Enabled Transformer Health Monitoring and Oil Level Detection",
+      "year": 2025,
+      "venue": "2025 10th International Conference on Communication and Electronics Systems (ICCES)",
+      "doi": "10.1109/icces67310.2025.11336944",
+      "url": "https://doi.org/10.1109/icces67310.2025.11336944",
+      "score": 0.63
+    },
+    "candidates": [
+      {
+        "title": "IoT-Enabled Transformer Health Monitoring and Oil Level Detection",
+        "year": 2025,
+        "venue": "2025 10th International Conference on Communication and Electronics Systems (ICCES)",
+        "doi": "10.1109/icces67310.2025.11336944",
+        "url": "https://doi.org/10.1109/icces67310.2025.11336944",
+        "score": 0.63
+      },
+      {
+        "title": "IEEE Guide for Dissolved Gas Analysis in Transformer Load Tap Changers",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/ieeestd.2016.7464235",
+        "url": "https://doi.org/10.1109/ieeestd.2016.7464235",
+        "score": 0.5
+      },
+      {
+        "title": "IEEE Guide for Dissolved Gas Analysis in Transformer Load Tap Changers",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/ieeestd.2011.5719565",
+        "url": "https://doi.org/10.1109/ieeestd.2011.5719565",
+        "score": 0.5
+      },
+      {
+        "title": "Fault gas generation in ester based transformer fluids and dissolved gas analysis (DGA)",
+        "year": 2008,
+        "venue": "2008 International Conference on Condition Monitoring and Diagnosis",
+        "doi": "10.1109/cmd.2008.4580431",
+        "url": "https://doi.org/10.1109/cmd.2008.4580431",
+        "score": 0.5
+      },
+      {
+        "title": "Failure statistics and power transformer condition evaluation by dissolved gas analysis technique",
+        "year": 2008,
+        "venue": "2008 International Conference on Condition Monitoring and Diagnosis",
+        "doi": "10.1109/cmd.2008.4580333",
+        "url": "https://doi.org/10.1109/cmd.2008.4580333",
+        "score": 0.5
+      }
+    ]
+  },
+  "IEEE_EEE_06": {
+    "project_title": "Renewable Energy Microgrid Energy Management with Deep Reinforcement Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:53.812Z",
+    "selected": {
+      "title": "Reward Mechanism Design for Deep Reinforcement Learning-Based Microgrid Energy Management",
+      "year": 2023,
+      "venue": "2023 6th International Conference on Renewable Energy and Power Engineering (REPE)",
+      "doi": "10.1109/repe59476.2023.10512009",
+      "url": "https://doi.org/10.1109/repe59476.2023.10512009",
+      "score": 0.86
+    },
+    "candidates": [
+      {
+        "title": "Reward Mechanism Design for Deep Reinforcement Learning-Based Microgrid Energy Management",
+        "year": 2023,
+        "venue": "2023 6th International Conference on Renewable Energy and Power Engineering (REPE)",
+        "doi": "10.1109/repe59476.2023.10512009",
+        "url": "https://doi.org/10.1109/repe59476.2023.10512009",
+        "score": 0.86
+      },
+      {
+        "title": "Deep Reinforcement Learning for Stochastic Dynamic Microgrid Energy Management",
+        "year": 2021,
+        "venue": "2021 IEEE 4th International Electrical and Energy Conference (CIEEC)",
+        "doi": "10.1109/cieec50170.2021.9511049",
+        "url": "https://doi.org/10.1109/cieec50170.2021.9511049",
+        "score": 0.86
+      },
+      {
+        "title": "Energy Optimization Management of Multi-microgrid using Deep Reinforcement Learning",
+        "year": 2020,
+        "venue": "2020 Chinese Automation Congress (CAC)",
+        "doi": "10.1109/cac51589.2020.9326507",
+        "url": "https://doi.org/10.1109/cac51589.2020.9326507",
+        "score": 0.86
+      },
+      {
+        "title": "Intelligent Home Energy Management with Hybrid Energy Storage and Renewable Integration Using Deep Reinforcement Learning",
+        "year": 2025,
+        "venue": "2025 3rd International Conference on Power and Renewable Energy Engineering (PREE)",
+        "doi": "10.1109/pree67492.2025.11433871",
+        "url": "https://doi.org/10.1109/pree67492.2025.11433871",
+        "score": 0.86
+      },
+      {
+        "title": "Smart Microgrid Optimization using Deep Reinforcement Learning by utilizing the Energy Storage Systems",
+        "year": 2024,
+        "venue": "2024 4th International Conference on Smart Grid and Renewable Energy (SGRE)",
+        "doi": "10.1109/sgre59715.2024.10428874",
+        "url": "https://doi.org/10.1109/sgre59715.2024.10428874",
+        "score": 0.71
+      }
+    ]
+  },
+  "IEEE_EEE_07": {
+    "project_title": "Electric Vehicle Battery Thermal Management and Fault Diagnosis",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:55.543Z",
+    "selected": {
+      "title": "Multi-dimension Fault Diagnosis of Battery System in Electric Vehicles Based on Real-world Thermal Runaway Vehicle Data",
+      "year": 2019,
+      "venue": "2019 IEEE Sustainable Power and Energy Conference (iSPEC)",
+      "doi": "10.1109/ispec48194.2019.8975122",
+      "url": "https://doi.org/10.1109/ispec48194.2019.8975122",
+      "score": 0.86
+    },
+    "candidates": [
+      {
+        "title": "Multi-dimension Fault Diagnosis of Battery System in Electric Vehicles Based on Real-world Thermal Runaway Vehicle Data",
+        "year": 2019,
+        "venue": "2019 IEEE Sustainable Power and Energy Conference (iSPEC)",
+        "doi": "10.1109/ispec48194.2019.8975122",
+        "url": "https://doi.org/10.1109/ispec48194.2019.8975122",
+        "score": 0.86
+      },
+      {
+        "title": "Intelligent Battery Management System for Electric Vehicle with IoT-based Monitoring, AI-Driven Multiple Fault Diagnosis and Energy Optimization",
+        "year": 2025,
+        "venue": "2025 International Conference on Electronics and Renewable Systems (ICEARS)",
+        "doi": "10.1109/icears64219.2025.10940519",
+        "url": "https://doi.org/10.1109/icears64219.2025.10940519",
+        "score": 0.86
+      },
+      {
+        "title": "Computationally efficient model predictive control for electric vehicle battery thermal management",
+        "year": 2024,
+        "venue": "2024 IEEE Vehicle Power and Propulsion Conference (VPPC)",
+        "doi": "10.1109/vppc63154.2024.10755355",
+        "url": "https://doi.org/10.1109/vppc63154.2024.10755355",
+        "score": 0.71
+      },
+      {
+        "title": "Fault Diagnosis of Lithium Battery in Electric Vehicle is Optimized by Bat-particle Swarm Algorithm",
+        "year": 2025,
+        "venue": "2025 IEEE 3rd International Conference on Power Science and Technology (ICPST)",
+        "doi": "10.1109/icpst65050.2025.11088976",
+        "url": "https://doi.org/10.1109/icpst65050.2025.11088976",
+        "score": 0.71
+      },
+      {
+        "title": "Research on Fault Diagnosis of Electric Vehicle Power Battery Based on Attribute Recognition",
+        "year": 2020,
+        "venue": "2020 5th Asia Conference on Power and Electrical Engineering (ACPEE)",
+        "doi": "10.1109/acpee48638.2020.9136559",
+        "url": "https://doi.org/10.1109/acpee48638.2020.9136559",
+        "score": 0.71
+      }
+    ]
+  },
+  "IEEE_EEE_08": {
+    "project_title": "Smart Street Lighting with Adaptive Control and Energy Analytics",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:57.149Z",
+    "selected": {
+      "title": "IoT-based Smart Solar Street Lighting System with Adaptive Brightness Control for Seasonal and Ambient Light Optimization",
+      "year": 2025,
+      "venue": "2025 International Conference on Modern Sustainable Systems (CMSS)",
+      "doi": "10.1109/cmss66566.2025.11182332",
+      "url": "https://doi.org/10.1109/cmss66566.2025.11182332",
+      "score": 0.71
+    },
+    "candidates": [
+      {
+        "title": "IoT-based Smart Solar Street Lighting System with Adaptive Brightness Control for Seasonal and Ambient Light Optimization",
+        "year": 2025,
+        "venue": "2025 International Conference on Modern Sustainable Systems (CMSS)",
+        "doi": "10.1109/cmss66566.2025.11182332",
+        "url": "https://doi.org/10.1109/cmss66566.2025.11182332",
+        "score": 0.71
+      },
+      {
+        "title": "Smart lighting: Intelligent and weather adaptive lighting in street lights using IOT",
+        "year": 2017,
+        "venue": "2017 International Conference on Intelligent Computing, Instrumentation and Control Technologies (ICICICT)",
+        "doi": "10.1109/icicict1.2017.8342746",
+        "url": "https://doi.org/10.1109/icicict1.2017.8342746",
+        "score": 0.57
+      },
+      {
+        "title": "Effects of Smart Adaptive Street Lighting on Residents’ Behavior and Experiences: Results from a Field Test",
+        "year": 2024,
+        "venue": "2024 IEEE Sustainable Smart Lighting World Conference &amp; Expo (LS24)",
+        "doi": "10.1109/ls2463127.2024.10881342",
+        "url": "https://doi.org/10.1109/ls2463127.2024.10881342",
+        "score": 0.57
+      },
+      {
+        "title": "Smart street-lighting using green energy designing a novel stand-alone solar powered lighting system",
+        "year": 2017,
+        "venue": "2017 International Conference on Intelligent Computing and Control Systems (ICICCS)",
+        "doi": "10.1109/iccons.2017.8250701",
+        "url": "https://doi.org/10.1109/iccons.2017.8250701",
+        "score": 0.57
+      },
+      {
+        "title": "Design and Development of a Prototype Maquette for Smart Adaptive Street Lighting System",
+        "year": 2022,
+        "venue": "2022 12th Smart Grid Conference (SGC)",
+        "doi": "10.1109/sgc58052.2022.9998962",
+        "url": "https://doi.org/10.1109/sgc58052.2022.9998962",
+        "score": 0.57
+      }
+    ]
+  },
+  "IEEE_EEE_09": {
+    "project_title": "Power Quality Disturbance Classification Using Deep Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:32:58.722Z",
+    "selected": {
+      "title": "Machine Learning-Based Real-Time Power Quality Disturbance Classification using Kalman Filter Segmentation and Deep Learning",
+      "year": 2025,
+      "venue": "2025 IEEE PES Innovative Smart Grid Technologies Conference Europe (ISGT Europe)",
+      "doi": "10.1109/isgteurope64741.2025.11305634",
+      "url": "https://doi.org/10.1109/isgteurope64741.2025.11305634",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Machine Learning-Based Real-Time Power Quality Disturbance Classification using Kalman Filter Segmentation and Deep Learning",
+        "year": 2025,
+        "venue": "2025 IEEE PES Innovative Smart Grid Technologies Conference Europe (ISGT Europe)",
+        "doi": "10.1109/isgteurope64741.2025.11305634",
+        "url": "https://doi.org/10.1109/isgteurope64741.2025.11305634",
+        "score": 1
+      },
+      {
+        "title": "Improving Power Quality measurements using deep learning for disturbance classification",
+        "year": 2023,
+        "venue": "2023 IEEE International Instrumentation and Measurement Technology Conference (I2MTC)",
+        "doi": "10.1109/i2mtc53148.2023.10176109",
+        "url": "https://doi.org/10.1109/i2mtc53148.2023.10176109",
+        "score": 1
+      },
+      {
+        "title": "A Hybrid Deep Learning Approach Combining Raw 1-D Signals and 2-D Scalogram Images for DC Power Quality Disturbance Classification",
+        "year": 2026,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2026.3749537",
+        "url": "https://doi.org/10.1109/access.2026.3749537",
+        "score": 1
+      },
+      {
+        "title": "Unknown Power Quality Disturbances Classification Using Transfer Learning and Deep Learning Architectures",
+        "year": 2024,
+        "venue": "2024 14th Smart Grid Conference (SGC)",
+        "doi": "10.1109/sgc64640.2024.10983454",
+        "url": "https://doi.org/10.1109/sgc64640.2024.10983454",
+        "score": 0.83
+      },
+      {
+        "title": "Power Quality Disturbance Identification Using Gramian Angular Field-Based Two-Dimensional Feature Representation and Deep Learning Framework",
+        "year": 2026,
+        "venue": "2026 22nd International Conference on Harmonics & Quality of Power (ICHQP)",
+        "doi": "10.1109/ichqp67927.2026.11756856",
+        "url": "https://doi.org/10.1109/ichqp67927.2026.11756856",
+        "score": 0.83
+      }
+    ]
+  },
+  "IEEE_EEE_10": {
+    "project_title": "AI-Driven Load Forecasting for Residential Smart Grids",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:00.259Z",
+    "selected": {
+      "title": "Enhancing Cybersecurity and Frequency Control in Smart Grids Through AI-Driven Short-Term Load Forecasting",
+      "year": 2024,
+      "venue": "2024 14th Smart Grid Conference (SGC)",
+      "doi": "10.1109/sgc64640.2024.10983745",
+      "url": "https://doi.org/10.1109/sgc64640.2024.10983745",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Enhancing Cybersecurity and Frequency Control in Smart Grids Through AI-Driven Short-Term Load Forecasting",
+        "year": 2024,
+        "venue": "2024 14th Smart Grid Conference (SGC)",
+        "doi": "10.1109/sgc64640.2024.10983745",
+        "url": "https://doi.org/10.1109/sgc64640.2024.10983745",
+        "score": 0.83
+      },
+      {
+        "title": "Optimizing Load Forecasting in Smart Grids with AI-Driven Solutions",
+        "year": 2024,
+        "venue": "2024 IEEE International Conference on Data and Software Engineering (ICoDSE)",
+        "doi": "10.1109/icodse63307.2024.10829903",
+        "url": "https://doi.org/10.1109/icodse63307.2024.10829903",
+        "score": 0.83
+      },
+      {
+        "title": "Machine Learning-Driven Load Prioritization for Reliable Residential Smart Grids",
+        "year": 2025,
+        "venue": "2025 IEEE Conference on Artificial Intelligence (CAI)",
+        "doi": "10.1109/cai64502.2025.00276",
+        "url": "https://doi.org/10.1109/cai64502.2025.00276",
+        "score": 0.83
+      },
+      {
+        "title": "Advanced AI Systems for Load Forecasting in Smart Grids using Neural Networks",
+        "year": 2026,
+        "venue": "2026 International Conference on AI-Driven Smart Systems and Ubiquitous Computing (ICAUC)",
+        "doi": "10.1109/icauc68182.2026.11440959",
+        "url": "https://doi.org/10.1109/icauc68182.2026.11440959",
+        "score": 0.67
+      },
+      {
+        "title": "Short-Term Residential Load Forecasting Based on Federated Learning and Load Clustering",
+        "year": 2021,
+        "venue": "2021 IEEE International Conference on Communications, Control, and Computing Technologies for Smart Grids (SmartGridComm)",
+        "doi": "10.1109/smartgridcomm51999.2021.9632314",
+        "url": "https://doi.org/10.1109/smartgridcomm51999.2021.9632314",
+        "score": 0.5
+      }
+    ]
+  },
+  "IEEE_ECE_01": {
+    "project_title": "Edge AI-Based Real-Time Object Detection on Low-Power Embedded Hardware",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:01.964Z",
+    "selected": {
+      "title": "Edge AI System for Real-Time Object Detection in Maritime Environments Using Low-Power Embedded Vision Sensors",
+      "year": 2026,
+      "venue": "2026 International Conference on Artificial Intelligence for Sustainable Engineering and Innovation (AISEI)",
+      "doi": "10.1109/aisei68628.2026.11572928",
+      "url": "https://doi.org/10.1109/aisei68628.2026.11572928",
+      "score": 0.89
+    },
+    "candidates": [
+      {
+        "title": "Edge AI System for Real-Time Object Detection in Maritime Environments Using Low-Power Embedded Vision Sensors",
+        "year": 2026,
+        "venue": "2026 International Conference on Artificial Intelligence for Sustainable Engineering and Innovation (AISEI)",
+        "doi": "10.1109/aisei68628.2026.11572928",
+        "url": "https://doi.org/10.1109/aisei68628.2026.11572928",
+        "score": 0.89
+      },
+      {
+        "title": "Real-Time Object Detection On Low Power Embedded Platforms",
+        "year": 2019,
+        "venue": "2019 IEEE/CVF International Conference on Computer Vision Workshop (ICCVW)",
+        "doi": "10.1109/iccvw.2019.00304",
+        "url": "https://doi.org/10.1109/iccvw.2019.00304",
+        "score": 0.88
+      },
+      {
+        "title": "Real-Time Apple Detection System Using Embedded Systems With Hardware Accelerators: An Edge AI Application",
+        "year": 2020,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2020.2964608",
+        "url": "https://doi.org/10.1109/access.2020.2964608",
+        "score": 0.67
+      },
+      {
+        "title": "Edge ML and IoT-Based Real-Time Detection of Unauthorized Connections in Low Voltage Power Distribution_supp1-3673523.pdf",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/tce.2026.3673523/mm1",
+        "url": "https://doi.org/10.1109/tce.2026.3673523/mm1",
+        "score": 0.67
+      },
+      {
+        "title": "An Evaluation and Embedded Hardware Implementation of YOLO for Real-Time Wildfire Detection",
+        "year": 2022,
+        "venue": "2022 IEEE World AI IoT Congress (AIIoT)",
+        "doi": "10.1109/aiiot54504.2022.9817206",
+        "url": "https://doi.org/10.1109/aiiot54504.2022.9817206",
+        "score": 0.63
+      }
+    ]
+  },
+  "IEEE_ECE_02": {
+    "project_title": "5G mmWave Beamforming and Path Loss Analysis Using Phased Arrays",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:04.285Z",
+    "selected": {
+      "title": "Survey on Path Loss Estimation of 5G mmWave using Deep Learning",
+      "year": 2024,
+      "venue": "2024 International Conference on ICT for Smart Society (ICISS)",
+      "doi": "10.1109/iciss62896.2024.10751194",
+      "url": "https://doi.org/10.1109/iciss62896.2024.10751194",
+      "score": 0.43
+    },
+    "candidates": [
+      {
+        "title": "Survey on Path Loss Estimation of 5G mmWave using Deep Learning",
+        "year": 2024,
+        "venue": "2024 International Conference on ICT for Smart Society (ICISS)",
+        "doi": "10.1109/iciss62896.2024.10751194",
+        "url": "https://doi.org/10.1109/iciss62896.2024.10751194",
+        "score": 0.43
+      },
+      {
+        "title": "Adaptive Hybrid Beamforming with Massive Phased Arrays in Macro-Cellular Networks",
+        "year": 2018,
+        "venue": "2018 IEEE 5G World Forum (5GWF)",
+        "doi": "10.1109/5gwf.2018.8516954",
+        "url": "https://doi.org/10.1109/5gwf.2018.8516954",
+        "score": 0.43
+      },
+      {
+        "title": "A 6-Bit Hybrid Vector-Modulator-Based Phase Shifter for 5G mmWave Phased Arrays",
+        "year": 2026,
+        "venue": "2026 International Conference on Microwave and Millimeter Wave Technology (ICMMT)",
+        "doi": "10.1109/icmmt69626.2026.11678441",
+        "url": "https://doi.org/10.1109/icmmt69626.2026.11678441",
+        "score": 0.43
+      },
+      {
+        "title": "Figure of Merit for Objective Assessment of mmWave 5G Phased Arrays",
+        "year": 2022,
+        "venue": "2022 IEEE International Symposium on Antennas and Propagation and USNC-URSI Radio Science Meeting (AP-S/URSI)",
+        "doi": "10.1109/ap-s/usnc-ursi47032.2022.9886497",
+        "url": "https://doi.org/10.1109/ap-s/usnc-ursi47032.2022.9886497",
+        "score": 0.43
+      },
+      {
+        "title": "Deep Learning-Based Path Loss Prediction Model for 5G mmWave",
+        "year": 2022,
+        "venue": "2022 IEEE Global Humanitarian Technology Conference (GHTC)",
+        "doi": "10.1109/ghtc55712.2022.9911009",
+        "url": "https://doi.org/10.1109/ghtc55712.2022.9911009",
+        "score": 0.43
+      }
+    ]
+  },
+  "IEEE_ECE_03": {
+    "project_title": "FPGA-Accelerated Convolutional Neural Network for Image Classification",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:06.175Z",
+    "selected": {
+      "title": "FPGA implementation of a Convolutional Neural Network for image classification",
+      "year": 2022,
+      "venue": "2022 2nd International Conference on Advanced Electrical Engineering (ICAEE)",
+      "doi": "10.1109/icaee53772.2022.9961992",
+      "url": "https://doi.org/10.1109/icaee53772.2022.9961992",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "FPGA implementation of a Convolutional Neural Network for image classification",
+        "year": 2022,
+        "venue": "2022 2nd International Conference on Advanced Electrical Engineering (ICAEE)",
+        "doi": "10.1109/icaee53772.2022.9961992",
+        "url": "https://doi.org/10.1109/icaee53772.2022.9961992",
+        "score": 1
+      },
+      {
+        "title": "Design of a Lightweight Convolutional Neural Network Accelerated by FPGA",
+        "year": 2024,
+        "venue": "2024 2nd International Conference on Algorithm, Image Processing and Machine Vision (AIPMV)",
+        "doi": "10.1109/aipmv62663.2024.10692091",
+        "url": "https://doi.org/10.1109/aipmv62663.2024.10692091",
+        "score": 0.83
+      },
+      {
+        "title": "Convolutional Neural Network-Based Image Distortion Classification",
+        "year": 2019,
+        "venue": "2019 International Conference on Systems, Signals and Image Processing (IWSSIP)",
+        "doi": "10.1109/iwssip.2019.8787212",
+        "url": "https://doi.org/10.1109/iwssip.2019.8787212",
+        "score": 0.83
+      },
+      {
+        "title": "Video for An FPGA-Based Hybrid Neural Network Accelerator for Embedded Satellite Image Classification",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/iscas45731.2020.9180625/video",
+        "url": "https://doi.org/10.1109/iscas45731.2020.9180625/video",
+        "score": 0.71
+      },
+      {
+        "title": "Convolutional Neural Network implemented on FPGA for trajectory classification",
+        "year": 2023,
+        "venue": "2023 International Symposium on Signals, Circuits and Systems (ISSCS)",
+        "doi": "10.1109/isscs58449.2023.10190948",
+        "url": "https://doi.org/10.1109/isscs58449.2023.10190948",
+        "score": 0.71
+      }
+    ]
+  },
+  "IEEE_ECE_04": {
+    "project_title": "IoT-Enabled Wearable ECG Monitoring with Edge Anomaly Detection",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:07.854Z",
+    "selected": {
+      "title": "A Digital Compressed Sensing Framework With Optimized Measurement, Quantization, and Sparse Recovery for IoT-Enabled Wearable Edge ECG Health Monitoring Devices",
+      "year": 2026,
+      "venue": "IEEE Transactions on Instrumentation and Measurement",
+      "doi": "10.1109/tim.2026.3677996",
+      "url": "https://doi.org/10.1109/tim.2026.3677996",
+      "score": 0.75
+    },
+    "candidates": [
+      {
+        "title": "A Digital Compressed Sensing Framework With Optimized Measurement, Quantization, and Sparse Recovery for IoT-Enabled Wearable Edge ECG Health Monitoring Devices",
+        "year": 2026,
+        "venue": "IEEE Transactions on Instrumentation and Measurement",
+        "doi": "10.1109/tim.2026.3677996",
+        "url": "https://doi.org/10.1109/tim.2026.3677996",
+        "score": 0.75
+      },
+      {
+        "title": "Advancements in IoT-Enabled Cardiac Risk Detection and Emergency Response: A Wearable ECG Monitoring System",
+        "year": 2025,
+        "venue": "2025 IEEE 3rd International Symposium on Sustainable Energy, Signal Processing and Cybersecurity",
+        "doi": "10.1109/isssc66652.2025.11388658",
+        "url": "https://doi.org/10.1109/isssc66652.2025.11388658",
+        "score": 0.75
+      },
+      {
+        "title": "Edge-Enabled Wearable Neuro-Cardiac Monitoring for Early-Stage Meningitis Detection Using a Lightweight Deep Learning Model",
+        "year": 2026,
+        "venue": "2026 International Conference on Secure IoT and Cybersecurity (ICOSICS)",
+        "doi": "10.1109/icosics70095.2026.11746813",
+        "url": "https://doi.org/10.1109/icosics70095.2026.11746813",
+        "score": 0.63
+      },
+      {
+        "title": "Isolation Forests for Anomaly Detection in IoT-Enabled Food Quality Monitoring System",
+        "year": 2024,
+        "venue": "2024 International Conference on Automation and Computation (AUTOCOM)",
+        "doi": "10.1109/autocom60220.2024.10486134",
+        "url": "https://doi.org/10.1109/autocom60220.2024.10486134",
+        "score": 0.63
+      },
+      {
+        "title": "Edge-Based Secure Authentication and Anomaly Detection Framework for Wearable IoT in Healthcare Systems",
+        "year": 2025,
+        "venue": "2025 International Conference on Modern Sustainable Systems (CMSS)",
+        "doi": "10.1109/cmss66566.2025.11182324",
+        "url": "https://doi.org/10.1109/cmss66566.2025.11182324",
+        "score": 0.63
+      }
+    ]
+  },
+  "IEEE_ECE_05": {
+    "project_title": "RIS-Assisted Wireless Communication Channel Modeling and Optimization",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:09.655Z",
+    "selected": {
+      "title": "Joint Channel Estimation for RIS-Assisted Wireless Communication System",
+      "year": 2022,
+      "venue": "2022 IEEE Wireless Communications and Networking Conference (WCNC)",
+      "doi": "10.1109/wcnc51071.2022.9771916",
+      "url": "https://doi.org/10.1109/wcnc51071.2022.9771916",
+      "score": 0.71
+    },
+    "candidates": [
+      {
+        "title": "Joint Channel Estimation for RIS-Assisted Wireless Communication System",
+        "year": 2022,
+        "venue": "2022 IEEE Wireless Communications and Networking Conference (WCNC)",
+        "doi": "10.1109/wcnc51071.2022.9771916",
+        "url": "https://doi.org/10.1109/wcnc51071.2022.9771916",
+        "score": 0.71
+      },
+      {
+        "title": "Channel Modeling and Characteristics Analysis of RIS-Assisted UAV-to-Ship Communication",
+        "year": 2026,
+        "venue": "2026 20th International Symposium on Wireless Communication Systems (ISWCS)",
+        "doi": "10.1109/iswcs69382.2026.11713743",
+        "url": "https://doi.org/10.1109/iswcs69382.2026.11713743",
+        "score": 0.71
+      },
+      {
+        "title": "Non-Reciprocal RIS-Assisted Wireless Communications: Channel Modeling",
+        "year": 2023,
+        "venue": "2023 Biennial Symposium on Communications (BSC)",
+        "doi": "10.1109/bsc57238.2023.10201815",
+        "url": "https://doi.org/10.1109/bsc57238.2023.10201815",
+        "score": 0.71
+      },
+      {
+        "title": "A Modified Off-grid SBL Channel Estimation and Transmission Strategy for RIS-Assisted Wireless Communication Systems",
+        "year": 2020,
+        "venue": "2020 International Wireless Communications and Mobile Computing (IWCMC)",
+        "doi": "10.1109/iwcmc48107.2020.9148537",
+        "url": "https://doi.org/10.1109/iwcmc48107.2020.9148537",
+        "score": 0.71
+      },
+      {
+        "title": "Channel Characteristics Analysis of RIS-Assisted Wireless Communication in Mountainous City Scenarios",
+        "year": 2025,
+        "venue": "2025 8th World Conference on Computing and Communication Technologies (WCCCT)",
+        "doi": "10.1109/wccct65447.2025.11027974",
+        "url": "https://doi.org/10.1109/wccct65447.2025.11027974",
+        "score": 0.71
+      }
+    ]
+  },
+  "IEEE_ECE_06": {
+    "project_title": "Low-Power VLSI Design of Secure AES Encryption Core",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:11.247Z",
+    "selected": {
+      "title": "Design and Implementation of Low-Area and Low-Power AES Encryption Hardware Core",
+      "year": 2006,
+      "venue": "9th EUROMICRO Conference on Digital System Design (DSD'06)",
+      "doi": "10.1109/dsd.2006.40",
+      "url": "https://doi.org/10.1109/dsd.2006.40",
+      "score": 0.71
+    },
+    "candidates": [
+      {
+        "title": "Design and Implementation of Low-Area and Low-Power AES Encryption Hardware Core",
+        "year": 2006,
+        "venue": "9th EUROMICRO Conference on Digital System Design (DSD'06)",
+        "doi": "10.1109/dsd.2006.40",
+        "url": "https://doi.org/10.1109/dsd.2006.40",
+        "score": 0.71
+      },
+      {
+        "title": "An ultra-low power AES encryption core in 65nm SOTB CMOS process",
+        "year": 2016,
+        "venue": "2016 International SoC Design Conference (ISOCC)",
+        "doi": "10.1109/isocc.2016.7799747",
+        "url": "https://doi.org/10.1109/isocc.2016.7799747",
+        "score": 0.71
+      },
+      {
+        "title": "Low latency VLSI architecture of S-box for AES encryption",
+        "year": 2013,
+        "venue": "2013 International Conference on Circuits, Power and Computing Technologies (ICCPCT)",
+        "doi": "10.1109/iccpct.2013.6528906",
+        "url": "https://doi.org/10.1109/iccpct.2013.6528906",
+        "score": 0.57
+      },
+      {
+        "title": "Low-cost Advanced Encryption Standard (AES) VLSI Architecture: A Minimalist Bit-serial Approach",
+        "year": null,
+        "venue": "Proceedings. IEEE SoutheastCon, 2005.",
+        "doi": "10.1109/secon.2005.1423230",
+        "url": "https://doi.org/10.1109/secon.2005.1423230",
+        "score": 0.57
+      },
+      {
+        "title": "A high-performance VLSI architecture for advanced encryption standard (AES) algorithm",
+        "year": 2006,
+        "venue": "19th International Conference on VLSI Design held jointly with 5th International Conference on Embedded Systems Design (VLSID'06)",
+        "doi": "10.1109/vlsid.2006.9",
+        "url": "https://doi.org/10.1109/vlsid.2006.9",
+        "score": 0.43
+      }
+    ]
+  },
+  "IEEE_ECE_07": {
+    "project_title": "Cognitive Radio Spectrum Sensing Using Deep Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:13.188Z",
+    "selected": {
+      "title": "Cognitive Radio Spectrum Sensing and Prediction Using Deep Reinforcement Learning",
+      "year": 2021,
+      "venue": "2021 International Joint Conference on Neural Networks (IJCNN)",
+      "doi": "10.1109/ijcnn52387.2021.9533497",
+      "url": "https://doi.org/10.1109/ijcnn52387.2021.9533497",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Cognitive Radio Spectrum Sensing and Prediction Using Deep Reinforcement Learning",
+        "year": 2021,
+        "venue": "2021 International Joint Conference on Neural Networks (IJCNN)",
+        "doi": "10.1109/ijcnn52387.2021.9533497",
+        "url": "https://doi.org/10.1109/ijcnn52387.2021.9533497",
+        "score": 1
+      },
+      {
+        "title": "A Survey on Cognitive Radio Network Spectrum Sensing using Deep Learning Methods",
+        "year": 2024,
+        "venue": "2024 3rd International Conference on Applied Artificial Intelligence and Computing (ICAAIC)",
+        "doi": "10.1109/icaaic60222.2024.10575583",
+        "url": "https://doi.org/10.1109/icaaic60222.2024.10575583",
+        "score": 1
+      },
+      {
+        "title": "Spectrum Sensing in Cognitive Radio Networks using Deep learning",
+        "year": 2023,
+        "venue": "2023 International Conference on Integrated Intelligence and Communication Systems (ICIICS)",
+        "doi": "10.1109/iciics59993.2023.10421350",
+        "url": "https://doi.org/10.1109/iciics59993.2023.10421350",
+        "score": 1
+      },
+      {
+        "title": "A Review of Deep Learning for Spectrum Sensing in Cognitive Radio Networks",
+        "year": 2026,
+        "venue": "2026 IEEE Malaysia-Japan Workshop on Radio Technology (MJWRT)",
+        "doi": "10.1109/mjwr70084.2026.11678041",
+        "url": "https://doi.org/10.1109/mjwr70084.2026.11678041",
+        "score": 1
+      },
+      {
+        "title": "Spectrum Sensing and Planning in Cognitive Radio Networks Using TD3 Deep Reinforcement Learning Algorithm",
+        "year": 2025,
+        "venue": "2025 Advances in Science and Engineering Technology International Conferences (ASET)",
+        "doi": "10.1109/aset66891.2025.11428128",
+        "url": "https://doi.org/10.1109/aset66891.2025.11428128",
+        "score": 1
+      }
+    ]
+  },
+  "IEEE_ECE_08": {
+    "project_title": "Smart Antenna Array for Direction-of-Arrival Estimation",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:14.892Z",
+    "selected": {
+      "title": "Characteristics of Virtual Planar Array Antenna for Direction-of-arrival Estimation",
+      "year": 2006,
+      "venue": "2006 European Conference on Wireless Technologies",
+      "doi": "10.1109/ecwt.2006.280432",
+      "url": "https://doi.org/10.1109/ecwt.2006.280432",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Characteristics of Virtual Planar Array Antenna for Direction-of-arrival Estimation",
+        "year": 2006,
+        "venue": "2006 European Conference on Wireless Technologies",
+        "doi": "10.1109/ecwt.2006.280432",
+        "url": "https://doi.org/10.1109/ecwt.2006.280432",
+        "score": 0.83
+      },
+      {
+        "title": "Design of Virtual Antenna Array for Direction of Arrival Estimation Using Real Antenna Array System",
+        "year": 2019,
+        "venue": "2019 34th International Technical Conference on Circuits/Systems, Computers and Communications (ITC-CSCC)",
+        "doi": "10.1109/itc-cscc.2019.8793364",
+        "url": "https://doi.org/10.1109/itc-cscc.2019.8793364",
+        "score": 0.83
+      },
+      {
+        "title": "Joint antenna-array calibration and direction of arrival estimation for automotive radars",
+        "year": 2016,
+        "venue": "2016 IEEE Radar Conference (RadarConf)",
+        "doi": "10.1109/radar.2016.7485216",
+        "url": "https://doi.org/10.1109/radar.2016.7485216",
+        "score": 0.83
+      },
+      {
+        "title": "Deep Neural Network for Estimation of Direction of Arrival With Antenna Array",
+        "year": 2020,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2020.3012582",
+        "url": "https://doi.org/10.1109/access.2020.3012582",
+        "score": 0.83
+      },
+      {
+        "title": "Interference rejection in direction of arrival estimation using linear array antenna",
+        "year": 2012,
+        "venue": "2012 13th International Conference on Optimization of Electrical and Electronic Equipment (OPTIM)",
+        "doi": "10.1109/optim.2012.6231935",
+        "url": "https://doi.org/10.1109/optim.2012.6231935",
+        "score": 0.83
+      }
+    ]
+  },
+  "IEEE_ECE_09": {
+    "project_title": "Embedded Real-Time Speech Enhancement Using DSP and AI",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:16.573Z",
+    "selected": {
+      "title": "A Hybrid DSP/Deep Learning Approach to Real-Time Full-Band Speech Enhancement",
+      "year": 2018,
+      "venue": "2018 IEEE 20th International Workshop on Multimedia Signal Processing (MMSP)",
+      "doi": "10.1109/mmsp.2018.8547084",
+      "url": "https://doi.org/10.1109/mmsp.2018.8547084",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "A Hybrid DSP/Deep Learning Approach to Real-Time Full-Band Speech Enhancement",
+        "year": 2018,
+        "venue": "2018 IEEE 20th International Workshop on Multimedia Signal Processing (MMSP)",
+        "doi": "10.1109/mmsp.2018.8547084",
+        "url": "https://doi.org/10.1109/mmsp.2018.8547084",
+        "score": 0.83
+      },
+      {
+        "title": "Real time and embedded implementation of hybrid algorithm for speech enhancement",
+        "year": 2011,
+        "venue": "2011 World Congress on Information and Communication Technologies",
+        "doi": "10.1109/wict.2011.6141269",
+        "url": "https://doi.org/10.1109/wict.2011.6141269",
+        "score": 0.83
+      },
+      {
+        "title": "Deepfilternet2: Towards Real-Time Speech Enhancement on Embedded Devices for Full-Band Audio",
+        "year": 2022,
+        "venue": "2022 International Workshop on Acoustic Signal Enhancement (IWAENC)",
+        "doi": "10.1109/iwaenc53105.2022.9914782",
+        "url": "https://doi.org/10.1109/iwaenc53105.2022.9914782",
+        "score": 0.83
+      },
+      {
+        "title": "Real-Time DSP Implementation of a Subband Beamforming Algorithm for Dual Microphone Speech Enhancement",
+        "year": 2007,
+        "venue": "2007 IEEE International Symposium on Circuits and Systems (ISCAS)",
+        "doi": "10.1109/iscas.2007.378462",
+        "url": "https://doi.org/10.1109/iscas.2007.378462",
+        "score": 0.83
+      },
+      {
+        "title": "A versatile DSP-system for student-projects on embedded real-time audio signal processing",
+        "year": null,
+        "venue": "2004 IEEE International Conference on Acoustics, Speech, and Signal Processing",
+        "doi": "10.1109/icassp.2004.1327290",
+        "url": "https://doi.org/10.1109/icassp.2004.1327290",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_ECE_10": {
+    "project_title": "LoRaWAN-Based Environmental Monitoring with Adaptive Data Rate",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:18.222Z",
+    "selected": {
+      "title": "AI-Driven Adaptive Data Rate for LoRaWAN Location-Based Services",
+      "year": 2024,
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2024.3494874",
+      "url": "https://doi.org/10.1109/access.2024.3494874",
+      "score": 0.67
+    },
+    "candidates": [
+      {
+        "title": "AI-Driven Adaptive Data Rate for LoRaWAN Location-Based Services",
+        "year": 2024,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2024.3494874",
+        "url": "https://doi.org/10.1109/access.2024.3494874",
+        "score": 0.67
+      },
+      {
+        "title": "Contention Congestion Collision Adaptive Data Rate for LoRaWAN-Based Challenging Industrial IoT",
+        "year": 2023,
+        "venue": "2023 IEEE Globecom Workshops (GC Wkshps)",
+        "doi": "10.1109/gcwkshps58843.2023.10465013",
+        "url": "https://doi.org/10.1109/gcwkshps58843.2023.10465013",
+        "score": 0.67
+      },
+      {
+        "title": "Proposal of Adaptive Data Rate Algorithm for LoRaWAN-Based Infrastructure",
+        "year": 2017,
+        "venue": "2017 IEEE 5th International Conference on Future Internet of Things and Cloud (FiCloud)",
+        "doi": "10.1109/ficloud.2017.47",
+        "url": "https://doi.org/10.1109/ficloud.2017.47",
+        "score": 0.67
+      },
+      {
+        "title": "Empirical Analysis of LoRaWAN-based Adaptive Data Rate Algorithms",
+        "year": 2021,
+        "venue": "IECON 2021 – 47th Annual Conference of the IEEE Industrial Electronics Society",
+        "doi": "10.1109/iecon48115.2021.9589038",
+        "url": "https://doi.org/10.1109/iecon48115.2021.9589038",
+        "score": 0.67
+      },
+      {
+        "title": "How Agile is the Adaptive Data Rate Mechanism of LoRaWAN?",
+        "year": 2018,
+        "venue": "2018 IEEE Global Communications Conference (GLOBECOM)",
+        "doi": "10.1109/glocom.2018.8647469",
+        "url": "https://doi.org/10.1109/glocom.2018.8647469",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CIVIL_01": {
+    "project_title": "AI-Based Structural Crack Detection and Severity Classification Using UAV Images",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:19.968Z",
+    "selected": {
+      "title": "UAV-Driven Infrastructural Crack Detection on Concrete Surfaces and Severity Classification",
+      "year": 2026,
+      "venue": "2026 IEEE Guwahati Subsection Conference (GCON)",
+      "doi": "10.1109/gcon69192.2026.11648972",
+      "url": "https://doi.org/10.1109/gcon69192.2026.11648972",
+      "score": 0.71
+    },
+    "candidates": [
+      {
+        "title": "UAV-Driven Infrastructural Crack Detection on Concrete Surfaces and Severity Classification",
+        "year": 2026,
+        "venue": "2026 IEEE Guwahati Subsection Conference (GCON)",
+        "doi": "10.1109/gcon69192.2026.11648972",
+        "url": "https://doi.org/10.1109/gcon69192.2026.11648972",
+        "score": 0.71
+      },
+      {
+        "title": "Row Classification Based Lane Detection for UAV Images",
+        "year": 2023,
+        "venue": "2023 China Automation Congress (CAC)",
+        "doi": "10.1109/cac59555.2023.10451612",
+        "url": "https://doi.org/10.1109/cac59555.2023.10451612",
+        "score": 0.67
+      },
+      {
+        "title": "Deep Learning Based Flood Severity Detection Using UAV Images",
+        "year": 2025,
+        "venue": "2025 International Conference on Artificial intelligence and Emerging Technologies (ICAIET)",
+        "doi": "10.1109/icaiet65052.2025.11211414",
+        "url": "https://doi.org/10.1109/icaiet65052.2025.11211414",
+        "score": 0.57
+      },
+      {
+        "title": "CDR-Based Grading of Glaucoma Severity Using Segmentation and Classification on Retinal Fundus Images",
+        "year": 2025,
+        "venue": "2025 2nd Global AI Summit - International Conference on Artificial Intelligence and Emerging Technology (AI Summit)",
+        "doi": "10.1109/aisummit66170.2025.11411338",
+        "url": "https://doi.org/10.1109/aisummit66170.2025.11411338",
+        "score": 0.43
+      },
+      {
+        "title": "AI Based Classification Framework For Cancer Detection Using Brain MRI Images",
+        "year": 2021,
+        "venue": "2021 International Conference on System, Computation, Automation and Networking (ICSCAN)",
+        "doi": "10.1109/icscan53069.2021.9526456",
+        "url": "https://doi.org/10.1109/icscan53069.2021.9526456",
+        "score": 0.43
+      }
+    ]
+  },
+  "IEEE_CIVIL_02": {
+    "project_title": "Smart Concrete Mix Design Optimization Using Machine Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:21.616Z",
+    "selected": {
+      "title": "Machine Learning-Driven Optimization of Multi-Waste Sustainable Concrete: Pareto Frontier Analysis for Circular Economy Mix Design",
+      "year": 2026,
+      "venue": "2026 International Conference on Artificial Intelligence Research and Application (ICAIRA)",
+      "doi": "10.1109/icaira72375.2026.11768605",
+      "url": "https://doi.org/10.1109/icaira72375.2026.11768605",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Machine Learning-Driven Optimization of Multi-Waste Sustainable Concrete: Pareto Frontier Analysis for Circular Economy Mix Design",
+        "year": 2026,
+        "venue": "2026 International Conference on Artificial Intelligence Research and Application (ICAIRA)",
+        "doi": "10.1109/icaira72375.2026.11768605",
+        "url": "https://doi.org/10.1109/icaira72375.2026.11768605",
+        "score": 0.83
+      },
+      {
+        "title": "A Unified Machine Learning and Simulation Approach for Enhanced Concrete Mix Optimization and Structural Behavior Prediction using Novel PhysiCon-XCNN Model",
+        "year": 2026,
+        "venue": "2026 International Conference on Innovations in Engineering and Technology (ICIET)",
+        "doi": "10.1109/iciet70550.2026.11712670",
+        "url": "https://doi.org/10.1109/iciet70550.2026.11712670",
+        "score": 0.83
+      },
+      {
+        "title": "Improving Concrete Mix Design Predictions with Machine Learning Algorithms",
+        "year": 2025,
+        "venue": "2025 International Joint Conference on Neural Networks (IJCNN)",
+        "doi": "10.1109/ijcnn64981.2025.11228960",
+        "url": "https://doi.org/10.1109/ijcnn64981.2025.11228960",
+        "score": 0.67
+      },
+      {
+        "title": "AI-Driven Optimization of Eco-Friendly Concrete Mix Design Using Industrial By-Products",
+        "year": 2025,
+        "venue": "2025 World Conference on Cutting-Edge Science and Technology (WCCEST)",
+        "doi": "10.1109/wccest66994.2025.11389881",
+        "url": "https://doi.org/10.1109/wccest66994.2025.11389881",
+        "score": 0.5
+      },
+      {
+        "title": "Sustainable Concrete Mix Design Using Bio-Waste Materials and Metaheuristic Algorithms Optimization",
+        "year": 2026,
+        "venue": "2026 International Conference on Sustainable and Futuristic Technologies (ICSFT)",
+        "doi": "10.1109/icsft67370.2026.11566176",
+        "url": "https://doi.org/10.1109/icsft67370.2026.11566176",
+        "score": 0.5
+      }
+    ]
+  },
+  "IEEE_CIVIL_03": {
+    "project_title": "IoT-Enabled Real-Time Monitoring of Construction Site Safety",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:24.368Z",
+    "selected": {
+      "title": "IoT-based Smart Helmet and Jacket for Real-Time Safety Monitoring in Construction Site",
+      "year": 2025,
+      "venue": "2025 7th International Conference on Inventive Material Science and Applications (ICIMA)",
+      "doi": "10.1109/icima64861.2025.11074111",
+      "url": "https://doi.org/10.1109/icima64861.2025.11074111",
+      "score": 0.88
+    },
+    "candidates": [
+      {
+        "title": "IoT-based Smart Helmet and Jacket for Real-Time Safety Monitoring in Construction Site",
+        "year": 2025,
+        "venue": "2025 7th International Conference on Inventive Material Science and Applications (ICIMA)",
+        "doi": "10.1109/icima64861.2025.11074111",
+        "url": "https://doi.org/10.1109/icima64861.2025.11074111",
+        "score": 0.88
+      },
+      {
+        "title": "IoT-Enabled Baby Cradle System for Real-Time Health and Safety Monitoring",
+        "year": 2026,
+        "venue": "2026 9th International Conference on Computing Methodologies and Communication (ICCMC)",
+        "doi": "10.1109/iccmc69250.2026.11624868",
+        "url": "https://doi.org/10.1109/iccmc69250.2026.11624868",
+        "score": 0.75
+      },
+      {
+        "title": "IoT-Enabled Smart Helmet for Real-Time Safety Monitoring of Underground Mining Workers",
+        "year": 2026,
+        "venue": "2026 International Conference on Electronics and Renewable Systems (ICEARS)",
+        "doi": "10.1109/icears67481.2026.11416606",
+        "url": "https://doi.org/10.1109/icears67481.2026.11416606",
+        "score": 0.75
+      },
+      {
+        "title": "Real-Time Commuincation based IoT enabled Smart Sewage Workers Safety Monitoring System",
+        "year": 2021,
+        "venue": "2021 5th International Conference on Information Systems and Computer Networks (ISCON)",
+        "doi": "10.1109/iscon52037.2021.9702405",
+        "url": "https://doi.org/10.1109/iscon52037.2021.9702405",
+        "score": 0.75
+      },
+      {
+        "title": "IoT-Enabled Real-Time Monitoring of Fly Ash Concrete Quality in Smart Construction Systems",
+        "year": 2026,
+        "venue": "2026 International Conference on Sustainable Engineering and Technology Innovations (ICSETI)",
+        "doi": "10.1109/icseti67678.2026.11636994",
+        "url": "https://doi.org/10.1109/icseti67678.2026.11636994",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_CIVIL_04": {
+    "project_title": "AI-Driven Traffic Flow Prediction and Signal Optimization",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:25.981Z",
+    "selected": {
+      "title": "Application of Ensemble Learning and VISSIM in Intersection Traffic Flow Prediction and Signal Timing Optimization",
+      "year": 2024,
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2024.3518474",
+      "url": "https://doi.org/10.1109/access.2024.3518474",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Application of Ensemble Learning and VISSIM in Intersection Traffic Flow Prediction and Signal Timing Optimization",
+        "year": 2024,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2024.3518474",
+        "url": "https://doi.org/10.1109/access.2024.3518474",
+        "score": 0.83
+      },
+      {
+        "title": "Hybrid Framework Proposal for Traffic Congestion Detection and Signal Optimization: AI-Driven Approach",
+        "year": 2025,
+        "venue": "2025 IEEE Pune Section International Conference (PuneCon)",
+        "doi": "10.1109/punecon67554.2025.11378958",
+        "url": "https://doi.org/10.1109/punecon67554.2025.11378958",
+        "score": 0.67
+      },
+      {
+        "title": "AI-Driven Traffic Signal Optimization for Better Congestion Control",
+        "year": 2025,
+        "venue": "2025 2nd International Conference on Computing and Data Science (ICCDS)",
+        "doi": "10.1109/iccds64403.2025.11209738",
+        "url": "https://doi.org/10.1109/iccds64403.2025.11209738",
+        "score": 0.67
+      },
+      {
+        "title": "An AI-Driven Framework for Adaptive Traffic Signal Optimization",
+        "year": 2026,
+        "venue": "2026 International Conference on Science Technology Engineering and Management (ICSTEM)",
+        "doi": "10.1109/icstem68144.2026.11735529",
+        "url": "https://doi.org/10.1109/icstem68144.2026.11735529",
+        "score": 0.67
+      },
+      {
+        "title": "AI-based Traffic Flow Optimization for Mixed Autonomous and Human-Driven Vehicles in Malaysia",
+        "year": 2026,
+        "venue": "2026 9th International Conference on Inventive Computation Technologies (ICICT)",
+        "doi": "10.1109/icict68280.2026.11510815",
+        "url": "https://doi.org/10.1109/icict68280.2026.11510815",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CIVIL_05": {
+    "project_title": "Climate-Resilient Urban Flood Risk Prediction Using GIS and ML",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:27.579Z",
+    "selected": {
+      "title": "AI-Driven Flood Risk Prediction for Climate-Resilient and Sustainable Communities using Hybrid Deep Learning Models",
+      "year": 2026,
+      "venue": "2026 9th International Conference on Trends in Electronics and Informatics (ICOEI)",
+      "doi": "10.1109/icoei68323.2026.11541915",
+      "url": "https://doi.org/10.1109/icoei68323.2026.11541915",
+      "score": 0.71
+    },
+    "candidates": [
+      {
+        "title": "AI-Driven Flood Risk Prediction for Climate-Resilient and Sustainable Communities using Hybrid Deep Learning Models",
+        "year": 2026,
+        "venue": "2026 9th International Conference on Trends in Electronics and Informatics (ICOEI)",
+        "doi": "10.1109/icoei68323.2026.11541915",
+        "url": "https://doi.org/10.1109/icoei68323.2026.11541915",
+        "score": 0.71
+      },
+      {
+        "title": "Modeling Climate Change Impacts on Urban Flood Risk and Adaptation Strategies for Resilient Infrastructure",
+        "year": 2026,
+        "venue": "2026 1st International Conference on Innovation & Growth in Next-Gen Intelligent Technology & Engineering (IGNITE)",
+        "doi": "10.1109/ignite69592.2026.11706068",
+        "url": "https://doi.org/10.1109/ignite69592.2026.11706068",
+        "score": 0.71
+      },
+      {
+        "title": "Urban Flood Risk Prediction Using Hybrid Explainable AI Framework with Deep Learning on Multimodal Geospatial and Climate Data",
+        "year": 2026,
+        "venue": "2026 2nd International Conference on Cognitive Computing in Engineering, Communications, Sciences and Biomedical Health Informatics (IC3ECSBHI)",
+        "doi": "10.1109/ic3ecsbhi67834.2026.11468903",
+        "url": "https://doi.org/10.1109/ic3ecsbhi67834.2026.11468903",
+        "score": 0.71
+      },
+      {
+        "title": "Climate-Resilient Urban Drainage Planning: Integrating Crowdsourced Data and GIS to Map Waterlogging Potentials",
+        "year": 2025,
+        "venue": "2025 International Conference on Decision Aid Sciences and Applications (DASA)",
+        "doi": "10.1109/dasa68193.2025.11499019",
+        "url": "https://doi.org/10.1109/dasa68193.2025.11499019",
+        "score": 0.57
+      },
+      {
+        "title": "Comparative Analysis of Flood Risk Prediction Using ML Models: CART, SVM, and RF",
+        "year": 2025,
+        "venue": "2025 IEEE 7th International Conference on Computing, Communication and Automation (ICCCA)",
+        "doi": "10.1109/iccca66364.2025.11325534",
+        "url": "https://doi.org/10.1109/iccca66364.2025.11325534",
+        "score": 0.43
+      }
+    ]
+  },
+  "IEEE_CIVIL_06": {
+    "project_title": "Automated Building Energy Efficiency Assessment Using Digital Twins",
+    "status": "unavailable",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:29.153Z",
+    "selected": null,
+    "candidates": [
+      {
+        "title": "Digital Twins-Based Automated Pilot for Energy-Efficiency Assessment of Intelligent Transportation Infrastructure",
+        "year": 2022,
+        "venue": "IEEE Transactions on Intelligent Transportation Systems",
+        "doi": "10.1109/tits.2022.3166585",
+        "url": "https://doi.org/10.1109/tits.2022.3166585",
+        "score": 0.86
+      },
+      {
+        "title": "Technique for Building Digital Twins of Renewable Energy Sources",
+        "year": 2026,
+        "venue": "2026 International Russian Smart Industry Conference (SmartIndustryCon)",
+        "doi": "10.1109/smartindustrycon68821.2026.11493069",
+        "url": "https://doi.org/10.1109/smartindustrycon68821.2026.11493069",
+        "score": 0.57
+      },
+      {
+        "title": "Application of Digital Twins in Improving Efficiency and Reducing Cost in Maintenance of Industrial Building Complexs in Universities",
+        "year": 2023,
+        "venue": "2023 IEEE 5th Eurasia Conference on IOT, Communication and Engineering (ECICE)",
+        "doi": "10.1109/ecice59523.2023.10383167",
+        "url": "https://doi.org/10.1109/ecice59523.2023.10383167",
+        "score": 0.57
+      },
+      {
+        "title": "Using an Evidence-Based Approach to Improve Calibration of Non-Domestic Building Digital Twins",
+        "year": 2024,
+        "venue": "2024 7th International Conference on Energy Conservation and Efficiency (ICECE)",
+        "doi": "10.1109/icece61222.2024.10505286",
+        "url": "https://doi.org/10.1109/icece61222.2024.10505286",
+        "score": 0.43
+      },
+      {
+        "title": "Human and Building Digital Twins for Virtual Reality Based Building Emergency Training",
+        "year": 2022,
+        "venue": "2022 IEEE 2nd International Conference on Digital Twins and Parallel Intelligence (DTPI)",
+        "doi": "10.1109/dtpi55838.2022.9998934",
+        "url": "https://doi.org/10.1109/dtpi55838.2022.9998934",
+        "score": 0.43
+      }
+    ],
+    "curated_reason": "Closest Crossref match was not a defensible match for this exact project concept."
+  },
+  "IEEE_CIVIL_07": {
+    "project_title": "Drone-Based Bridge Inspection and 3D Damage Mapping",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:30.796Z",
+    "selected": {
+      "title": "Drone-based Augmented Reality Platform for Bridge Inspection: Effect of AR Cue Design on Visual Search Tasks",
+      "year": 2020,
+      "venue": "2020 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
+      "doi": "10.1109/vrw50115.2020.00043",
+      "url": "https://doi.org/10.1109/vrw50115.2020.00043",
+      "score": 0.6
+    },
+    "candidates": [
+      {
+        "title": "Drone-based Augmented Reality Platform for Bridge Inspection: Effect of AR Cue Design on Visual Search Tasks",
+        "year": 2020,
+        "venue": "2020 IEEE Conference on Virtual Reality and 3D User Interfaces Abstracts and Workshops (VRW)",
+        "doi": "10.1109/vrw50115.2020.00043",
+        "url": "https://doi.org/10.1109/vrw50115.2020.00043",
+        "score": 0.6
+      },
+      {
+        "title": "Interactive Bridge Inspection Research using Drone",
+        "year": 2022,
+        "venue": "2022 IEEE 46th Annual Computers, Software, and Applications Conference (COMPSAC)",
+        "doi": "10.1109/compsac54236.2022.00155",
+        "url": "https://doi.org/10.1109/compsac54236.2022.00155",
+        "score": 0.6
+      },
+      {
+        "title": "Drone-Based Intelligent Bridge Damage Detection and Maintenance Decision-Making System",
+        "year": 2025,
+        "venue": "2025 IEEE International Conference on Electronics, Energy Systems and Power Engineering (EESPE)",
+        "doi": "10.1109/eespe63401.2025.10986927",
+        "url": "https://doi.org/10.1109/eespe63401.2025.10986927",
+        "score": 0.6
+      },
+      {
+        "title": "Drone Aided Inspection during Bridge Construction",
+        "year": 2019,
+        "venue": "2019 Zooming Innovation in Consumer Technologies Conference (ZINC)",
+        "doi": "10.1109/zinc.2019.8769345",
+        "url": "https://doi.org/10.1109/zinc.2019.8769345",
+        "score": 0.6
+      },
+      {
+        "title": "Drone-Based Indoor Mapping for Augmented Indoor 3D Modeling Using Neural Simultaneous Localization And Mapping (SLAM)",
+        "year": 2026,
+        "venue": "2026 IEEE International Conference on Consumer Electronics (ICCE)",
+        "doi": "10.1109/icce67443.2026.11449734",
+        "url": "https://doi.org/10.1109/icce67443.2026.11449734",
+        "score": 0.4
+      }
+    ]
+  },
+  "IEEE_CIVIL_08": {
+    "project_title": "Sustainable Wastewater Treatment Optimization Using AI",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:32.410Z",
+    "selected": {
+      "title": "AI-Driven Optimization of Advanced Oxidation Processes in Wastewater Treatment Using Synthetic Data Generation",
+      "year": 2025,
+      "venue": "2025 Multimedia University Engineering Conference (MECON)",
+      "doi": "10.1109/mecon67253.2025.11277240",
+      "url": "https://doi.org/10.1109/mecon67253.2025.11277240",
+      "score": 0.75
+    },
+    "candidates": [
+      {
+        "title": "AI-Driven Optimization of Advanced Oxidation Processes in Wastewater Treatment Using Synthetic Data Generation",
+        "year": 2025,
+        "venue": "2025 Multimedia University Engineering Conference (MECON)",
+        "doi": "10.1109/mecon67253.2025.11277240",
+        "url": "https://doi.org/10.1109/mecon67253.2025.11277240",
+        "score": 0.75
+      },
+      {
+        "title": "Investigation on Multi-Objective Optimization System of Wastewater Treatment Process Based on Artificial Intelligence",
+        "year": 2023,
+        "venue": "2023 International Conference on Applied Intelligence and Sustainable Computing (ICAISC)",
+        "doi": "10.1109/icaisc58445.2023.10199761",
+        "url": "https://doi.org/10.1109/icaisc58445.2023.10199761",
+        "score": 0.75
+      },
+      {
+        "title": "Intelligent Nanotechnology: The AI-Driven Future of Sustainable Wastewater Treatment",
+        "year": 2026,
+        "venue": "2026 International Conference on Electrical/Electronics, Robotics, Artificial Intelligence, and Informatics (ICERAI)",
+        "doi": "10.1109/icerai69511.2026.11494585",
+        "url": "https://doi.org/10.1109/icerai69511.2026.11494585",
+        "score": 0.75
+      },
+      {
+        "title": "Co-optimization of Wastewater Treatment Plants Interconnected with Power Distribution System (iSPEC 2023)",
+        "year": 2023,
+        "venue": "2023 IEEE Sustainable Power and Energy Conference (iSPEC)",
+        "doi": "10.1109/ispec58282.2023.10403058",
+        "url": "https://doi.org/10.1109/ispec58282.2023.10403058",
+        "score": 0.75
+      },
+      {
+        "title": "AI-Enhanced Water Recycling Systems for Sustainable Municipal Wastewater Treatment",
+        "year": 2025,
+        "venue": "2025 IEEE 3rd Global Conference on Wireless Computing and Networking (GCWCN)",
+        "doi": "10.1109/gcwcn66157.2025.11448366",
+        "url": "https://doi.org/10.1109/gcwcn66157.2025.11448366",
+        "score": 0.75
+      }
+    ]
+  },
+  "IEEE_CIVIL_09": {
+    "project_title": "GIS-Based Landslide Susceptibility Mapping Using Ensemble Models",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:34.271Z",
+    "selected": {
+      "title": "GIS-based landslide susceptibility mapping using analytical hierarchy process in Wenchuan",
+      "year": 2013,
+      "venue": "2013 21st International Conference on Geoinformatics",
+      "doi": "10.1109/geoinformatics.2013.6626068",
+      "url": "https://doi.org/10.1109/geoinformatics.2013.6626068",
+      "score": 0.67
+    },
+    "candidates": [
+      {
+        "title": "GIS-based landslide susceptibility mapping using analytical hierarchy process in Wenchuan",
+        "year": 2013,
+        "venue": "2013 21st International Conference on Geoinformatics",
+        "doi": "10.1109/geoinformatics.2013.6626068",
+        "url": "https://doi.org/10.1109/geoinformatics.2013.6626068",
+        "score": 0.67
+      },
+      {
+        "title": "GIS Based Landslide Susceptibility Mapping Using Analytic Hierarchy Process (AHP) for Uttarakhand, India",
+        "year": 2022,
+        "venue": "IGARSS 2022 - 2022 IEEE International Geoscience and Remote Sensing Symposium",
+        "doi": "10.1109/igarss46834.2022.9883338",
+        "url": "https://doi.org/10.1109/igarss46834.2022.9883338",
+        "score": 0.67
+      },
+      {
+        "title": "Evidential reasoning applied to GIS-based landslide susceptibility mapping with geospatial data",
+        "year": 2010,
+        "venue": "2010 IEEE International Geoscience and Remote Sensing Symposium",
+        "doi": "10.1109/igarss.2010.5653966",
+        "url": "https://doi.org/10.1109/igarss.2010.5653966",
+        "score": 0.67
+      },
+      {
+        "title": "Undersampling Ensemble and Deep Learning - Based Landslide Susceptibility Mapping Method for Geological Hazard Warning",
+        "year": 2023,
+        "venue": "2023 China Automation Congress (CAC)",
+        "doi": "10.1109/cac59555.2023.10450744",
+        "url": "https://doi.org/10.1109/cac59555.2023.10450744",
+        "score": 0.67
+      },
+      {
+        "title": "Landslide Susceptibility Mapping with GIS-Based Conditional Adversarial Networks",
+        "year": 2026,
+        "venue": "2026 International Conference on Sustainability, Innovation & Technology (ICSIT)",
+        "doi": "10.1109/icsit70359.2026.11765568",
+        "url": "https://doi.org/10.1109/icsit70359.2026.11765568",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CIVIL_10": {
+    "project_title": "Smart Pavement Condition Monitoring Using Computer Vision",
+    "status": "unavailable",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:35.817Z",
+    "selected": null,
+    "candidates": [
+      {
+        "title": "Smart Infant Monitoring System Using Computer Vision and AI",
+        "year": 2023,
+        "venue": "2023 IEEE International Conference on Electro Information Technology (eIT)",
+        "doi": "10.1109/eit57321.2023.10187295",
+        "url": "https://doi.org/10.1109/eit57321.2023.10187295",
+        "score": 0.8
+      },
+      {
+        "title": "Animal Behavior for Chicken Identification and Monitoring the Health Condition Using Computer Vision: A Systematic Review",
+        "year": 2023,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2023.3331092",
+        "url": "https://doi.org/10.1109/access.2023.3331092",
+        "score": 0.67
+      },
+      {
+        "title": "Advancement in Pavement Condition Assessment: an AI-Based Computer Vision Approach",
+        "year": 2024,
+        "venue": "2024 Multimedia University Engineering Conference (MECON)",
+        "doi": "10.1109/mecon62796.2024.10776158",
+        "url": "https://doi.org/10.1109/mecon62796.2024.10776158",
+        "score": 0.67
+      },
+      {
+        "title": "Centralized Monitoring System Using Computer Vision Smart Infrastructure",
+        "year": 2026,
+        "venue": "2026 International Conference on Sustainable and Futuristic Technologies (ICSFT)",
+        "doi": "10.1109/icsft67370.2026.11566343",
+        "url": "https://doi.org/10.1109/icsft67370.2026.11566343",
+        "score": 0.67
+      },
+      {
+        "title": "IoT-Enabled Smart Security Surveillance System for Farmland and Livestock Monitoring Using Computer Vision",
+        "year": 2025,
+        "venue": "2025 IEEE International Conference on Electronics, Computing and Communication Technologies (CONECCT)",
+        "doi": "10.1109/conecct65861.2025.11306883",
+        "url": "https://doi.org/10.1109/conecct65861.2025.11306883",
+        "score": 0.67
+      }
+    ],
+    "curated_reason": "Closest Crossref match was not a defensible match for this exact project concept."
+  },
+  "IEEE_MECH_01": {
+    "project_title": "AI-Based Predictive Maintenance of CNC Machines Using Vibration Analysis",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:37.510Z",
+    "selected": {
+      "title": "Vibration analysis of electrical rotating machines using FFT: A method of predictive maintenance",
+      "year": 2013,
+      "venue": "2013 Fourth International Conference on Computing, Communications and Networking Technologies (ICCCNT)",
+      "doi": "10.1109/icccnt.2013.6726711",
+      "url": "https://doi.org/10.1109/icccnt.2013.6726711",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Vibration analysis of electrical rotating machines using FFT: A method of predictive maintenance",
+        "year": 2013,
+        "venue": "2013 Fourth International Conference on Computing, Communications and Networking Technologies (ICCCNT)",
+        "doi": "10.1109/icccnt.2013.6726711",
+        "url": "https://doi.org/10.1109/icccnt.2013.6726711",
+        "score": 0.83
+      },
+      {
+        "title": "Implementation of Condition-based and Predictive-based Maintenance using Vibration Analysis",
+        "year": 2021,
+        "venue": "2021 4th International Conference of Computer and Informatics Engineering (IC2IE)",
+        "doi": "10.1109/ic2ie53219.2021.9649400",
+        "url": "https://doi.org/10.1109/ic2ie53219.2021.9649400",
+        "score": 0.8
+      },
+      {
+        "title": "Machine Learning-Based Predictive Maintenance System for CNC Machines: A Deep Learning Approach to Fault Detection",
+        "year": 2025,
+        "venue": "2025 5th International Conference on Electrical, Computer and Energy Technologies (ICECET)",
+        "doi": "10.1109/icecet63943.2025.11471941",
+        "url": "https://doi.org/10.1109/icecet63943.2025.11471941",
+        "score": 0.67
+      },
+      {
+        "title": "Backlash Detection in CNC Machines Based on Experimental Vibration Analysis",
+        "year": 2008,
+        "venue": "2008 IEEE Conference on Robotics, Automation and Mechatronics",
+        "doi": "10.1109/ramech.2008.4681515",
+        "url": "https://doi.org/10.1109/ramech.2008.4681515",
+        "score": 0.67
+      },
+      {
+        "title": "Vibration-Based Predictive Maintenance for Motors Using Edge AI",
+        "year": 2026,
+        "venue": "2026 International Conference on Recent Advances in Electrical, Electronics, Ubiquitous Communication, and Computational Intelligence (RAEEUCCI)",
+        "doi": "10.1109/raeeucci67649.2026.11504862",
+        "url": "https://doi.org/10.1109/raeeucci67649.2026.11504862",
+        "score": 0.6
+      }
+    ]
+  },
+  "IEEE_MECH_02": {
+    "project_title": "Digital Twin Framework for Additive Manufacturing Process Monitoring",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:40.248Z",
+    "selected": {
+      "title": "SDN-Integrated Cloud-Edge Digital Twin Framework for Real-Time Monitoring in Additive Manufacturing",
+      "year": 2025,
+      "venue": "2025 IEEE 30th International Workshop on Computer Aided Modeling and Design of Communication Links and Networks (CAMAD)",
+      "doi": "10.1109/camad67323.2025.11229916",
+      "url": "https://doi.org/10.1109/camad67323.2025.11229916",
+      "score": 0.86
+    },
+    "candidates": [
+      {
+        "title": "SDN-Integrated Cloud-Edge Digital Twin Framework for Real-Time Monitoring in Additive Manufacturing",
+        "year": 2025,
+        "venue": "2025 IEEE 30th International Workshop on Computer Aided Modeling and Design of Communication Links and Networks (CAMAD)",
+        "doi": "10.1109/camad67323.2025.11229916",
+        "url": "https://doi.org/10.1109/camad67323.2025.11229916",
+        "score": 0.86
+      },
+      {
+        "title": "3D-AmplifAI: An Ensemble Machine Learning Approach to Digital Twin Fault Monitoring for Additive Manufacturing in Smart Factories",
+        "year": 2023,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2023.3289536",
+        "url": "https://doi.org/10.1109/access.2023.3289536",
+        "score": 0.71
+      },
+      {
+        "title": "Open Process Automation- and Digital Twin-Based Performance Monitoring of a Process Manufacturing System",
+        "year": 2022,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2022.3179982",
+        "url": "https://doi.org/10.1109/access.2022.3179982",
+        "score": 0.71
+      },
+      {
+        "title": "An Overarching Quality Evaluation Framework for Additive Manufacturing Digital Twin",
+        "year": 2024,
+        "venue": "2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)",
+        "doi": "10.1109/case59546.2024.10711607",
+        "url": "https://doi.org/10.1109/case59546.2024.10711607",
+        "score": 0.71
+      },
+      {
+        "title": "Investigation on domain adaptation of additive manufacturing monitoring systems to enhance digital twin reusability",
+        "year": 2024,
+        "venue": "2024 IEEE 20th International Conference on Automation Science and Engineering (CASE)",
+        "doi": "10.1109/case59546.2024.10711510",
+        "url": "https://doi.org/10.1109/case59546.2024.10711510",
+        "score": 0.71
+      }
+    ]
+  },
+  "IEEE_MECH_03": {
+    "project_title": "Topology Optimization of Lightweight Mechanical Components",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:41.828Z",
+    "selected": {
+      "title": "System based topology optimization as development tools for lightweight components in humanoid robots",
+      "year": 2008,
+      "venue": "Humanoids 2008 - 8th IEEE-RAS International Conference on Humanoid Robots",
+      "doi": "10.1109/ichr.2008.4756024",
+      "url": "https://doi.org/10.1109/ichr.2008.4756024",
+      "score": 0.8
+    },
+    "candidates": [
+      {
+        "title": "System based topology optimization as development tools for lightweight components in humanoid robots",
+        "year": 2008,
+        "venue": "Humanoids 2008 - 8th IEEE-RAS International Conference on Humanoid Robots",
+        "doi": "10.1109/ichr.2008.4756024",
+        "url": "https://doi.org/10.1109/ichr.2008.4756024",
+        "score": 0.8
+      },
+      {
+        "title": "Lightweight design of Ti6A14V small scale spatial structure based on topology optimization",
+        "year": 2020,
+        "venue": "2020 3rd World Conference on Mechanical Engineering and Intelligent Manufacturing (WCMEIM)",
+        "doi": "10.1109/wcmeim52463.2020.00168",
+        "url": "https://doi.org/10.1109/wcmeim52463.2020.00168",
+        "score": 0.6
+      },
+      {
+        "title": "Lightweight Design of a Fuel Tank Stand by Means of Topology Optimization with Frequency Target",
+        "year": 2018,
+        "venue": "2018 6th International Conference on Mechanical, Automotive and Materials Engineering (CMAME)",
+        "doi": "10.1109/cmame.2018.8592348",
+        "url": "https://doi.org/10.1109/cmame.2018.8592348",
+        "score": 0.6
+      },
+      {
+        "title": "Lightweight Probe Cover for Wearable Thermal Device Designed Through Topology Optimization",
+        "year": 2025,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2025.3561285",
+        "url": "https://doi.org/10.1109/access.2025.3561285",
+        "score": 0.6
+      },
+      {
+        "title": "Lightweight design of large scale theodolite's turntable based on topology optimization of continuum structure",
+        "year": 2012,
+        "venue": "2012 International Conference on Optoelectronics and Microelectronics",
+        "doi": "10.1109/icoom.2012.6316340",
+        "url": "https://doi.org/10.1109/icoom.2012.6316340",
+        "score": 0.6
+      }
+    ]
+  },
+  "IEEE_MECH_04": {
+    "project_title": "Robot-Assisted Precision Assembly with Vision-Based Error Correction",
+    "status": "unavailable",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:43.707Z",
+    "selected": null,
+    "candidates": [
+      {
+        "title": "Error correction for high-precision measurement of cylindrical objects diameter based on machine vision",
+        "year": 2015,
+        "venue": "2015 12th IEEE International Conference on Electronic Measurement & Instruments (ICEMI)",
+        "doi": "10.1109/icemi.2015.7494414",
+        "url": "https://doi.org/10.1109/icemi.2015.7494414",
+        "score": 0.57
+      },
+      {
+        "title": "Artificial Noise Assisted Error Correction Code Transformer with Low Precision Input Data",
+        "year": 2026,
+        "venue": "2026 7th Information Communication Technologies Conference (ICTC)",
+        "doi": "10.1109/ictc70246.2026.11650157",
+        "url": "https://doi.org/10.1109/ictc70246.2026.11650157",
+        "score": 0.57
+      },
+      {
+        "title": "Vision-driven High Precision Positioning Method for Bracket Assembly with Industrial Robot",
+        "year": 2022,
+        "venue": "2022 5th World Conference on Mechanical Engineering and Intelligent Manufacturing (WCMEIM)",
+        "doi": "10.1109/wcmeim56910.2022.10021493",
+        "url": "https://doi.org/10.1109/wcmeim56910.2022.10021493",
+        "score": 0.57
+      },
+      {
+        "title": "Laparoscope Adjustment with Stereo Vision for Robot-Assisted Surgery Based on Multi-task Control_supp1-3582390.mp4",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/jsen.2025.3582390/mm1",
+        "url": "https://doi.org/10.1109/jsen.2025.3582390/mm1",
+        "score": 0.43
+      },
+      {
+        "title": "Vision-based Markerless Tracking for Continuum Surgical Instruments in Robot-Assisted Minimally Invasive Surgery_supp1-3315229.wmv",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/lra.2023.3315229/mm1",
+        "url": "https://doi.org/10.1109/lra.2023.3315229/mm1",
+        "score": 0.43
+      }
+    ],
+    "curated_reason": "Closest Crossref match was not a defensible match for this exact project concept."
+  },
+  "IEEE_MECH_05": {
+    "project_title": "Thermal Management of Lithium-Ion Battery Packs Using CFD",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:45.385Z",
+    "selected": {
+      "title": "Research On Cooling Plate Flow Rate And Structural Optimization In Thermal Management Of Lithium-Ion Battery Packs",
+      "year": 2024,
+      "venue": "2024 18th Symposium on Piezoelectricity, Acoustic Waves, and Device Applications (SPAWDA)",
+      "doi": "10.1109/spawda63926.2024.10878917",
+      "url": "https://doi.org/10.1109/spawda63926.2024.10878917",
+      "score": 0.86
+    },
+    "candidates": [
+      {
+        "title": "Research On Cooling Plate Flow Rate And Structural Optimization In Thermal Management Of Lithium-Ion Battery Packs",
+        "year": 2024,
+        "venue": "2024 18th Symposium on Piezoelectricity, Acoustic Waves, and Device Applications (SPAWDA)",
+        "doi": "10.1109/spawda63926.2024.10878917",
+        "url": "https://doi.org/10.1109/spawda63926.2024.10878917",
+        "score": 0.86
+      },
+      {
+        "title": "A multi-node thermal system model for lithium-ion battery packs",
+        "year": 2015,
+        "venue": "2015 American Control Conference (ACC)",
+        "doi": "10.1109/acc.2015.7170819",
+        "url": "https://doi.org/10.1109/acc.2015.7170819",
+        "score": 0.71
+      },
+      {
+        "title": "Study on Enhanced Thermal performance of Underwater Lithium Ion Battery Packs",
+        "year": 2018,
+        "venue": "2018 3rd International Conference on Advanced Robotics and Mechatronics (ICARM)",
+        "doi": "10.1109/icarm.2018.8610724",
+        "url": "https://doi.org/10.1109/icarm.2018.8610724",
+        "score": 0.71
+      },
+      {
+        "title": "Optimizing the Thermal Operation of Lithium-ion Battery Packs using Cell to Cell Variation",
+        "year": 2023,
+        "venue": "2023 7th International Conference on Trends in Electronics and Informatics (ICOEI)",
+        "doi": "10.1109/icoei56765.2023.10125968",
+        "url": "https://doi.org/10.1109/icoei56765.2023.10125968",
+        "score": 0.71
+      },
+      {
+        "title": "Development of Thermal-Electrochemical Model for Lithium Ion 18650 Battery Packs in Electric Vehicles",
+        "year": 2013,
+        "venue": "2013 IEEE Vehicle Power and Propulsion Conference (VPPC)",
+        "doi": "10.1109/vppc.2013.6671675",
+        "url": "https://doi.org/10.1109/vppc.2013.6671675",
+        "score": 0.71
+      }
+    ]
+  },
+  "IEEE_MECH_06": {
+    "project_title": "Condition Monitoring of Bearings Using Deep Learning and Acoustic Emission",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:47.214Z",
+    "selected": {
+      "title": "Airborne Acoustic Signal Processing and Deep Ensemble Learning for Tool Condition Monitoring in Gear Hobbing",
+      "year": 2026,
+      "venue": "IEEE Access",
+      "doi": "10.1109/access.2026.3705350",
+      "url": "https://doi.org/10.1109/access.2026.3705350",
+      "score": 0.71
+    },
+    "candidates": [
+      {
+        "title": "Airborne Acoustic Signal Processing and Deep Ensemble Learning for Tool Condition Monitoring in Gear Hobbing",
+        "year": 2026,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2026.3705350",
+        "url": "https://doi.org/10.1109/access.2026.3705350",
+        "score": 0.71
+      },
+      {
+        "title": "Deep Learning-Based Acoustic Emission Scheme for Rail Crack Monitoring",
+        "year": 2021,
+        "venue": "2021 16th International Joint Symposium on Artificial Intelligence and Natural Language Processing (iSAI-NLP)",
+        "doi": "10.1109/isai-nlp54397.2021.9678162",
+        "url": "https://doi.org/10.1109/isai-nlp54397.2021.9678162",
+        "score": 0.71
+      },
+      {
+        "title": "Acoustic emission monitoring of rolling element bearings",
+        "year": null,
+        "venue": "IEEE 1988 Ultrasonics Symposium Proceedings.",
+        "doi": "10.1109/ultsym.1988.49503",
+        "url": "https://doi.org/10.1109/ultsym.1988.49503",
+        "score": 0.67
+      },
+      {
+        "title": "Statistical estimated parameter for pipeline condition monitoring using acoustic emission",
+        "year": 2007,
+        "venue": "2007 IEEE Instrumentation & Measurement Technology Conference IMTC 2007",
+        "doi": "10.1109/imtc.2007.379292",
+        "url": "https://doi.org/10.1109/imtc.2007.379292",
+        "score": 0.57
+      },
+      {
+        "title": "Condition monitoring of industrial process plant using acoustic emission techniques",
+        "year": 2010,
+        "venue": "2010 International Conference on Intelligent and Advanced Systems",
+        "doi": "10.1109/icias.2010.5716110",
+        "url": "https://doi.org/10.1109/icias.2010.5716110",
+        "score": 0.57
+      }
+    ]
+  },
+  "IEEE_MECH_07": {
+    "project_title": "Hydrogen Fuel Cell Thermal and Water Management System Design",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:49.783Z",
+    "selected": {
+      "title": "Hydrogen Fuel Cell Thermal Management System: Control Strategy and Simulation Study",
+      "year": 2025,
+      "venue": "2025 4th International Conference on Power System and Energy Technology (ICPSET)",
+      "doi": "10.1109/icpset66018.2025.11159747",
+      "url": "https://doi.org/10.1109/icpset66018.2025.11159747",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Hydrogen Fuel Cell Thermal Management System: Control Strategy and Simulation Study",
+        "year": 2025,
+        "venue": "2025 4th International Conference on Power System and Energy Technology (ICPSET)",
+        "doi": "10.1109/icpset66018.2025.11159747",
+        "url": "https://doi.org/10.1109/icpset66018.2025.11159747",
+        "score": 0.83
+      },
+      {
+        "title": "Optimal Sizing for MH Tank and PEM Fuel Cell Coupled Hydrogen System Affected by An Active Thermal Management system",
+        "year": 2022,
+        "venue": "2022 IEEE Vehicle Power and Propulsion Conference (VPPC)",
+        "doi": "10.1109/vppc55846.2022.10003442",
+        "url": "https://doi.org/10.1109/vppc55846.2022.10003442",
+        "score": 0.83
+      },
+      {
+        "title": "Research on Adaptive Thermal Management Scheme for Hydrogen Fuel Cell Combined Heat and Power System",
+        "year": 2026,
+        "venue": "2026 IEEE 20th International Conference on Control and Automation (ICCA)",
+        "doi": "10.1109/icca69928.2026.11618010",
+        "url": "https://doi.org/10.1109/icca69928.2026.11618010",
+        "score": 0.83
+      },
+      {
+        "title": "Research on Fuel Cell Thermal Management for Hydrogen High-Speed Trains Incorporating Waste Heat Utilization",
+        "year": 2026,
+        "venue": "2026 5th International Conference on Power System and Energy Technology (ICPSET)",
+        "doi": "10.1109/icpset70907.2026.11689443",
+        "url": "https://doi.org/10.1109/icpset70907.2026.11689443",
+        "score": 0.83
+      },
+      {
+        "title": "Thermal Management of Water-Cooled PEM Fuel Cell System with DDPG-FLC Strategy",
+        "year": 2024,
+        "venue": "2024 IEEE Transportation Electrification Conference and Expo (ITEC)",
+        "doi": "10.1109/itec60657.2024.10599044",
+        "url": "https://doi.org/10.1109/itec60657.2024.10599044",
+        "score": 0.83
+      }
+    ]
+  },
+  "IEEE_MECH_08": {
+    "project_title": "Smart Manufacturing Scheduling Using Reinforcement Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:51.405Z",
+    "selected": {
+      "title": "Reinforcement Learning for Scheduling with Autonomous Mobile Robots and Collaborative Robotics in Smart Manufacturing Industry",
+      "year": 2025,
+      "venue": "2025 IEEE 5th International Conference on ICT in Business Industry &amp; Government (ICTBIG)",
+      "doi": "10.1109/ictbig68706.2025.11323895",
+      "url": "https://doi.org/10.1109/ictbig68706.2025.11323895",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Reinforcement Learning for Scheduling with Autonomous Mobile Robots and Collaborative Robotics in Smart Manufacturing Industry",
+        "year": 2025,
+        "venue": "2025 IEEE 5th International Conference on ICT in Business Industry &amp; Government (ICTBIG)",
+        "doi": "10.1109/ictbig68706.2025.11323895",
+        "url": "https://doi.org/10.1109/ictbig68706.2025.11323895",
+        "score": 1
+      },
+      {
+        "title": "Business-Aware Adaptive Task Scheduling for Smart Grid Using Deep Reinforcement Learning",
+        "year": 2026,
+        "venue": "2026 5th International Conference on Smart Grid and Energy Systems (SGES)",
+        "doi": "10.1109/sges70879.2026.11662808",
+        "url": "https://doi.org/10.1109/sges70879.2026.11662808",
+        "score": 0.8
+      },
+      {
+        "title": "Intelligent Scheduling for Group Distributed Manufacturing Systems: Harnessing Deep Reinforcement Learning in Cloud-Edge Cooperation_supp1-3354111.pdf",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/tetci.2024.3354111/mm1",
+        "url": "https://doi.org/10.1109/tetci.2024.3354111/mm1",
+        "score": 0.8
+      },
+      {
+        "title": "Geometry-Constrained Batch Scheduling for Additive Manufacturing Using Deep Reinforcement Learning",
+        "year": 2026,
+        "venue": "2026 IEEE 22nd International Conference on Automation Science and Engineering (CASE)",
+        "doi": "10.1109/case69030.2026.11704451",
+        "url": "https://doi.org/10.1109/case69030.2026.11704451",
+        "score": 0.8
+      },
+      {
+        "title": "Duck Curve Aware Dynamic Pricing and Battery Scheduling Strategy Using Reinforcement Learning",
+        "year": 2024,
+        "venue": "IEEE Transactions on Smart Grid",
+        "doi": "10.1109/tsg.2023.3288355",
+        "url": "https://doi.org/10.1109/tsg.2023.3288355",
+        "score": 0.6
+      }
+    ]
+  },
+  "IEEE_MECH_09": {
+    "project_title": "Drone Propeller Aerodynamic Optimization Using CFD and ML",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:53.115Z",
+    "selected": {
+      "title": "CFD Analyses of the Aerodynamic Effects on a Quadcopter Propeller in the Proximity of Fixed and Horizontal Moving Obstacles",
+      "year": 2023,
+      "venue": "2023 14th International Conference on Mechanical and Intelligent Manufacturing Technologies (ICMIMT)",
+      "doi": "10.1109/icmimt59138.2023.10200614",
+      "url": "https://doi.org/10.1109/icmimt59138.2023.10200614",
+      "score": 0.6
+    },
+    "candidates": [
+      {
+        "title": "CFD Analyses of the Aerodynamic Effects on a Quadcopter Propeller in the Proximity of Fixed and Horizontal Moving Obstacles",
+        "year": 2023,
+        "venue": "2023 14th International Conference on Mechanical and Intelligent Manufacturing Technologies (ICMIMT)",
+        "doi": "10.1109/icmimt59138.2023.10200614",
+        "url": "https://doi.org/10.1109/icmimt59138.2023.10200614",
+        "score": 0.6
+      },
+      {
+        "title": "Aerodynamic Interference Optimization of the Fuselage-Pushing Propeller Configuration",
+        "year": 2020,
+        "venue": "2020 11th International Conference on Mechanical and Aerospace Engineering (ICMAE)",
+        "doi": "10.1109/icmae50897.2020.9178873",
+        "url": "https://doi.org/10.1109/icmae50897.2020.9178873",
+        "score": 0.6
+      },
+      {
+        "title": "ML-Augmented Optimization of LoRa Antennas for Drone Telemetry",
+        "year": 2025,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2025.3592096",
+        "url": "https://doi.org/10.1109/access.2025.3592096",
+        "score": 0.4
+      },
+      {
+        "title": "Simplified Propeller Model for the Study of UAV Aerodynamics using CFD method",
+        "year": 2018,
+        "venue": "2018 5th Asian Conference on Defense Technology (ACDT)",
+        "doi": "10.1109/acdt.2018.8592940",
+        "url": "https://doi.org/10.1109/acdt.2018.8592940",
+        "score": 0.4
+      },
+      {
+        "title": "Drone Propeller Speed Measurement: Case Study Using 5GHz RF and mmWave Radar",
+        "year": 2024,
+        "venue": "2024 IEEE 99th Vehicular Technology Conference (VTC2024-Spring)",
+        "doi": "10.1109/vtc2024-spring62846.2024.10683414",
+        "url": "https://doi.org/10.1109/vtc2024-spring62846.2024.10683414",
+        "score": 0.4
+      }
+    ]
+  },
+  "IEEE_MECH_10": {
+    "project_title": "Low-Cost Assistive Exoskeleton for Rehabilitation with Adaptive Control",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:54.700Z",
+    "selected": {
+      "title": "Design and Control of an EMG-based Low-cost Exoskeleton for Stroke Rehabilitation",
+      "year": 2019,
+      "venue": "2019 Fifth Indian Control Conference (ICC)",
+      "doi": "10.1109/indiancc.2019.8715555",
+      "url": "https://doi.org/10.1109/indiancc.2019.8715555",
+      "score": 0.71
+    },
+    "candidates": [
+      {
+        "title": "Design and Control of an EMG-based Low-cost Exoskeleton for Stroke Rehabilitation",
+        "year": 2019,
+        "venue": "2019 Fifth Indian Control Conference (ICC)",
+        "doi": "10.1109/indiancc.2019.8715555",
+        "url": "https://doi.org/10.1109/indiancc.2019.8715555",
+        "score": 0.71
+      },
+      {
+        "title": "Studying the implementation of iterative impedance control for assistive hand rehabilitation using an exoskeleton",
+        "year": 2017,
+        "venue": "2017 International Conference on Rehabilitation Robotics (ICORR)",
+        "doi": "10.1109/icorr.2017.8009460",
+        "url": "https://doi.org/10.1109/icorr.2017.8009460",
+        "score": 0.57
+      },
+      {
+        "title": "Adaptive Oscillator-Based Assistive Torque Control for Gait Asymmetry Correction With a nSEA-Driven Hip Exoskeleton",
+        "year": 2022,
+        "venue": "IEEE Transactions on Neural Systems and Rehabilitation Engineering",
+        "doi": "10.1109/tnsre.2022.3213810",
+        "url": "https://doi.org/10.1109/tnsre.2022.3213810",
+        "score": 0.57
+      },
+      {
+        "title": "Adaptive Hybrid Neuromechanical Control for Adaptive Personalized Gait Assistance of a Lower-Limb Exoskeleton",
+        "year": 2025,
+        "venue": "2025 18th International Convention on Rehabilitation Engineering and Assistive Technology (i-CREATe)",
+        "doi": "10.1109/i-create67590.2025.11478113",
+        "url": "https://doi.org/10.1109/i-create67590.2025.11478113",
+        "score": 0.43
+      },
+      {
+        "title": "Real-Time EMG-Based Assistive Torque Control on a Powered Elbow Exoskeleton for Weight-Lifting Support",
+        "year": 2025,
+        "venue": "2025 18th International Convention on Rehabilitation Engineering and Assistive Technology (i-CREATe)",
+        "doi": "10.1109/i-create67590.2025.11478199",
+        "url": "https://doi.org/10.1109/i-create67590.2025.11478199",
+        "score": 0.43
+      }
+    ]
+  },
+  "IEEE_CYBER_01": {
+    "project_title": "AI-Based Ransomware Detection Using Behavioral Analysis",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:56.285Z",
+    "selected": {
+      "title": "Attention-Enhanced Semantic Ransomware Detection Using DeBERTa-Based Contextual Behavioral Analysis",
+      "year": 2026,
+      "venue": "2026 International Conference on Innovations in Engineering and Technology (ICIET)",
+      "doi": "10.1109/iciet70550.2026.11712601",
+      "url": "https://doi.org/10.1109/iciet70550.2026.11712601",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Attention-Enhanced Semantic Ransomware Detection Using DeBERTa-Based Contextual Behavioral Analysis",
+        "year": 2026,
+        "venue": "2026 International Conference on Innovations in Engineering and Technology (ICIET)",
+        "doi": "10.1109/iciet70550.2026.11712601",
+        "url": "https://doi.org/10.1109/iciet70550.2026.11712601",
+        "score": 1
+      },
+      {
+        "title": "XRGuard: A Model-Agnostic Approach to Ransomware Detection Using Dynamic Analysis and Explainable AI",
+        "year": 2025,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2025.3553562",
+        "url": "https://doi.org/10.1109/access.2025.3553562",
+        "score": 0.75
+      },
+      {
+        "title": "Real-Time Ransomware Detection Using ML-Based Behavioral Profiling",
+        "year": 2025,
+        "venue": "2025 2nd Asian Conference on Intelligent Technologies (ACOIT)",
+        "doi": "10.1109/acoit66109.2025.11437154",
+        "url": "https://doi.org/10.1109/acoit66109.2025.11437154",
+        "score": 0.75
+      },
+      {
+        "title": "Efficient Hybrid Model for Ransomware Detection Using Machine Learning Techniques",
+        "year": 2025,
+        "venue": "2025 International Conference on Cybersecurity and AI-Based Systems (Cyber-AI)",
+        "doi": "10.1109/cyber-ai66431.2025.11233481",
+        "url": "https://doi.org/10.1109/cyber-ai66431.2025.11233481",
+        "score": 0.5
+      },
+      {
+        "title": "AI-Augmented Ransomware Detection with Real-Time Threat Intelligence Using AI Models",
+        "year": 2026,
+        "venue": "2026 International Conference on Communication, Computing and Emerging Technologies (IC3ET)",
+        "doi": "10.1109/ic3et64989.2026.11467280",
+        "url": "https://doi.org/10.1109/ic3et64989.2026.11467280",
+        "score": 0.5
+      }
+    ]
+  },
+  "IEEE_CYBER_02": {
+    "project_title": "LLM-Assisted Security Log Analysis and Incident Triage",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:57.830Z",
+    "selected": {
+      "title": "SecOps-Agent: Policy-Grounded LLM-Assisted Security Incident Response for Production Environments",
+      "year": 2026,
+      "venue": "2026 6th International Conference on Computer Science and Blockchain (CCSB)",
+      "doi": "10.1109/ccsb71176.2026.11716348",
+      "url": "https://doi.org/10.1109/ccsb71176.2026.11716348",
+      "score": 0.57
+    },
+    "candidates": [
+      {
+        "title": "SecOps-Agent: Policy-Grounded LLM-Assisted Security Incident Response for Production Environments",
+        "year": 2026,
+        "venue": "2026 6th International Conference on Computer Science and Blockchain (CCSB)",
+        "doi": "10.1109/ccsb71176.2026.11716348",
+        "url": "https://doi.org/10.1109/ccsb71176.2026.11716348",
+        "score": 0.57
+      },
+      {
+        "title": "CarrierGuard-Java: Carrier-Aware Zero-Trust Code Ingestion Defense for LLM-Assisted Static Analysis Alert Triage",
+        "year": 2026,
+        "venue": "2026 7th International Conference on Computer Engineering and Application (ICCEA)",
+        "doi": "10.1109/iccea69962.2026.11743566",
+        "url": "https://doi.org/10.1109/iccea69962.2026.11743566",
+        "score": 0.57
+      },
+      {
+        "title": "Intelligent Security Event Log Analysis and Automated Incident Response Using Lightweight Large Language Models",
+        "year": 2025,
+        "venue": "2025 International Conference on Emerging Research in Computational Science (ICERCS)",
+        "doi": "10.1109/icercs65898.2025.11580748",
+        "url": "https://doi.org/10.1109/icercs65898.2025.11580748",
+        "score": 0.57
+      },
+      {
+        "title": "An LLM-Augmented SIEM Architecture for Automated Incident Handling and Knowledge-Graph-Grounded False-Positive Triage",
+        "year": 2026,
+        "venue": "2026 Intelligent Methods, Systems, and Applications (IMSA)",
+        "doi": "10.1109/imsa70415.2026.11700270",
+        "url": "https://doi.org/10.1109/imsa70415.2026.11700270",
+        "score": 0.43
+      },
+      {
+        "title": "FORGE: An Interpretable Framework for LLM-Assisted Log Anomaly Detection",
+        "year": 2026,
+        "venue": "2026 IEEE International Conference on Omni Layer Intelligent Systems (COINS)",
+        "doi": "10.1109/coins69995.2026.11715608",
+        "url": "https://doi.org/10.1109/coins69995.2026.11715608",
+        "score": 0.43
+      }
+    ]
+  },
+  "IEEE_CYBER_03": {
+    "project_title": "Federated Threat Intelligence Sharing with Privacy Preservation",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:33:59.423Z",
+    "selected": {
+      "title": "Federated Machine Learning Framework for Privacy-Preserving Cybersecurity Threat Intelligence Sharing",
+      "year": 2026,
+      "venue": "2026 IEEE World Skills Conference on Universal Data Analytics and Sciences (WorldSUAS)",
+      "doi": "10.1109/worldsuas70880.2026.11767028",
+      "url": "https://doi.org/10.1109/worldsuas70880.2026.11767028",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Federated Machine Learning Framework for Privacy-Preserving Cybersecurity Threat Intelligence Sharing",
+        "year": 2026,
+        "venue": "2026 IEEE World Skills Conference on Universal Data Analytics and Sciences (WorldSUAS)",
+        "doi": "10.1109/worldsuas70880.2026.11767028",
+        "url": "https://doi.org/10.1109/worldsuas70880.2026.11767028",
+        "score": 0.83
+      },
+      {
+        "title": "Privacy-Preserving Federated Artificial Intelligence for Cross-Organization Cyber Threat Intelligence Sharing",
+        "year": 2026,
+        "venue": "2026 1st International Conference on Computational Intelligence: Methods, Models, and Real-World Applications (ICCIMMR)",
+        "doi": "10.1109/iccimmr71310.2026.11731724",
+        "url": "https://doi.org/10.1109/iccimmr71310.2026.11731724",
+        "score": 0.83
+      },
+      {
+        "title": "Privacy-Preserving Threat Intelligence Sharing in Smart Cities Using Homomorphic Encryption and Federated Analytics",
+        "year": 2025,
+        "venue": "2025 7th International Conference on Cybernetics and Intelligent System (ICORIS)",
+        "doi": "10.1109/icoris67789.2025.11295993",
+        "url": "https://doi.org/10.1109/icoris67789.2025.11295993",
+        "score": 0.83
+      },
+      {
+        "title": "Federated Transformer-Based Model for Threat Intelligence Sharing in Distributed Networks",
+        "year": 2026,
+        "venue": "2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA)",
+        "doi": "10.1109/acdsa67686.2026.11467993",
+        "url": "https://doi.org/10.1109/acdsa67686.2026.11467993",
+        "score": 0.67
+      },
+      {
+        "title": "Federated Learning and Blockchain for Decentralized Cyber Threat Intelligence Sharing",
+        "year": 2026,
+        "venue": "2026 IEEE 4th International Conference on Artificial Intelligence, Blockchain, and Internet of Things (AIBThings)",
+        "doi": "10.1109/aibthings71029.2026.11771163",
+        "url": "https://doi.org/10.1109/aibthings71029.2026.11771163",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CYBER_04": {
+    "project_title": "Zero-Trust Access Control for Cloud-Native Applications",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:34:01.092Z",
+    "selected": {
+      "title": "A Secure-by-Design Cloud-Native AI Infrastructure Using Zero Trust and Automated Fine-Grained Access Control",
+      "year": 2026,
+      "venue": "2026 IEEE International Conference on AI Engineering and Innovations (AIEI)",
+      "doi": "10.1109/aiei69164.2026.11497982",
+      "url": "https://doi.org/10.1109/aiei69164.2026.11497982",
+      "score": 0.86
+    },
+    "candidates": [
+      {
+        "title": "A Secure-by-Design Cloud-Native AI Infrastructure Using Zero Trust and Automated Fine-Grained Access Control",
+        "year": 2026,
+        "venue": "2026 IEEE International Conference on AI Engineering and Innovations (AIEI)",
+        "doi": "10.1109/aiei69164.2026.11497982",
+        "url": "https://doi.org/10.1109/aiei69164.2026.11497982",
+        "score": 0.86
+      },
+      {
+        "title": "Secure the 5G and Beyond Networks with Zero Trust and Access Control Systems for Cloud Native Architectures",
+        "year": 2023,
+        "venue": "2023 20th ACS/IEEE International Conference on Computer Systems and Applications (AICCSA)",
+        "doi": "10.1109/aiccsa59173.2023.10479308",
+        "url": "https://doi.org/10.1109/aiccsa59173.2023.10479308",
+        "score": 0.86
+      },
+      {
+        "title": "Cloud-Edge Collaborative Zero Trust Access Control: Architecture and Scheme Design_supp1-3692784.pdf",
+        "year": null,
+        "venue": "IEEE",
+        "doi": "10.1109/tmc.2026.3692784/mm1",
+        "url": "https://doi.org/10.1109/tmc.2026.3692784/mm1",
+        "score": 0.71
+      },
+      {
+        "title": "A Unified Zero Trust Control Framework for Trust Evaluation in Cloud-Native Systems",
+        "year": 2026,
+        "venue": "2026 IEEE Madhya Pradesh Section Conference (MPCON)",
+        "doi": "10.1109/mpcon69668.2026.11508526",
+        "url": "https://doi.org/10.1109/mpcon69668.2026.11508526",
+        "score": 0.71
+      },
+      {
+        "title": "Implementing Zero Trust Cloud Networks with Transport Access Control and First Packet Authentication",
+        "year": 2016,
+        "venue": "2016 IEEE International Conference on Smart Cloud (SmartCloud)",
+        "doi": "10.1109/smartcloud.2016.22",
+        "url": "https://doi.org/10.1109/smartcloud.2016.22",
+        "score": 0.71
+      }
+    ]
+  },
+  "IEEE_CYBER_05": {
+    "project_title": "Blockchain-Based Audit Trail for Digital Evidence Integrity",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:34:02.886Z",
+    "selected": {
+      "title": "LLM and Blockchain Based Digital Evidence Integrity System",
+      "year": 2025,
+      "venue": "2025 IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)",
+      "doi": "10.1109/icbds67396.2025.11376947",
+      "url": "https://doi.org/10.1109/icbds67396.2025.11376947",
+      "score": 0.8
+    },
+    "candidates": [
+      {
+        "title": "LLM and Blockchain Based Digital Evidence Integrity System",
+        "year": 2025,
+        "venue": "2025 IEEE International Conference on Blockchain and Distributed Systems Security (ICBDS)",
+        "doi": "10.1109/icbds67396.2025.11376947",
+        "url": "https://doi.org/10.1109/icbds67396.2025.11376947",
+        "score": 0.8
+      },
+      {
+        "title": "Blockchain-Based Chain of Custody for Digital Forensic Evidence Integrity",
+        "year": 2026,
+        "venue": "2026 9th International Conference on Circuit, Power & Computing Technologies (ICCPCT)",
+        "doi": "10.1109/iccpct70290.2026.11654762",
+        "url": "https://doi.org/10.1109/iccpct70290.2026.11654762",
+        "score": 0.67
+      },
+      {
+        "title": "BEATS: Practical Audit Trail in Blockchain Systems",
+        "year": 2025,
+        "venue": "IEEE Access",
+        "doi": "10.1109/access.2025.3582722",
+        "url": "https://doi.org/10.1109/access.2025.3582722",
+        "score": 0.6
+      },
+      {
+        "title": "IoV Edge Data Integrity Audit Method Based on Blockchain",
+        "year": 2023,
+        "venue": "2023 International Conference on Blockchain Technology and Information Security (ICBCTIS)",
+        "doi": "10.1109/icbctis59921.2023.00035",
+        "url": "https://doi.org/10.1109/icbctis59921.2023.00035",
+        "score": 0.5
+      },
+      {
+        "title": "Cyber Threat Detection Using AI-based Machine Learning Framework along with Blockchain-based Audit Trail Management",
+        "year": 2026,
+        "venue": "2026 6th International Conference on Ubiquitous Computing and Intelligent Information Systems (ICUIS)",
+        "doi": "10.1109/icuis70669.2026.11790730",
+        "url": "https://doi.org/10.1109/icuis70669.2026.11790730",
+        "score": 0.5
+      }
+    ]
+  },
+  "IEEE_CYBER_06": {
+    "project_title": "Deepfake Audio Detection Using Spectral and Temporal Features",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:34:04.595Z",
+    "selected": {
+      "title": "Deepfake Urdu Audio Detection using Spectral Features for Automatic Speaker Verification",
+      "year": 2024,
+      "venue": "2024 26th International Multi-Topic Conference (INMIC)",
+      "doi": "10.1109/inmic64792.2024.11004326",
+      "url": "https://doi.org/10.1109/inmic64792.2024.11004326",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Deepfake Urdu Audio Detection using Spectral Features for Automatic Speaker Verification",
+        "year": 2024,
+        "venue": "2024 26th International Multi-Topic Conference (INMIC)",
+        "doi": "10.1109/inmic64792.2024.11004326",
+        "url": "https://doi.org/10.1109/inmic64792.2024.11004326",
+        "score": 0.83
+      },
+      {
+        "title": "Video-Centric Deepfake Detection: Leveraging Audio and Spatio-Temporal Features for Improved Accuracy",
+        "year": 2025,
+        "venue": "2025 7th International Conference on Advancements in Computing (ICAC)",
+        "doi": "10.1109/icac69156.2025.11361488",
+        "url": "https://doi.org/10.1109/icac69156.2025.11361488",
+        "score": 0.83
+      },
+      {
+        "title": "HybridSpec-MFCC: A Multi-Modal Approach for Robust Deepfake Audio Detection Using Spectral-Temporal Feature Fusion",
+        "year": 2026,
+        "venue": "2026 IEEE International Conference on Distributed Computing, VLSI, Electrical Circuits and Robotics (DISCOVER)",
+        "doi": "10.1109/discover70666.2026.11766259",
+        "url": "https://doi.org/10.1109/discover70666.2026.11766259",
+        "score": 0.83
+      },
+      {
+        "title": "Hybrid Contrastive Learning with WavLM and Spectro-Temporal Phase Features for Deepfake Audio Detection",
+        "year": 2026,
+        "venue": "2026 International Conference on Innovations in Computing and Emerging Technologies (ICoICET)",
+        "doi": "10.1109/icoicet68875.2026.11761344",
+        "url": "https://doi.org/10.1109/icoicet68875.2026.11761344",
+        "score": 0.83
+      },
+      {
+        "title": "Temporal Deepfake Detection using CNN with Spatio-Temporal Features",
+        "year": 2025,
+        "venue": "2025 17th International Conference on COMmunication Systems and NETworks (COMSNETS)",
+        "doi": "10.1109/comsnets63942.2025.10885562",
+        "url": "https://doi.org/10.1109/comsnets63942.2025.10885562",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CYBER_07": {
+    "project_title": "Automated API Security Testing Using Graph Neural Networks",
+    "status": "unavailable",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:34:06.554Z",
+    "selected": null,
+    "candidates": [
+      {
+        "title": "An Empirical Study for Security of Windows DLL Files Using Automated API Fuzz Testing",
+        "year": 2008,
+        "venue": "2008 10th International Conference on Advanced Communication Technology",
+        "doi": "10.1109/icact.2008.4494042",
+        "url": "https://doi.org/10.1109/icact.2008.4494042",
+        "score": 0.57
+      },
+      {
+        "title": "Cooperative Behavior Planning for Automated Driving Using Graph Neural Networks",
+        "year": 2022,
+        "venue": "2022 IEEE Intelligent Vehicles Symposium (IV)",
+        "doi": "10.1109/iv51971.2022.9827230",
+        "url": "https://doi.org/10.1109/iv51971.2022.9827230",
+        "score": 0.57
+      },
+      {
+        "title": "Using Neural Networks to Schedule Automated Testing in an Agile Environment",
+        "year": 2019,
+        "venue": "2019 Conference on Next Generation Computing Applications (NextComp)",
+        "doi": "10.1109/nextcomp.2019.8883536",
+        "url": "https://doi.org/10.1109/nextcomp.2019.8883536",
+        "score": 0.57
+      },
+      {
+        "title": "Automated Molecule Generation using Deep Q-Learning and Graph Neural Networks",
+        "year": 2021,
+        "venue": "2021 IEEE International Conference on Bioinformatics and Biomedicine (BIBM)",
+        "doi": "10.1109/bibm52615.2021.9669667",
+        "url": "https://doi.org/10.1109/bibm52615.2021.9669667",
+        "score": 0.57
+      },
+      {
+        "title": "Optimization of Graph Neural Networks Training Using Graph Reordering",
+        "year": 2025,
+        "venue": "2025 International Joint Conference on Neural Networks (IJCNN)",
+        "doi": "10.1109/ijcnn64981.2025.11229000",
+        "url": "https://doi.org/10.1109/ijcnn64981.2025.11229000",
+        "score": 0.5
+      }
+    ],
+    "curated_reason": "Closest Crossref match was not a defensible match for this exact project concept."
+  },
+  "IEEE_CYBER_08": {
+    "project_title": "Post-Quantum Cryptographic Algorithm Performance Analysis",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:34:08.084Z",
+    "selected": {
+      "title": "Performance Analysis of Post-Quantum Cryptographic Algorithms in Software-Defined Networks",
+      "year": 2025,
+      "venue": "2025 9th International Conference on Computing, Communication, Control and Automation (ICCCBEA)",
+      "doi": "10.1109/iccubea65967.2025.11283923",
+      "url": "https://doi.org/10.1109/iccubea65967.2025.11283923",
+      "score": 0.83
+    },
+    "candidates": [
+      {
+        "title": "Performance Analysis of Post-Quantum Cryptographic Algorithms in Software-Defined Networks",
+        "year": 2025,
+        "venue": "2025 9th International Conference on Computing, Communication, Control and Automation (ICCCBEA)",
+        "doi": "10.1109/iccubea65967.2025.11283923",
+        "url": "https://doi.org/10.1109/iccubea65967.2025.11283923",
+        "score": 0.83
+      },
+      {
+        "title": "Securing UAV Communications: A Comparative Performance Analysis of Post-Quantum Cryptographic Techniques",
+        "year": 2025,
+        "venue": "2025 17th International Conference on COMmunication Systems and NETworks (COMSNETS)",
+        "doi": "10.1109/comsnets63942.2025.10885608",
+        "url": "https://doi.org/10.1109/comsnets63942.2025.10885608",
+        "score": 0.83
+      },
+      {
+        "title": "Post-Quantum Cryptographic Analysis of SSH",
+        "year": 2025,
+        "venue": "2025 IEEE Symposium on Security and Privacy (SP)",
+        "doi": "10.1109/sp61157.2025.00126",
+        "url": "https://doi.org/10.1109/sp61157.2025.00126",
+        "score": 0.8
+      },
+      {
+        "title": "Performance Optimization of Lattice Post-Quantum Cryptographic Algorithms on Many-Core Processors",
+        "year": 2020,
+        "venue": "2020 IEEE International Symposium on Performance Analysis of Systems and Software (ISPASS)",
+        "doi": "10.1109/ispass48437.2020.00040",
+        "url": "https://doi.org/10.1109/ispass48437.2020.00040",
+        "score": 0.67
+      },
+      {
+        "title": "Comparative Analysis of Conventional and Post-Quantum Cryptographic Algorithms",
+        "year": 2025,
+        "venue": "SoutheastCon 2025",
+        "doi": "10.1109/southeastcon56624.2025.10971445",
+        "url": "https://doi.org/10.1109/southeastcon56624.2025.10971445",
+        "score": 0.67
+      }
+    ]
+  },
+  "IEEE_CYBER_09": {
+    "project_title": "IoT Botnet Detection Using Edge Machine Learning",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:34:09.651Z",
+    "selected": {
+      "title": "Edge-AI Empowered Framework for Real-Time Botnet Detection in IoT Ecosystems using Distributed Machine Learning",
+      "year": 2025,
+      "venue": "2025 3rd International Conference on Sustainable Computing and Smart Systems (ICSCSS)",
+      "doi": "10.1109/icscss64956.2025.11501158",
+      "url": "https://doi.org/10.1109/icscss64956.2025.11501158",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Edge-AI Empowered Framework for Real-Time Botnet Detection in IoT Ecosystems using Distributed Machine Learning",
+        "year": 2025,
+        "venue": "2025 3rd International Conference on Sustainable Computing and Smart Systems (ICSCSS)",
+        "doi": "10.1109/icscss64956.2025.11501158",
+        "url": "https://doi.org/10.1109/icscss64956.2025.11501158",
+        "score": 1
+      },
+      {
+        "title": "Edge-Based Machine Learning for Immediate Botnet Detection and Response in IoT Networks",
+        "year": 2024,
+        "venue": "2024 International Conference on Sustainable Communication Networks and Application (ICSCNA)",
+        "doi": "10.1109/icscna63714.2024.10864079",
+        "url": "https://doi.org/10.1109/icscna63714.2024.10864079",
+        "score": 1
+      },
+      {
+        "title": "Machine Learning based IoT-BotNet Attack Detection Using Real-time Heterogeneous Data",
+        "year": 2022,
+        "venue": "2022 International Conference on Electrical, Computer and Energy Technologies (ICECET)",
+        "doi": "10.1109/icecet55527.2022.9872817",
+        "url": "https://doi.org/10.1109/icecet55527.2022.9872817",
+        "score": 0.83
+      },
+      {
+        "title": "Comparing Machine Learning and Deep Learning for IoT Botnet Detection",
+        "year": 2021,
+        "venue": "2021 IEEE International Conference on Smart Computing (SMARTCOMP)",
+        "doi": "10.1109/smartcomp52413.2021.00053",
+        "url": "https://doi.org/10.1109/smartcomp52413.2021.00053",
+        "score": 0.83
+      },
+      {
+        "title": "The Detection of IoT Botnet using Machine Learning on IoT-23 Dataset",
+        "year": 2022,
+        "venue": "2022 2nd International Conference on Innovative Practices in Technology and Management (ICIPTM)",
+        "doi": "10.1109/iciptm54933.2022.9754187",
+        "url": "https://doi.org/10.1109/iciptm54933.2022.9754187",
+        "score": 0.83
+      }
+    ]
+  },
+  "IEEE_CYBER_10": {
+    "project_title": "Privacy-Preserving Identity Verification Using Zero-Knowledge Proofs",
+    "status": "verified",
+    "source": "Crossref IEEE DOI prefix 10.1109",
+    "checked_at": "2026-11-27T10:34:11.341Z",
+    "selected": {
+      "title": "Decentralized Identity Verification using Zero-Knowledge Proofs: A Privacy-Preserving Authentication Framework",
+      "year": 2025,
+      "venue": "2025 2nd International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF)",
+      "doi": "10.1109/iceconf65644.2025.11379610",
+      "url": "https://doi.org/10.1109/iceconf65644.2025.11379610",
+      "score": 1
+    },
+    "candidates": [
+      {
+        "title": "Decentralized Identity Verification using Zero-Knowledge Proofs: A Privacy-Preserving Authentication Framework",
+        "year": 2025,
+        "venue": "2025 2nd International Conference on Artificial Intelligence and Knowledge Discovery in Concurrent Engineering (ICECONF)",
+        "doi": "10.1109/iceconf65644.2025.11379610",
+        "url": "https://doi.org/10.1109/iceconf65644.2025.11379610",
+        "score": 1
+      },
+      {
+        "title": "A Privacy-Preserving Framework for Scalable Data Integrity Verification in Cloud Storage Using Zero-Knowledge Proofs",
+        "year": 2025,
+        "venue": "2025 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA)",
+        "doi": "10.1109/acdsa65407.2025.11165823",
+        "url": "https://doi.org/10.1109/acdsa65407.2025.11165823",
+        "score": 0.86
+      },
+      {
+        "title": "RzkFL: a Verifiable, Fast and Privacy-Preserving Framework for Federated Learning Inference Using Recursive Zero-Knowledge Proofs and on-Chain Verification",
+        "year": 2025,
+        "venue": "2025 IEEE International Conference on Blockchain (Blockchain)",
+        "doi": "10.1109/blockchain67634.2025.00028",
+        "url": "https://doi.org/10.1109/blockchain67634.2025.00028",
+        "score": 0.86
+      },
+      {
+        "title": "A Privacy-Preserving Route Verification Framework Using Zero-Knowledge Proofs and Blockchain in Inter-Domain Routing",
+        "year": 2025,
+        "venue": "2025 8th International Conference on Trends in Electronics and Informatics (ICOEI)",
+        "doi": "10.1109/icoei65986.2025.11013246",
+        "url": "https://doi.org/10.1109/icoei65986.2025.11013246",
+        "score": 0.86
+      },
+      {
+        "title": "Zero-Knowledge Proofs for Privacy-Preserving Agricultural Yield Verification: A Blockchain-Based Incentive System for Sustainable Farming Methods",
+        "year": 2025,
+        "venue": "2025 Seventeenth International Conference on Contemporary Computing (IC3)",
+        "doi": "10.1109/ic366947.2025.11290217",
+        "url": "https://doi.org/10.1109/ic366947.2025.11290217",
+        "score": 0.86
+      }
+    ]
+  }
+}

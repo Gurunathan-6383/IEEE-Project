@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="AI-Powered Supply Chain Optimization: A Fullstack Platform Integrating Machine Learning, Real-Time Inventory Intelligence, and Proactive Delay Prediction">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0A2A"/>
+      <stop offset="52%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#111B4A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#06B6D4" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#06B6D4" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0 H0 V44" fill="none" stroke="#A78BFA" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="560" fill="url(#bg)"/>
+  <rect width="1000" height="560" fill="url(#glow)"/>
+  <rect width="1000" height="560" fill="url(#grid)"/>
+  <circle cx="930" cy="60" r="150" fill="#6D28D9" opacity="0.10"/>
+  <circle cx="120" cy="520" r="180" fill="#06B6D4" opacity="0.08"/>
+  <g filter="url(#shadow)">
+    
+      <g opacity="0.95">
+        <path d="M680 315 C735 230 790 370 845 265 C880 200 905 250 935 210" fill="none" stroke="#06B6D4" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="680" cy="315" r="9" fill="#6D28D9"/><circle cx="845" cy="265" r="9" fill="#06B6D4"/><circle cx="935" cy="210" r="9" fill="#4ADE80"/>
+        <rect x="720" y="345" width="150" height="60" rx="10" fill="#111034" stroke="#6D28D9" stroke-width="2"/>
+        <rect x="735" y="358" width="55" height="22" rx="4" fill="#6D28D9"/>
+        <rect x="800" y="358" width="50" height="22" rx="4" fill="#06B6D4" opacity="0.8"/>
+        <circle cx="750" cy="407" r="9" fill="#E0E7FF"/><circle cx="845" cy="407" r="9" fill="#E0E7FF"/>
+        <path d="M690 180 L730 150 L770 180 L810 140 L850 180 L900 145" fill="none" stroke="#A78BFA" stroke-width="4" stroke-linecap="round"/>
+      </g>
+  </g>
+  <rect x="48" y="44" width="312" height="42" rx="21" fill="#0B0A2A" stroke="#6D28D9" stroke-opacity="0.7"/>
+  <text x="70" y="72" fill="#E0E7FF" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.4">IEEE PROJECTS MADURAI · 2026</text>
+  <text x="64" y="142" fill="url(#shine)" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="2">FULLSTACK · ML · INVENTORY</text>
+  <text x="64" y="185" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="20">IEEE_CSE_06</text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#FFFFFF"><tspan x="64" y="250">AI-Powered Supply Chain Optimization: A</tspan><tspan x="64" y="296">Fullstack Platform Integrating Machine</tspan><tspan x="64" y="342">Learning, Real-Time Inventory</tspan><tspan x="64" y="388">Intelligence, and Proactive Delay</tspan></text>
+  <rect x="48" y="484" width="904" height="48" rx="18" fill="#0B0A2A" fill-opacity="0.72" stroke="#06B6D4" stroke-opacity="0.35"/>
+  <text x="70" y="515" fill="#E0E7FF" font-family="Arial, Helvetica, sans-serif" font-size="19">Python, Machine Learning, Flask, React, MySQL</text>
+  <text x="920" y="515" text-anchor="end" fill="#06B6D4" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">FINAL YEAR PROJECT</text>
+</svg>

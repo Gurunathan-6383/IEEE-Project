@@ -1,0 +1,13 @@
+{
+  "migratedAt": "2026-11-30T05:22:51.516Z",
+  "added": [
+    "base_paper_title",
+    "base_paper_authors",
+    "base_paper_journal",
+    "base_paper_year",
+    "base_paper_doi",
+    "base_paper_summary",
+    "base_paper_contribution"
+  ],
+  "existing": []
+}

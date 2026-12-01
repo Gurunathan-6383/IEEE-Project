@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="Placement Prediction Using Various Machine Learning Models And Their Efficiency Comparison">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0A2A"/>
+      <stop offset="52%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#111B4A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#22D3EE" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0 H0 V44" fill="none" stroke="#A78BFA" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="560" fill="url(#bg)"/>
+  <rect width="1000" height="560" fill="url(#glow)"/>
+  <rect width="1000" height="560" fill="url(#grid)"/>
+  <circle cx="930" cy="60" r="150" fill="#8B5CF6" opacity="0.10"/>
+  <circle cx="120" cy="520" r="180" fill="#22D3EE" opacity="0.08"/>
+  <g filter="url(#shadow)">
+    
+      <g opacity="0.95">
+        <rect x="690" y="125" width="235" height="90" rx="14" fill="#111034" stroke="#22D3EE" stroke-width="2"/>
+        <circle cx="725" cy="170" r="22" fill="#8B5CF6"/>
+        <rect x="760" y="150" width="130" height="10" rx="5" fill="#22D3EE" opacity="0.8"/>
+        <rect x="760" y="175" width="90" height="8" rx="4" fill="#94A3B8"/>
+        <rect x="700" y="255" width="38" height="100" rx="8" fill="#8B5CF6"/>
+        <rect x="755" y="220" width="38" height="135" rx="8" fill="#22D3EE"/>
+        <rect x="810" y="270" width="38" height="85" rx="8" fill="#F59E0B"/>
+        <rect x="865" y="185" width="38" height="170" rx="8" fill="#4ADE80"/>
+        <path d="M700 240 L774 205 L829 255 L884 170" fill="none" stroke="#E0E7FF" stroke-width="4" stroke-linecap="round"/>
+      </g>
+  </g>
+  <rect x="48" y="44" width="312" height="42" rx="21" fill="#0B0A2A" stroke="#8B5CF6" stroke-opacity="0.7"/>
+  <text x="70" y="72" fill="#E0E7FF" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.4">IEEE PROJECTS MADURAI · 2026</text>
+  <text x="64" y="142" fill="url(#shine)" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="2">ML MODELS · PREDICTIVE ANALYTICS</text>
+  <text x="64" y="185" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="20">IEEE_CSE_03</text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="800" fill="#FFFFFF"><tspan x="64" y="285">Placement Prediction Using Various</tspan><tspan x="64" y="337">Machine Learning Models And Their</tspan><tspan x="64" y="389">Efficiency Comparison</tspan></text>
+  <rect x="48" y="484" width="904" height="48" rx="18" fill="#0B0A2A" fill-opacity="0.72" stroke="#22D3EE" stroke-opacity="0.35"/>
+  <text x="70" y="515" fill="#E0E7FF" font-family="Arial, Helvetica, sans-serif" font-size="19">Python, Machine Learning, Flask, React, MySQL</text>
+  <text x="920" y="515" text-anchor="end" fill="#22D3EE" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">FINAL YEAR PROJECT</text>
+</svg>

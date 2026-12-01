@@ -1,0 +1,123 @@
+{
+  "checked_at": "2026-11-27T10:55:30.651Z",
+  "base": "http://127.0.0.1:4001",
+  "passed": 23,
+  "total": 23,
+  "results": [
+    {
+      "name": "backend health",
+      "passed": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "public catalog exposes only the six active engineering departments",
+      "passed": true,
+      "detail": "categories=1, departments=CSE / IT:20, ECE:10, EEE:10, Mechanical:10, Civil:10, Cybersecurity:10"
+    },
+    {
+      "name": "catalog department counts",
+      "passed": true,
+      "detail": "{\"CSE / IT\":20,\"ECE\":10,\"EEE\":10,\"Mechanical\":10,\"Civil\":10,\"Cybersecurity\":10}"
+    },
+    {
+      "name": "public page returns 12 of 70 projects",
+      "passed": true,
+      "detail": "total=70, returned=12"
+    },
+    {
+      "name": "cards include code, image, price, title and technology",
+      "passed": true,
+      "detail": "first=IEEE_CIVIL_01"
+    },
+    {
+      "name": "search by exact project ID",
+      "passed": true,
+      "detail": "total=1"
+    },
+    {
+      "name": "department filter returns 20 CSE / IT projects",
+      "passed": true,
+      "detail": "total=20"
+    },
+    {
+      "name": "department + price + sort + pagination compose",
+      "passed": true,
+      "detail": "total=10, prices=7499,7999,8999"
+    },
+    {
+      "name": "GET /projects/code/:projectCode",
+      "passed": true,
+      "detail": "Multi-Agent AI System for Autonomous Task Planning and Execution"
+    },
+    {
+      "name": "archived legacy project hidden publicly",
+      "passed": true,
+      "detail": "status 404"
+    },
+    {
+      "name": "admin login rejects wrong password",
+      "passed": true,
+      "detail": "status 401"
+    },
+    {
+      "name": "admin login succeeds",
+      "passed": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "admin dashboard reports active and archived counts",
+      "passed": true,
+      "detail": "active=70, archived=427"
+    },
+    {
+      "name": "next code endpoint returns IEEE_EEE_11",
+      "passed": true,
+      "detail": "IEEE_EEE_11"
+    },
+    {
+      "name": "admin code filter finds a project",
+      "passed": true,
+      "detail": "total=1"
+    },
+    {
+      "name": "admin archived status filter works",
+      "passed": true,
+      "detail": "total=427"
+    },
+    {
+      "name": "admin create allocates the next persistent code",
+      "passed": true,
+      "detail": "code=IEEE_EEE_11, id=501"
+    },
+    {
+      "name": "newly created project is publicly searchable",
+      "passed": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "detail page exposes new research fields",
+      "passed": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "archive hides project without deleting it",
+      "passed": true,
+      "detail": "archive=200, public=404"
+    },
+    {
+      "name": "restore returns project to public catalogue",
+      "passed": true,
+      "detail": "restore=200, public=200"
+    },
+    {
+      "name": "temporary project deleted during cleanup",
+      "passed": true,
+      "detail": "status 200"
+    },
+    {
+      "name": "code is not reused after delete",
+      "passed": true,
+      "detail": "IEEE_EEE_12"
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="A Decentralized Voting system using Blockchain">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0A2A"/>
+      <stop offset="52%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#111B4A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#28D7FF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#28D7FF" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#7C6CFF"/>
+      <stop offset="100%" stop-color="#28D7FF"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0 H0 V44" fill="none" stroke="#A78BFA" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="560" fill="url(#bg)"/>
+  <rect width="1000" height="560" fill="url(#glow)"/>
+  <rect width="1000" height="560" fill="url(#grid)"/>
+  <circle cx="930" cy="60" r="150" fill="#7C6CFF" opacity="0.10"/>
+  <circle cx="120" cy="520" r="180" fill="#28D7FF" opacity="0.08"/>
+  <g filter="url(#shadow)">
+    
+      <g opacity="0.95">
+        <path d="M690 175 L790 120 L895 175 L790 230 Z M690 175 L690 285 L790 340 L790 230 Z M790 340 L895 285 L895 175 L790 230 Z" fill="none" stroke="#28D7FF" stroke-width="3" opacity="0.7"/>
+        <circle cx="690" cy="175" r="10" fill="#7C6CFF"/><circle cx="790" cy="120" r="10" fill="#28D7FF"/><circle cx="895" cy="175" r="10" fill="#7C6CFF"/><circle cx="790" cy="340" r="10" fill="#28D7FF"/><circle cx="895" cy="285" r="10" fill="#7C6CFF"/>
+        <rect x="735" y="250" width="110" height="85" rx="12" fill="#111034" stroke="#28D7FF" stroke-width="3"/>
+        <path d="M752 250 L814 214 L876 250" fill="none" stroke="#7C6CFF" stroke-width="5"/>
+        <path d="M775 292 L792 309 L825 275" fill="none" stroke="#4ADE80" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+      </g>
+  </g>
+  <rect x="48" y="44" width="312" height="42" rx="21" fill="#0B0A2A" stroke="#7C6CFF" stroke-opacity="0.7"/>
+  <text x="70" y="72" fill="#E0E7FF" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.4">IEEE PROJECTS MADURAI · 2026</text>
+  <text x="64" y="142" fill="url(#shine)" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="2">BLOCKCHAIN · SECURE VOTING</text>
+  <text x="64" y="185" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="20">IEEE_CSE_01</text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" fill="#FFFFFF"><tspan x="64" y="320">A Decentralized Voting system</tspan><tspan x="64" y="380">using Blockchain</tspan></text>
+  <rect x="48" y="484" width="904" height="48" rx="18" fill="#0B0A2A" fill-opacity="0.72" stroke="#28D7FF" stroke-opacity="0.35"/>
+  <text x="70" y="515" fill="#E0E7FF" font-family="Arial, Helvetica, sans-serif" font-size="19">Solidity, Ethereum, Smart Contracts, Web3.js, React, Node.js</text>
+  <text x="920" y="515" text-anchor="end" fill="#28D7FF" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">FINAL YEAR PROJECT</text>
+</svg>

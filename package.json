@@ -1,0 +1,27 @@
+{
+  "name": "ieee-projects-madurai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Fresh IEEE project selling website for S3 Technologies, Madurai",
+  "scripts": {
+    "setup": "npm --prefix backend install && npm --prefix frontend install && npm --prefix backend run db:init && npm --prefix backend run db:images",
+    "dev": "concurrently -n backend,frontend -c cyan,magenta \"npm --prefix backend run dev\" \"npm --prefix frontend run dev\"",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "db:init": "npm --prefix backend run db:init",
+    "db:upgrade": "npm --prefix backend run db:upgrade",
+    "db:reclassify": "npm --prefix backend run db:reclassify",
+    "db:audit": "npm --prefix backend run db:audit",
+    "db:cleanup": "npm --prefix backend run db:cleanup",
+    "db:cleanup:dry": "npm --prefix backend run db:cleanup:dry",
+    "db:content-cleanup": "npm --prefix backend run db:content-cleanup",
+    "db:content-cleanup:dry": "npm --prefix backend run db:content-cleanup:dry",
+    "db:images": "npm --prefix backend run db:images",
+    "db:images:force": "npm --prefix backend run db:images:force",
+    "db:catalogue-fields": "npm --prefix backend run db:catalogue-fields",
+    "build": "npm --prefix frontend run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

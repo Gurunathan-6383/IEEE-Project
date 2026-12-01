@@ -1,0 +1,42 @@
+{
+  "name": "ieee-projects-madurai-backend",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "db:init": "node scripts/init-db.js",
+    "db:upgrade": "node scripts/upgrade.js",
+    "db:reclassify": "node scripts/reclassify-projects.js",
+    "db:audit": "node scripts/reclassify-projects.js --dry-run",
+    "db:cleanup": "node scripts/cleanup-departments-domains.js",
+    "db:cleanup:dry": "node scripts/cleanup-departments-domains.js --dry-run",
+    "db:content-cleanup": "node scripts/cleanup-content-labels.js",
+    "db:content-cleanup:dry": "node scripts/cleanup-content-labels.js --dry-run",
+    "db:images": "node scripts/generate-project-images.js",
+    "db:images:force": "node scripts/generate-project-images.js --force",
+    "images:premium": "node reports/generate-premium-images.js",
+    "images:premium:apply": "node reports/apply-premium-image-map.js",
+    "images:premium:verify": "node reports/verify-premium-images.js",
+    "ieee2026:refs": "node scripts/verify-ieee-references.js",
+    "ieee2026:build": "node data/build-ieee-2026.js",
+    "ieee2026:migrate": "node scripts/migrate-ieee-2026.js",
+    "ieee2026:verify": "node scripts/verify-ieee-2026.js",
+    "ieee2026:images": "node scripts/generate-ieee-2026-images.js",
+    "ieee2026:images:local": "node scripts/generate-local-ieee-2026-images.js",
+    "db:catalogue-fields": "node scripts/add-catalogue-fields.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "multer": "^1.4.5-lts.1",
+    "mysql2": "^3.11.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.9",
+    "sharp": "^0.35.5"
+  }
+}

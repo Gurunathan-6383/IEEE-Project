@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560" role="img" aria-label="UPI Fraud Detection Using Machine Learning">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B0A2A"/>
+      <stop offset="52%" stop-color="#1E1B4B"/>
+      <stop offset="100%" stop-color="#111B4A"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="80%" cy="22%" r="65%">
+      <stop offset="0%" stop-color="#00D0A7" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#00D0A7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5D8BFF"/>
+      <stop offset="100%" stop-color="#00D0A7"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0 H0 V44" fill="none" stroke="#A78BFA" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="560" fill="url(#bg)"/>
+  <rect width="1000" height="560" fill="url(#glow)"/>
+  <rect width="1000" height="560" fill="url(#grid)"/>
+  <circle cx="930" cy="60" r="150" fill="#5D8BFF" opacity="0.10"/>
+  <circle cx="120" cy="520" r="180" fill="#00D0A7" opacity="0.08"/>
+  <g filter="url(#shadow)">
+    
+      <g opacity="0.95">
+        <rect x="735" y="120" width="145" height="230" rx="24" fill="#111034" stroke="#00D0A7" stroke-width="3"/>
+        <rect x="752" y="148" width="111" height="135" rx="10" fill="#1E1B4B"/>
+        <path d="M807 170 L835 182 V205 C835 224 823 238 807 245 C791 238 779 224 779 205 V182 Z" fill="#5D8BFF" opacity="0.9"/>
+        <path d="M798 205 L805 212 L820 195" fill="none" stroke="#ECFEFF" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+        <path d="M735 392 C780 350 820 370 860 330 C890 300 910 315 940 280" fill="none" stroke="#00D0A7" stroke-width="5" stroke-linecap="round"/>
+        <circle cx="860" cy="330" r="7" fill="#F87171"/><circle cx="940" cy="280" r="7" fill="#4ADE80"/>
+      </g>
+  </g>
+  <rect x="48" y="44" width="312" height="42" rx="21" fill="#0B0A2A" stroke="#5D8BFF" stroke-opacity="0.7"/>
+  <text x="70" y="72" fill="#E0E7FF" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" letter-spacing="1.4">IEEE PROJECTS MADURAI · 2026</text>
+  <text x="64" y="142" fill="url(#shine)" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="800" letter-spacing="2">ML · FINTECH SECURITY</text>
+  <text x="64" y="185" fill="#C7D2FE" font-family="Arial, Helvetica, sans-serif" font-size="20">IEEE_CSE_02</text>
+  <text font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="800" fill="#FFFFFF"><tspan x="64" y="320">UPI Fraud Detection Using</tspan><tspan x="64" y="380">Machine Learning</tspan></text>
+  <rect x="48" y="484" width="904" height="48" rx="18" fill="#0B0A2A" fill-opacity="0.72" stroke="#00D0A7" stroke-opacity="0.35"/>
+  <text x="70" y="515" fill="#E0E7FF" font-family="Arial, Helvetica, sans-serif" font-size="19">Python, Machine Learning, Flask, React, MySQL</text>
+  <text x="920" y="515" text-anchor="end" fill="#00D0A7" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">FINAL YEAR PROJECT</text>
+</svg>

@@ -1,0 +1,782 @@
+{
+  "startedAt": "2026-11-30T05:59:59.530Z",
+  "force": false,
+  "checked": 283,
+  "matched": 9,
+  "unverified": 7,
+  "skipped": 146,
+  "errors": [
+    {
+      "id": 614,
+      "code": "AS_CS_10",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 625,
+      "code": "AS_BCA_01",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 626,
+      "code": "AS_BCA_02",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 627,
+      "code": "AS_BCA_03",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 628,
+      "code": "AS_BCA_04",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 629,
+      "code": "AS_BCA_05",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 630,
+      "code": "AS_BCA_06",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 631,
+      "code": "AS_BCA_07",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 632,
+      "code": "AS_BCA_08",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 633,
+      "code": "AS_BCA_09",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 634,
+      "code": "AS_BCA_10",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 645,
+      "code": "AS_DS_01",
+      "error": "terminated"
+    },
+    {
+      "id": 646,
+      "code": "AS_DS_02",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 647,
+      "code": "AS_DS_03",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 648,
+      "code": "AS_DS_04",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 649,
+      "code": "AS_DS_05",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 650,
+      "code": "AS_DS_06",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 651,
+      "code": "AS_DS_07",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 652,
+      "code": "AS_DS_08",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 653,
+      "code": "AS_DS_09",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 654,
+      "code": "AS_DS_10",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 655,
+      "code": "AS_CF_01",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 656,
+      "code": "AS_CF_02",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 657,
+      "code": "AS_CF_03",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 658,
+      "code": "AS_CF_04",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 659,
+      "code": "AS_CF_05",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 660,
+      "code": "AS_CF_06",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 661,
+      "code": "AS_CF_07",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 662,
+      "code": "AS_CF_08",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 663,
+      "code": "AS_CF_09",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 664,
+      "code": "AS_CF_10",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 675,
+      "code": "AS_MATH_01",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 676,
+      "code": "AS_MATH_02",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 677,
+      "code": "AS_MATH_03",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 678,
+      "code": "AS_MATH_04",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 679,
+      "code": "AS_MATH_05",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 680,
+      "code": "AS_MATH_06",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 681,
+      "code": "AS_MATH_07",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 682,
+      "code": "AS_MATH_08",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 683,
+      "code": "AS_MATH_09",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 684,
+      "code": "AS_MATH_10",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 695,
+      "code": "AS_PHY_01",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 696,
+      "code": "AS_PHY_02",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 697,
+      "code": "AS_PHY_03",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 698,
+      "code": "AS_PHY_04",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 699,
+      "code": "AS_PHY_05",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 700,
+      "code": "AS_PHY_06",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 701,
+      "code": "AS_PHY_07",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 702,
+      "code": "AS_PHY_08",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 703,
+      "code": "AS_PHY_09",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 704,
+      "code": "AS_PHY_10",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 705,
+      "code": "AS_CHEM_01",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 706,
+      "code": "AS_CHEM_02",
+      "error": "Can't add new command when connection is in closed state"
+    },
+    {
+      "id": 707,
+      "code": "AS_CHEM_03",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 708,
+      "code": "AS_CHEM_04",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 709,
+      "code": "AS_CHEM_05",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 710,
+      "code": "AS_CHEM_06",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 711,
+      "code": "AS_CHEM_07",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 712,
+      "code": "AS_CHEM_08",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 713,
+      "code": "AS_CHEM_09",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 714,
+      "code": "AS_CHEM_10",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 615,
+      "code": "AS_IT_01",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 616,
+      "code": "AS_IT_02",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 617,
+      "code": "AS_IT_03",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 618,
+      "code": "AS_IT_04",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 619,
+      "code": "AS_IT_05",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 620,
+      "code": "AS_IT_06",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 621,
+      "code": "AS_IT_07",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 622,
+      "code": "AS_IT_08",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 623,
+      "code": "AS_IT_09",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 624,
+      "code": "AS_IT_10",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 635,
+      "code": "AS_AI_01",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 636,
+      "code": "AS_AI_02",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 637,
+      "code": "AS_AI_03",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 638,
+      "code": "AS_AI_04",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 639,
+      "code": "AS_AI_05",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 640,
+      "code": "AS_AI_06",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 641,
+      "code": "AS_AI_07",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 642,
+      "code": "AS_AI_08",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 643,
+      "code": "AS_AI_09",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 644,
+      "code": "AS_AI_10",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 665,
+      "code": "AS_BA_01",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 666,
+      "code": "AS_BA_02",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 667,
+      "code": "AS_BA_03",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 668,
+      "code": "AS_BA_04",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 669,
+      "code": "AS_BA_05",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 670,
+      "code": "AS_BA_06",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 671,
+      "code": "AS_BA_07",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 672,
+      "code": "AS_BA_08",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 673,
+      "code": "AS_BA_09",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 674,
+      "code": "AS_BA_10",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 685,
+      "code": "AS_STAT_01",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 686,
+      "code": "AS_STAT_02",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 687,
+      "code": "AS_STAT_03",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 688,
+      "code": "AS_STAT_04",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 689,
+      "code": "AS_STAT_05",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 690,
+      "code": "AS_STAT_06",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 691,
+      "code": "AS_STAT_07",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 692,
+      "code": "AS_STAT_08",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 693,
+      "code": "AS_STAT_09",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 694,
+      "code": "AS_STAT_10",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 715,
+      "code": "AS_ECO_01",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 716,
+      "code": "AS_ECO_02",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 717,
+      "code": "AS_ECO_03",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 718,
+      "code": "AS_ECO_04",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 719,
+      "code": "AS_ECO_05",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 720,
+      "code": "AS_ECO_06",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 721,
+      "code": "AS_ECO_07",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 722,
+      "code": "AS_ECO_08",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 723,
+      "code": "AS_ECO_09",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 724,
+      "code": "AS_ECO_10",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 725,
+      "code": "AS_ENG_01",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 726,
+      "code": "AS_ENG_02",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 727,
+      "code": "AS_ENG_03",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 728,
+      "code": "AS_ENG_04",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 729,
+      "code": "AS_ENG_05",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 730,
+      "code": "AS_ENG_06",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 731,
+      "code": "AS_ENG_07",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 732,
+      "code": "AS_ENG_08",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 733,
+      "code": "AS_ENG_09",
+      "error": "OpenAlex 429"
+    },
+    {
+      "id": 734,
+      "code": "AS_ENG_10",
+      "error": "OpenAlex 429"
+    }
+  ],
+  "updates": [
+    {
+      "id": 505,
+      "code": "IEEE_CSE_04",
+      "title": "BloodEye: Blood Group Detection with Eye Images",
+      "status": "unverified",
+      "bestScore": -1,
+      "bestTitle": null
+    },
+    {
+      "id": 506,
+      "code": "IEEE_CSE_05",
+      "title": "DeepFlix: AI Powered OTT Content Recommendation System",
+      "status": "unverified",
+      "bestScore": -1,
+      "bestTitle": null
+    },
+    {
+      "id": 507,
+      "code": "IEEE_CSE_06",
+      "title": "FingerDiab: Fingerprint-Based Diabetes Prediction System",
+      "status": "unverified",
+      "bestScore": -1,
+      "bestTitle": null
+    },
+    {
+      "id": 512,
+      "code": "IEEE_CSE_11",
+      "title": "AI-powered Medical Assistant Chatbot with Disease Prediction and Overdose Detection",
+      "status": "unverified",
+      "bestScore": 23,
+      "bestTitle": "Nutri Buddy AI-Your-Powered Nutrition and Diet Companion"
+    },
+    {
+      "id": 518,
+      "code": "IEEE_CSE_17",
+      "title": "PregnancyAI: Predictive System for Fetal Health and Pregnancy Risks Using ML with Chatbot Support",
+      "status": "unverified",
+      "bestScore": -1,
+      "bestTitle": null
+    },
+    {
+      "id": 524,
+      "code": "IEEE_CSE_23",
+      "title": "FutureCrop: AI-Powered Price Prediction for Agri and Vegetable Markets",
+      "status": "unverified",
+      "bestScore": 22,
+      "bestTitle": "Development Of AI-ML Based Models for Predicting Prices of Agri-Horticultural Commodities Such as Pulses and Vegetables"
+    },
+    {
+      "id": 564,
+      "code": "IEEE_CSE_63",
+      "title": "WildTrackAI – Applies Computer Vision to Animal Footprint Classification",
+      "status": "unverified",
+      "bestScore": 2,
+      "bestTitle": "An emerging tool for ecological surveillance: machine learning to identify small mammals from their footprints"
+    },
+    {
+      "id": 605,
+      "code": "AS_CS_01",
+      "title": "Smart Campus Navigation System Using Web and Mobile Technologies",
+      "status": "verified",
+      "score": 49,
+      "sim": 0.5,
+      "overlap": 1,
+      "doi": "10.1088/1742-6596/1997/1/012038",
+      "url": "https://doi.org/10.1088/1742-6596/1997/1/012038",
+      "paperTitle": "A Web-Based Campus Navigation System with Mobile Augmented Reality Intervention"
+    },
+    {
+      "id": 606,
+      "code": "AS_CS_02",
+      "title": "AI-Based Student Attendance Management Using Face Recognition",
+      "status": "verified",
+      "score": 82,
+      "sim": 1,
+      "overlap": 1,
+      "doi": "10.46632/cset/3/2/19",
+      "url": "https://doi.org/10.46632/cset/3/2/19",
+      "paperTitle": "Smart Student Attendance Management with Face Recognition"
+    },
+    {
+      "id": 607,
+      "code": "AS_CS_03",
+      "title": "Online Code Plagiarism Detection System for Programming Assignments",
+      "status": "verified",
+      "score": 58,
+      "sim": 0.6,
+      "overlap": 1,
+      "doi": "10.59421/joeats.v3i1.2478",
+      "url": "https://doi.org/10.59421/joeats.v3i1.2478",
+      "paperTitle": "Approach to Plagiarism Detection in Programming Assignments"
+    },
+    {
+      "id": 608,
+      "code": "AS_CS_04",
+      "title": "Cloud-Based File Storage and Secure Sharing Platform",
+      "status": "verified",
+      "score": 64.85714285714286,
+      "sim": 0.7142857142857143,
+      "overlap": 1,
+      "doi": "10.56726/irjmets98750",
+      "url": "https://doi.org/10.56726/irjmets98750",
+      "paperTitle": "Cloud-Based Personal File Storage and Secure Sharing System"
+    },
+    {
+      "id": 609,
+      "code": "AS_CS_05",
+      "title": "Intelligent Chatbot for College Admission and Student Support",
+      "status": "verified",
+      "score": 47.71428571428571,
+      "sim": 0.42857142857142855,
+      "overlap": 1,
+      "doi": "10.21839/lsdjmr.2025.v4.232",
+      "url": "https://doi.org/10.21839/lsdjmr.2025.v4.232",
+      "paperTitle": "Intelligent Chatbot For College Enquiry System"
+    },
+    {
+      "id": 610,
+      "code": "AS_CS_06",
+      "title": "Real-Time Collaborative Code Editor with Version Control",
+      "status": "verified",
+      "score": 72,
+      "sim": 0.8333333333333334,
+      "overlap": 1,
+      "doi": "10.56726/irjmets90757",
+      "url": "https://doi.org/10.56726/irjmets90757",
+      "paperTitle": "Real-time Collaborative Code Editor."
+    },
+    {
+      "id": 611,
+      "code": "AS_CS_07",
+      "title": "Cybersecurity Awareness Training Platform with Phishing Simulation",
+      "status": "verified",
+      "score": 52,
+      "sim": 0.5,
+      "overlap": 1,
+      "doi": "10.46763/etima2531304m",
+      "url": "https://doi.org/10.46763/etima2531304m",
+      "paperTitle": "THE ROLE OF CYBERSECURITY AWARENESS TRAINING TO PREVENT PHISHING"
+    },
+    {
+      "id": 612,
+      "code": "AS_CS_08",
+      "title": "Personalized E-Learning Recommendation System Using Machine Learning",
+      "status": "verified",
+      "score": 70,
+      "sim": 0.8,
+      "overlap": 1,
+      "doi": "10.12694/scpe.v26i1.3844",
+      "url": "https://doi.org/10.12694/scpe.v26i1.3844",
+      "paperTitle": "Research on Personalized Learning Recommendation System based on Machine Learning Algorithm"
+    },
+    {
+      "id": 613,
+      "code": "AS_CS_09",
+      "title": "Blockchain-Based Academic Certificate Verification System",
+      "status": "verified",
+      "score": 71,
+      "sim": 0.75,
+      "overlap": 2,
+      "doi": "10.48175/ijarsct-37900",
+      "url": "https://doi.org/10.48175/ijarsct-37900",
+      "paperTitle": "Blockchain-Based Certificate Verification System"
+    }
+  ],
+  "finishedAt": "2026-11-30T06:03:36.704Z"
+}

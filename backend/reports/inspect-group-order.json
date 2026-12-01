@@ -1,0 +1,206 @@
+﻿{
+  "Artificial Intelligence|Artificial Intelligence": [
+    "244:AI-Based Intelligent Tutoring System",
+    "245:AI-Powered Resume Screening Assistant",
+    "246:AI-Driven Inventory Planner",
+    "247:AI-Based Smart Traffic Advisor"
+  ],
+  "Artificial Intelligence|Computer Vision": [
+    "256:Handwritten Digit Recognition System",
+    "257:Face Attendance System for Small Classes",
+    "258:Object Counting from CCTV Frames",
+    "259:Document Scanner with Perspective Correction"
+  ],
+  "Artificial Intelligence|Machine Learning": [
+    "248:Spam Email Classifier",
+    "249:Credit Scoring Model",
+    "250:Predictive Maintenance for Office Equipment",
+    "251:Student Engagement Prediction"
+  ],
+  "Artificial Intelligence|NLP": [
+    "252:Automatic Essay Scoring System",
+    "253:Multilingual Document Summarizer",
+    "254:Sentiment Analysis for Product Reviews",
+    "255:Grammar Correction Assistant"
+  ],
+  "B.Sc Computer Science|Data Science": [
+    "15:Student Performance Predictor",
+    "170:Campus Placement Trend Analysis Dashboard",
+    "171:Library Circulation Pattern Analysis",
+    "172:Local Weather Data Analysis Dashboard"
+  ],
+  "B.Sc Computer Science|Database Systems": [
+    "193:College Course Catalog Database",
+    "194:Student Attendance Database with Normalization",
+    "195:Library Inventory Database System",
+    "196:Examination Marksheet Database Portal"
+  ],
+  "B.Sc Computer Science|General Projects": [
+    "173:Digital Notice Board for College Campuses",
+    "174:Online Quiz and Assessment Portal",
+    "175:College Event Registration Portal",
+    "176:Student Attendance Analytics Portal"
+  ],
+  "B.Sc Computer Science|Interdisciplinary": [
+    "181:Smart Campus Helpdesk Portal",
+    "182:College Transport Bus Tracking Portal",
+    "183:Food Court Order and Billing Portal",
+    "184:Hostel Room Complaint Management System"
+  ],
+  "B.Sc Computer Science|Machine Learning": [
+    "185:Student Dropout Prediction using ML",
+    "186:Course Recommendation Engine",
+    "187:Exam Result Grade Prediction",
+    "188:Placements Shortlisting Classifier"
+  ],
+  "B.Sc Computer Science|Management Systems": [
+    "189:Student Record Management System",
+    "190:Faculty Workload Management System",
+    "191:Library Book Issue-Return Portal",
+    "192:Scholarship Application Management Portal"
+  ],
+  "B.Sc Computer Science|Web Development": [
+    "177:Departmental Website with CMS",
+    "178:Online Examination Result Portal",
+    "179:Blog and Article Publishing Platform",
+    "180:College Club Activity Portal"
+  ],
+  "B.Sc IT|Cloud Computing": [
+    "224:Cloud File Storage and Sharing Platform",
+    "225:Cloud Cost Usage Dashboard",
+    "226:Virtual Lab Deployment Portal",
+    "227:Cloud Backup Scheduler"
+  ],
+  "B.Sc IT|Cyber Security": [
+    "220:Phishing Email Awareness Tool",
+    "221:Password Policy Compliance Checker",
+    "222:Secure File Sharing Portal",
+    "223:Network Scan Reporting Dashboard"
+  ],
+  "B.Sc IT|Networking": [
+    "216:Campus LAN Inventory and Monitoring Tool",
+    "217:Network Cable Fault Reporting Portal",
+    "218:Router Configuration Backup System",
+    "219:Bandwidth Usage Monitoring Dashboard"
+  ],
+  "B.Sc IT|Web Development": [
+    "212:IT Helpdesk Ticketing Portal",
+    "213:Software Asset Inventory Portal",
+    "214:College Lab Booking Portal",
+    "215:Network Device Inventory Portal"
+  ],
+  "CSE / IT|Artificial Intelligence": [
+    "24:AI-Based Fake News Detection System",
+    "25:AI-Powered Student Performance Prediction",
+    "26:Smart Campus Resource Allocation using AI",
+    "27:AI-Based Virtual Teaching Assistant"
+  ],
+  "CSE / IT|Blockchain": [
+    "7:Blockchain Certificate Verification",
+    "67:Blockchain-Based Secure Voting System",
+    "68:Supply Chain Provenance Ledger",
+    "69:Blockchain-Based Health Record Access Log"
+  ],
+  "CSE / IT|Cloud Computing": [
+    "5:Distributed Cloud File Storage",
+    "61:Auto-Scaling Deployment Pipeline for Web Apps",
+    "62:Cloud-Based Backup and Recovery Platform",
+    "63:Multi-Region Log Aggregation Dashboard"
+  ],
+  "CSE / IT|Computer Vision": [
+    "8:Smart Attendance using Face Recognition",
+    "73:Waste Segregation using Image Recognition",
+    "74:Vehicle Number Plate Recognition System",
+    "75:Retail Shelf Empty-Detection System"
+  ],
+  "CSE / IT|Cyber Security": [
+    "53:Secure Cloud File Sharing Platform",
+    "54:OAuth-Based Single Sign-On Portal",
+    "55:Blockchain-Based Document Integrity Verifier",
+    "56:Security Awareness Training Portal"
+  ],
+  "CSE / IT|Data Science": [
+    "46:Power Distribution Fault Analytics Dashboard",
+    "47:Social Media Sentiment Analytics Dashboard",
+    "48:Clinical Trial Data Analytics Dashboard",
+    "49:Building Energy Consumption Analytics Dashboard"
+  ],
+  "CSE / IT|Deep Learning": [
+    "10:Brain Tumor Detection using Deep Learning",
+    "39:Handwritten Character Recognition using CNN",
+    "40:Renewable Energy Load Forecasting using LSTM",
+    "41:Pedestrian Crossing Intent Prediction using Deep Learning"
+  ],
+  "CSE / IT|General Projects": [
+    "28:AI-Based Crop Advisory Chatbot",
+    "29:Digital Library Search Portal",
+    "30:Smart Public Transport Information Kiosk",
+    "31:Solar Plant Performance Dashboard"
+  ],
+  "CSE / IT|Interdisciplinary": [
+    "35:Smart Irrigation Advisory System",
+    "36:Disaster Relief Resource Coordinator",
+    "37:Food Supply Chain Traceability Portal",
+    "38:Financial Fraud Alert Dashboard"
+  ],
+  "CSE / IT|IoT": [
+    "2:Smart Traffic Management System",
+    "64:Warehouse Asset Tracking using IoT and RFID",
+    "65:Smart Home Energy Dashboard using IoT",
+    "66:Disaster Early Warning Dashboard using Sensor IoT"
+  ],
+  "CSE / IT|Machine Learning": [
+    "1:AI Powered Crop Disease Detection",
+    "32:Water Quality Prediction using Machine Learning",
+    "33:Hospital Readmission Risk Prediction using ML",
+    "34:Community Library Book Recommendation Engine"
+  ],
+  "CSE / IT|Management Systems": [
+    "42:Inventory Control Management Portal",
+    "43:Telemedicine Appointment Management Portal",
+    "44:Sports Academy Membership Portal",
+    "45:Waste Collection Route Management Portal"
+  ],
+  "CSE / IT|Mobile App Development": [
+    "57:Smart Campus Navigation Mobile App",
+    "58:Campus Event Management Mobile App",
+    "59:Rural Health Appointment Mobile App",
+    "60:Public Transport Ticket Booking App"
+  ],
+  "CSE / IT|NLP": [
+    "6:Social Media Sentiment Analysis",
+    "70:AI-Based Fake Review Detection",
+    "71:Legal Document Summarization using Transformers",
+    "72:Customer Support Chatbot with Intent Detection"
+  ],
+  "CSE / IT|Web Development": [
+    "4:Online Library Management System",
+    "50:Agricultural Supply Chain Tracking Portal",
+    "51:Emergency Response Coordination Portal",
+    "52:Municipal Services Grievance Portal"
+  ],
+  "Data Science|Big Data": [
+    "240:Social Media Trend Aggregation Dashboard",
+    "241:E-Commerce Clickstream Analytics",
+    "242:Smart City Sensor Data Pipeline",
+    "243:Public Health Record Analytics Pipeline"
+  ],
+  "Data Science|Data Analytics": [
+    "228:Retail Sales Analytics Dashboard",
+    "229:Public Transport Passenger Analytics",
+    "230:Campus Library Usage Analytics",
+    "231:Local Business Review Analytics"
+  ],
+  "Data Science|Machine Learning": [
+    "232:Customer Churn Prediction Model",
+    "233:House Price Prediction Model",
+    "234:Loan Default Risk Classifier",
+    "235:Movie Recommendation Engine"
+  ],
+  "Data Science|Visualization": [
+    "236:Interactive Census Data Dashboard",
+    "237:Public Health Data Visualization Dashboard",
+    "238:Sports Performance Visualization Dashboard",
+    "239:Election Result Visualization Dashboard"
+  ]
+}

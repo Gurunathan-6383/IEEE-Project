@@ -1,0 +1,932 @@
+﻿{
+  "cseRemoved": [
+    {
+      "id": 28,
+      "title": "AI-Based Crop Advisory Chatbot",
+      "domain_id": 49,
+      "domain": "General Projects",
+      "technology": "Python, Rasa, Flask",
+      "short_description": "AI-Based Crop Advisory Chatbot applies practical full-stack prototyping with meaningful analytics to crop advisory, digital libraries, transport kiosks and solar plants using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents AI-Based Crop Advisory Chatbot, a practical solution for crop advisory, digital libraries, transport kiosks and solar plants in the General Projects domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with practical full-stack prototyping with meaningful analytics and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using practical full-stack prototyping with meaningful analytics\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó crop advisory, digital libraries, transport kiosks and solar plants\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-28.svg"
+    },
+    {
+      "id": 29,
+      "title": "Digital Library Search Portal",
+      "domain_id": 49,
+      "domain": "General Projects",
+      "technology": "React, Node.js, Elasticsearch",
+      "short_description": "Digital Library Search Portal applies practical full-stack prototyping with meaningful analytics to crop advisory, digital libraries, transport kiosks and solar plants using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Digital Library Search Portal, a practical solution for crop advisory, digital libraries, transport kiosks and solar plants in the General Projects domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with practical full-stack prototyping with meaningful analytics and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using practical full-stack prototyping with meaningful analytics\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó crop advisory, digital libraries, transport kiosks and solar plants\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-29.svg"
+    },
+    {
+      "id": 30,
+      "title": "Smart Public Transport Information Kiosk",
+      "domain_id": 49,
+      "domain": "General Projects",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Smart Public Transport Information Kiosk applies practical full-stack prototyping with meaningful analytics to crop advisory, digital libraries, transport kiosks and solar plants using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Smart Public Transport Information Kiosk, a practical solution for crop advisory, digital libraries, transport kiosks and solar plants in the General Projects domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with practical full-stack prototyping with meaningful analytics and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using practical full-stack prototyping with meaningful analytics\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó crop advisory, digital libraries, transport kiosks and solar plants\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-30.svg"
+    },
+    {
+      "id": 31,
+      "title": "Solar Plant Performance Dashboard",
+      "domain_id": 49,
+      "domain": "General Projects",
+      "technology": "React, Node.js, InfluxDB",
+      "short_description": "Solar Plant Performance Dashboard applies practical full-stack prototyping with meaningful analytics to crop advisory, digital libraries, transport kiosks and solar plants using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Solar Plant Performance Dashboard, a practical solution for crop advisory, digital libraries, transport kiosks and solar plants in the General Projects domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with practical full-stack prototyping with meaningful analytics and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using practical full-stack prototyping with meaningful analytics\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó crop advisory, digital libraries, transport kiosks and solar plants\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-31.svg"
+    },
+    {
+      "id": 35,
+      "title": "Smart Irrigation Advisory System",
+      "domain_id": 50,
+      "domain": "Interdisciplinary",
+      "technology": "ESP32, Python, React, MQTT",
+      "short_description": "Smart Irrigation Advisory System applies integrated software systems combining iot and analytics to irrigation, disaster relief, food supply and financial alerts using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Smart Irrigation Advisory System, a practical solution for irrigation, disaster relief, food supply and financial alerts in the Interdisciplinary domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with integrated software systems combining iot and analytics and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using integrated software systems combining iot and analytics\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó irrigation, disaster relief, food supply and financial alerts\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-35.svg"
+    },
+    {
+      "id": 36,
+      "title": "Disaster Relief Resource Coordinator",
+      "domain_id": 50,
+      "domain": "Interdisciplinary",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Disaster Relief Resource Coordinator applies integrated software systems combining iot and analytics to irrigation, disaster relief, food supply and financial alerts using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Disaster Relief Resource Coordinator, a practical solution for irrigation, disaster relief, food supply and financial alerts in the Interdisciplinary domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with integrated software systems combining iot and analytics and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using integrated software systems combining iot and analytics\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó irrigation, disaster relief, food supply and financial alerts\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-36.svg"
+    },
+    {
+      "id": 37,
+      "title": "Food Supply Chain Traceability Portal",
+      "domain_id": 50,
+      "domain": "Interdisciplinary",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Food Supply Chain Traceability Portal applies integrated software systems combining iot and analytics to irrigation, disaster relief, food supply and financial alerts using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Food Supply Chain Traceability Portal, a practical solution for irrigation, disaster relief, food supply and financial alerts in the Interdisciplinary domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with integrated software systems combining iot and analytics and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using integrated software systems combining iot and analytics\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó irrigation, disaster relief, food supply and financial alerts\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-37.svg"
+    },
+    {
+      "id": 38,
+      "title": "Financial Fraud Alert Dashboard",
+      "domain_id": 50,
+      "domain": "Interdisciplinary",
+      "technology": "Python, Pandas, Flask",
+      "short_description": "Financial Fraud Alert Dashboard applies integrated software systems combining iot and analytics to irrigation, disaster relief, food supply and financial alerts using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Financial Fraud Alert Dashboard, a practical solution for irrigation, disaster relief, food supply and financial alerts in the Interdisciplinary domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with integrated software systems combining iot and analytics and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using integrated software systems combining iot and analytics\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó irrigation, disaster relief, food supply and financial alerts\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-38.svg"
+    },
+    {
+      "id": 42,
+      "title": "Inventory Control Management Portal",
+      "domain_id": 51,
+      "domain": "Management Systems",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Inventory Control Management Portal applies database-driven management portals with role-based access to inventory, telemedicine, sports academies and waste collection using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Inventory Control Management Portal, a practical solution for inventory, telemedicine, sports academies and waste collection in the Management Systems domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with database-driven management portals with role-based access and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using database-driven management portals with role-based access\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó inventory, telemedicine, sports academies and waste collection\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-42.svg"
+    },
+    {
+      "id": 43,
+      "title": "Telemedicine Appointment Management Portal",
+      "domain_id": 51,
+      "domain": "Management Systems",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Telemedicine Appointment Management Portal applies database-driven management portals with role-based access to inventory, telemedicine, sports academies and waste collection using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Telemedicine Appointment Management Portal, a practical solution for inventory, telemedicine, sports academies and waste collection in the Management Systems domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with database-driven management portals with role-based access and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using database-driven management portals with role-based access\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó inventory, telemedicine, sports academies and waste collection\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-43.svg"
+    },
+    {
+      "id": 44,
+      "title": "Sports Academy Membership Portal",
+      "domain_id": 51,
+      "domain": "Management Systems",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Sports Academy Membership Portal applies database-driven management portals with role-based access to inventory, telemedicine, sports academies and waste collection using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Sports Academy Membership Portal, a practical solution for inventory, telemedicine, sports academies and waste collection in the Management Systems domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with database-driven management portals with role-based access and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using database-driven management portals with role-based access\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó inventory, telemedicine, sports academies and waste collection\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-44.svg"
+    },
+    {
+      "id": 45,
+      "title": "Waste Collection Route Management Portal",
+      "domain_id": 51,
+      "domain": "Management Systems",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Waste Collection Route Management Portal applies database-driven management portals with role-based access to inventory, telemedicine, sports academies and waste collection using historical and real-time records, helping CSE / IT students demonstrate a practical, report-ready IEEE project.",
+      "abstract": "This project presents Waste Collection Route Management Portal, a practical solution for inventory, telemedicine, sports academies and waste collection in the Management Systems domain. Existing processes depend on manual recording and delayed analysis, which makes decisions slow and error-prone. The proposed system collects historical and real-time records, processes them with database-driven management portals with role-based access and presents clear results through an easy-to-use dashboard.\n\nThe application is designed for final year engineering and arts & science students as an IEEE-style project. It combines a reliable backend, meaningful analytics and a simple interface with complete documentation. The result is a working prototype that can be extended for real deployments while remaining affordable for academic use.",
+      "features": "ΓÇó Simple and responsive user interface\nΓÇó Secure login with role-based access control\nΓÇó Automated processing using database-driven management portals with role-based access\nΓÇó Real-time status dashboard and visual analytics\nΓÇó Search, filter and export facilities\nΓÇó Audit trail with timestamped records",
+      "applications": "ΓÇó inventory, telemedicine, sports academies and waste collection\nΓÇó CSE / IT final year project demonstrations\nΓÇó Small-scale institutional pilot studies\nΓÇó Training and workshops on applied project development",
+      "image_url": "/images/projects/project-45.svg"
+    }
+  ],
+  "affected": [
+    {
+      "id": 244,
+      "title": "AI-Based Intelligent Tutoring System",
+      "department": "Artificial Intelligence",
+      "domain_id": 68,
+      "domain": "Artificial Intelligence",
+      "technology": "Python, TensorFlow, Flask",
+      "short_description": "AI-Based Intelligent Tutoring System applies applied ai agents with reasoning and recommendation to tutoring, recruitment, inventory and traffic advice using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 245,
+      "title": "AI-Powered Resume Screening Assistant",
+      "department": "Artificial Intelligence",
+      "domain_id": 68,
+      "domain": "Artificial Intelligence",
+      "technology": "Python, spaCy, Flask",
+      "short_description": "AI-Powered Resume Screening Assistant applies applied ai agents with reasoning and recommendation to tutoring, recruitment, inventory and traffic advice using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 246,
+      "title": "AI-Driven Inventory Planner",
+      "department": "Artificial Intelligence",
+      "domain_id": 68,
+      "domain": "Artificial Intelligence",
+      "technology": "Python, Scikit-learn, Flask",
+      "short_description": "AI-Driven Inventory Planner applies applied ai agents with reasoning and recommendation to tutoring, recruitment, inventory and traffic advice using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 247,
+      "title": "AI-Based Smart Traffic Advisor",
+      "department": "Artificial Intelligence",
+      "domain_id": 68,
+      "domain": "Artificial Intelligence",
+      "technology": "Python, OpenCV, Flask",
+      "short_description": "AI-Based Smart Traffic Advisor applies applied ai agents with reasoning and recommendation to tutoring, recruitment, inventory and traffic advice using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 248,
+      "title": "Spam Email Classifier",
+      "department": "Artificial Intelligence",
+      "domain_id": 69,
+      "domain": "Machine Learning",
+      "technology": "Python, Scikit-learn, Flask",
+      "short_description": "Spam Email Classifier applies supervised and unsupervised learning on tabular data to spam, credit, equipment health and student engagement using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 249,
+      "title": "Credit Scoring Model",
+      "department": "Artificial Intelligence",
+      "domain_id": 69,
+      "domain": "Machine Learning",
+      "technology": "Python, Scikit-learn, Pandas",
+      "short_description": "Credit Scoring Model applies supervised and unsupervised learning on tabular data to spam, credit, equipment health and student engagement using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 250,
+      "title": "Predictive Maintenance for Office Equipment",
+      "department": "Artificial Intelligence",
+      "domain_id": 69,
+      "domain": "Machine Learning",
+      "technology": "Python, Scikit-learn, Flask",
+      "short_description": "Predictive Maintenance for Office Equipment applies supervised and unsupervised learning on tabular data to spam, credit, equipment health and student engagement using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 251,
+      "title": "Student Engagement Prediction",
+      "department": "Artificial Intelligence",
+      "domain_id": 69,
+      "domain": "Machine Learning",
+      "technology": "Python, Pandas, Scikit-learn",
+      "short_description": "Student Engagement Prediction applies supervised and unsupervised learning on tabular data to spam, credit, equipment health and student engagement using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 252,
+      "title": "Automatic Essay Scoring System",
+      "department": "Artificial Intelligence",
+      "domain_id": 70,
+      "domain": "NLP",
+      "technology": "Python, Transformers, Flask",
+      "short_description": "Automatic Essay Scoring System applies text preprocessing with language models and transformers to essays, documents, reviews and grammar assistance using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 253,
+      "title": "Multilingual Document Summarizer",
+      "department": "Artificial Intelligence",
+      "domain_id": 70,
+      "domain": "NLP",
+      "technology": "Python, Hugging Face, Flask",
+      "short_description": "Multilingual Document Summarizer applies text preprocessing with language models and transformers to essays, documents, reviews and grammar assistance using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 254,
+      "title": "Sentiment Analysis for Product Reviews",
+      "department": "Artificial Intelligence",
+      "domain_id": 70,
+      "domain": "NLP",
+      "technology": "Python, NLTK, Flask",
+      "short_description": "Sentiment Analysis for Product Reviews applies text preprocessing with language models and transformers to essays, documents, reviews and grammar assistance using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 255,
+      "title": "Grammar Correction Assistant",
+      "department": "Artificial Intelligence",
+      "domain_id": 70,
+      "domain": "NLP",
+      "technology": "Python, Transformers, React",
+      "short_description": "Grammar Correction Assistant applies text preprocessing with language models and transformers to essays, documents, reviews and grammar assistance using historical and real-time records, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 256,
+      "title": "Handwritten Digit Recognition System",
+      "department": "Artificial Intelligence",
+      "domain_id": 71,
+      "domain": "Computer Vision",
+      "technology": "Python, TensorFlow, OpenCV",
+      "short_description": "Handwritten Digit Recognition System applies image classification and vision preprocessing to digits, attendance, surveillance frames and document scans using image datasets, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 257,
+      "title": "Face Attendance System for Small Classes",
+      "department": "Artificial Intelligence",
+      "domain_id": 71,
+      "domain": "Computer Vision",
+      "technology": "OpenCV, Python, MySQL",
+      "short_description": "Face Attendance System for Small Classes applies image classification and vision preprocessing to digits, attendance, surveillance frames and document scans using image datasets, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 258,
+      "title": "Object Counting from CCTV Frames",
+      "department": "Artificial Intelligence",
+      "domain_id": 71,
+      "domain": "Computer Vision",
+      "technology": "OpenCV, Python, Flask",
+      "short_description": "Object Counting from CCTV Frames applies image classification and vision preprocessing to digits, attendance, surveillance frames and document scans using image datasets, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 259,
+      "title": "Document Scanner with Perspective Correction",
+      "department": "Artificial Intelligence",
+      "domain_id": 71,
+      "domain": "Computer Vision",
+      "technology": "OpenCV, Python, Flask",
+      "short_description": "Document Scanner with Perspective Correction applies image classification and vision preprocessing to digits, attendance, surveillance frames and document scans using image datasets, helping Artificial Intelligence students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 15,
+      "title": "Student Performance Predictor",
+      "department": "B.Sc Computer Science",
+      "domain_id": 52,
+      "domain": "Data Science",
+      "technology": "Python, Pandas, Scikit-learn",
+      "short_description": "Student Performance Predictor applies exploratory data analysis with predictive dashboards to student performance, placements, library use and weather records using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 170,
+      "title": "Campus Placement Trend Analysis Dashboard",
+      "department": "B.Sc Computer Science",
+      "domain_id": 52,
+      "domain": "Data Science",
+      "technology": "Python, Pandas, Power BI",
+      "short_description": "Campus Placement Trend Analysis Dashboard applies exploratory data analysis with predictive dashboards to student performance, placements, library use and weather records using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 171,
+      "title": "Library Circulation Pattern Analysis",
+      "department": "B.Sc Computer Science",
+      "domain_id": 52,
+      "domain": "Data Science",
+      "technology": "Python, Pandas, Plotly",
+      "short_description": "Library Circulation Pattern Analysis applies exploratory data analysis with predictive dashboards to student performance, placements, library use and weather records using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 172,
+      "title": "Local Weather Data Analysis Dashboard",
+      "department": "B.Sc Computer Science",
+      "domain_id": 52,
+      "domain": "Data Science",
+      "technology": "Python, Pandas, Flask",
+      "short_description": "Local Weather Data Analysis Dashboard applies exploratory data analysis with predictive dashboards to student performance, placements, library use and weather records using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 173,
+      "title": "Digital Notice Board for College Campuses",
+      "department": "B.Sc Computer Science",
+      "domain_id": 88,
+      "domain": "General Projects",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Digital Notice Board for College Campuses applies practical full-stack applications for college operations to campus notices, quizzes, events and attendance using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 174,
+      "title": "Online Quiz and Assessment Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 88,
+      "domain": "General Projects",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Online Quiz and Assessment Portal applies practical full-stack applications for college operations to campus notices, quizzes, events and attendance using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 175,
+      "title": "College Event Registration Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 88,
+      "domain": "General Projects",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "College Event Registration Portal applies practical full-stack applications for college operations to campus notices, quizzes, events and attendance using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 176,
+      "title": "Student Attendance Analytics Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 88,
+      "domain": "General Projects",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Student Attendance Analytics Portal applies practical full-stack applications for college operations to campus notices, quizzes, events and attendance using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 177,
+      "title": "Departmental Website with CMS",
+      "department": "B.Sc Computer Science",
+      "domain_id": 53,
+      "domain": "Web Development",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Departmental Website with CMS applies responsive web applications with secure backend workflows to departmental sites, examinations, blogs and result publishing using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 178,
+      "title": "Online Examination Result Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 53,
+      "domain": "Web Development",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Online Examination Result Portal applies responsive web applications with secure backend workflows to departmental sites, examinations, blogs and result publishing using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 179,
+      "title": "Blog and Article Publishing Platform",
+      "department": "B.Sc Computer Science",
+      "domain_id": 53,
+      "domain": "Web Development",
+      "technology": "React, Node.js, Markdown",
+      "short_description": "Blog and Article Publishing Platform applies responsive web applications with secure backend workflows to departmental sites, examinations, blogs and result publishing using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 180,
+      "title": "College Club Activity Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 53,
+      "domain": "Web Development",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "College Club Activity Portal applies responsive web applications with secure backend workflows to departmental sites, examinations, blogs and result publishing using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 181,
+      "title": "Smart Campus Helpdesk Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 89,
+      "domain": "Interdisciplinary",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Smart Campus Helpdesk Portal applies integrated web systems for campus and community use to helpdesk, transport, food courts and hostel services using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 182,
+      "title": "College Transport Bus Tracking Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 89,
+      "domain": "Interdisciplinary",
+      "technology": "React, Node.js, GPS",
+      "short_description": "College Transport Bus Tracking Portal applies integrated web systems for campus and community use to helpdesk, transport, food courts and hostel services using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 183,
+      "title": "Food Court Order and Billing Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 89,
+      "domain": "Interdisciplinary",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Food Court Order and Billing Portal applies integrated web systems for campus and community use to helpdesk, transport, food courts and hostel services using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 184,
+      "title": "Hostel Room Complaint Management System",
+      "department": "B.Sc Computer Science",
+      "domain_id": 89,
+      "domain": "Interdisciplinary",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Hostel Room Complaint Management System applies integrated web systems for campus and community use to helpdesk, transport, food courts and hostel services using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 185,
+      "title": "Student Dropout Prediction using ML",
+      "department": "B.Sc Computer Science",
+      "domain_id": 54,
+      "domain": "Machine Learning",
+      "technology": "Python, Scikit-learn, Flask",
+      "short_description": "Student Dropout Prediction using ML applies classical machine learning on academic datasets to dropout risk, courses, grades and placement shortlisting using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 186,
+      "title": "Course Recommendation Engine",
+      "department": "B.Sc Computer Science",
+      "domain_id": 54,
+      "domain": "Machine Learning",
+      "technology": "Python, Scikit-learn, Flask",
+      "short_description": "Course Recommendation Engine applies classical machine learning on academic datasets to dropout risk, courses, grades and placement shortlisting using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 187,
+      "title": "Exam Result Grade Prediction",
+      "department": "B.Sc Computer Science",
+      "domain_id": 54,
+      "domain": "Machine Learning",
+      "technology": "Python, Pandas, Scikit-learn",
+      "short_description": "Exam Result Grade Prediction applies classical machine learning on academic datasets to dropout risk, courses, grades and placement shortlisting using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 188,
+      "title": "Placements Shortlisting Classifier",
+      "department": "B.Sc Computer Science",
+      "domain_id": 54,
+      "domain": "Machine Learning",
+      "technology": "Python, Scikit-learn, Flask",
+      "short_description": "Placements Shortlisting Classifier applies classical machine learning on academic datasets to dropout risk, courses, grades and placement shortlisting using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 189,
+      "title": "Student Record Management System",
+      "department": "B.Sc Computer Science",
+      "domain_id": 90,
+      "domain": "Management Systems",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Student Record Management System applies normalized database design with role-based portals to student records, faculty workload, libraries and scholarships using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 190,
+      "title": "Faculty Workload Management System",
+      "department": "B.Sc Computer Science",
+      "domain_id": 90,
+      "domain": "Management Systems",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Faculty Workload Management System applies normalized database design with role-based portals to student records, faculty workload, libraries and scholarships using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 191,
+      "title": "Library Book Issue-Return Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 90,
+      "domain": "Management Systems",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Library Book Issue-Return Portal applies normalized database design with role-based portals to student records, faculty workload, libraries and scholarships using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 192,
+      "title": "Scholarship Application Management Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 90,
+      "domain": "Management Systems",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Scholarship Application Management Portal applies normalized database design with role-based portals to student records, faculty workload, libraries and scholarships using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 193,
+      "title": "College Course Catalog Database",
+      "department": "B.Sc Computer Science",
+      "domain_id": 55,
+      "domain": "Database Systems",
+      "technology": "MySQL, Node.js, React",
+      "short_description": "College Course Catalog Database applies relational schema design with sql queries and reporting to courses, attendance, library inventory and marksheets using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 194,
+      "title": "Student Attendance Database with Normalization",
+      "department": "B.Sc Computer Science",
+      "domain_id": 55,
+      "domain": "Database Systems",
+      "technology": "MySQL, Node.js, React",
+      "short_description": "Student Attendance Database with Normalization applies relational schema design with sql queries and reporting to courses, attendance, library inventory and marksheets using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 195,
+      "title": "Library Inventory Database System",
+      "department": "B.Sc Computer Science",
+      "domain_id": 55,
+      "domain": "Database Systems",
+      "technology": "MySQL, Node.js, React",
+      "short_description": "Library Inventory Database System applies relational schema design with sql queries and reporting to courses, attendance, library inventory and marksheets using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 196,
+      "title": "Examination Marksheet Database Portal",
+      "department": "B.Sc Computer Science",
+      "domain_id": 55,
+      "domain": "Database Systems",
+      "technology": "MySQL, Node.js, React",
+      "short_description": "Examination Marksheet Database Portal applies relational schema design with sql queries and reporting to courses, attendance, library inventory and marksheets using historical and real-time records, helping B.Sc Computer Science students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 212,
+      "title": "IT Helpdesk Ticketing Portal",
+      "department": "B.Sc IT",
+      "domain_id": 60,
+      "domain": "Web Development",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "IT Helpdesk Ticketing Portal applies it service portals with inventory and role-based access to helpdesk, software assets, labs and network devices using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 213,
+      "title": "Software Asset Inventory Portal",
+      "department": "B.Sc IT",
+      "domain_id": 60,
+      "domain": "Web Development",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Software Asset Inventory Portal applies it service portals with inventory and role-based access to helpdesk, software assets, labs and network devices using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 214,
+      "title": "College Lab Booking Portal",
+      "department": "B.Sc IT",
+      "domain_id": 60,
+      "domain": "Web Development",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "College Lab Booking Portal applies it service portals with inventory and role-based access to helpdesk, software assets, labs and network devices using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 215,
+      "title": "Network Device Inventory Portal",
+      "department": "B.Sc IT",
+      "domain_id": 60,
+      "domain": "Web Development",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Network Device Inventory Portal applies it service portals with inventory and role-based access to helpdesk, software assets, labs and network devices using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 216,
+      "title": "Campus LAN Inventory and Monitoring Tool",
+      "department": "B.Sc IT",
+      "domain_id": 61,
+      "domain": "Networking",
+      "technology": "Python, SNMP, MySQL",
+      "short_description": "Campus LAN Inventory and Monitoring Tool applies network administration with configuration and monitoring tools to campus lans, cable faults, router backups and bandwidth using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 217,
+      "title": "Network Cable Fault Reporting Portal",
+      "department": "B.Sc IT",
+      "domain_id": 61,
+      "domain": "Networking",
+      "technology": "React, Node.js, MySQL",
+      "short_description": "Network Cable Fault Reporting Portal applies network administration with configuration and monitoring tools to campus lans, cable faults, router backups and bandwidth using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 218,
+      "title": "Router Configuration Backup System",
+      "department": "B.Sc IT",
+      "domain_id": 61,
+      "domain": "Networking",
+      "technology": "Python, SSH, MySQL",
+      "short_description": "Router Configuration Backup System applies network administration with configuration and monitoring tools to campus lans, cable faults, router backups and bandwidth using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 219,
+      "title": "Bandwidth Usage Monitoring Dashboard",
+      "department": "B.Sc IT",
+      "domain_id": 61,
+      "domain": "Networking",
+      "technology": "Python, SNMP, Grafana",
+      "short_description": "Bandwidth Usage Monitoring Dashboard applies network administration with configuration and monitoring tools to campus lans, cable faults, router backups and bandwidth using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 220,
+      "title": "Phishing Email Awareness Tool",
+      "department": "B.Sc IT",
+      "domain_id": 62,
+      "domain": "Cyber Security",
+      "technology": "Python, Flask, MySQL",
+      "short_description": "Phishing Email Awareness Tool applies security awareness with practical scanning and reporting to phishing emails, passwords, file sharing and network scans using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 221,
+      "title": "Password Policy Compliance Checker",
+      "department": "B.Sc IT",
+      "domain_id": 62,
+      "domain": "Cyber Security",
+      "technology": "Python, Flask, MySQL",
+      "short_description": "Password Policy Compliance Checker applies security awareness with practical scanning and reporting to phishing emails, passwords, file sharing and network scans using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 222,
+      "title": "Secure File Sharing Portal",
+      "department": "B.Sc IT",
+      "domain_id": 62,
+      "domain": "Cyber Security",
+      "technology": "React, Node.js, AES-256",
+      "short_description": "Secure File Sharing Portal applies security awareness with practical scanning and reporting to phishing emails, passwords, file sharing and network scans using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 223,
+      "title": "Network Scan Reporting Dashboard",
+      "department": "B.Sc IT",
+      "domain_id": 62,
+      "domain": "Cyber Security",
+      "technology": "Python, Nmap, React",
+      "short_description": "Network Scan Reporting Dashboard applies security awareness with practical scanning and reporting to phishing emails, passwords, file sharing and network scans using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 224,
+      "title": "Cloud File Storage and Sharing Platform",
+      "department": "B.Sc IT",
+      "domain_id": 63,
+      "domain": "Cloud Computing",
+      "technology": "AWS S3, Node.js, React",
+      "short_description": "Cloud File Storage and Sharing Platform applies cloud service configuration and automation to cloud storage, cost tracking, virtual labs and backup jobs using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 225,
+      "title": "Cloud Cost Usage Dashboard",
+      "department": "B.Sc IT",
+      "domain_id": 63,
+      "domain": "Cloud Computing",
+      "technology": "AWS Cost Explorer, Python, React",
+      "short_description": "Cloud Cost Usage Dashboard applies cloud service configuration and automation to cloud storage, cost tracking, virtual labs and backup jobs using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 226,
+      "title": "Virtual Lab Deployment Portal",
+      "department": "B.Sc IT",
+      "domain_id": 63,
+      "domain": "Cloud Computing",
+      "technology": "Docker, Node.js, React",
+      "short_description": "Virtual Lab Deployment Portal applies cloud service configuration and automation to cloud storage, cost tracking, virtual labs and backup jobs using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    },
+    {
+      "id": 227,
+      "title": "Cloud Backup Scheduler",
+      "department": "B.Sc IT",
+      "domain_id": 63,
+      "domain": "Cloud Computing",
+      "technology": "AWS S3, Node.js, Cron",
+      "short_description": "Cloud Backup Scheduler applies cloud service configuration and automation to cloud storage, cost tracking, virtual labs and backup jobs using historical and real-time records, helping B.Sc IT students demonstrate a practical, report-ready IEEE project."
+    }
+  ],
+  "departments": [
+    {
+      "id": 1,
+      "name": "CSE / IT",
+      "slug": "cse-it",
+      "category_id": 1,
+      "category": "Engineering Projects"
+    },
+    {
+      "id": 10,
+      "name": "B.Sc Computer Science",
+      "slug": "b-sc-computer-science",
+      "category_id": 2,
+      "category": "Arts & Science Projects"
+    },
+    {
+      "id": 12,
+      "name": "B.Sc IT",
+      "slug": "b-sc-it",
+      "category_id": 2,
+      "category": "Arts & Science Projects"
+    },
+    {
+      "id": 14,
+      "name": "Artificial Intelligence",
+      "slug": "artificial-intelligence",
+      "category_id": 2,
+      "category": "Arts & Science Projects"
+    }
+  ],
+  "domains": [
+    {
+      "id": 68,
+      "name": "Artificial Intelligence",
+      "slug": "artificial-intelligence",
+      "department_id": 14,
+      "department": "Artificial Intelligence"
+    },
+    {
+      "id": 71,
+      "name": "Computer Vision",
+      "slug": "computer-vision",
+      "department_id": 14,
+      "department": "Artificial Intelligence"
+    },
+    {
+      "id": 69,
+      "name": "Machine Learning",
+      "slug": "machine-learning",
+      "department_id": 14,
+      "department": "Artificial Intelligence"
+    },
+    {
+      "id": 70,
+      "name": "NLP",
+      "slug": "nlp",
+      "department_id": 14,
+      "department": "Artificial Intelligence"
+    },
+    {
+      "id": 52,
+      "name": "Data Science",
+      "slug": "data-science",
+      "department_id": 10,
+      "department": "B.Sc Computer Science"
+    },
+    {
+      "id": 55,
+      "name": "Database Systems",
+      "slug": "database-systems",
+      "department_id": 10,
+      "department": "B.Sc Computer Science"
+    },
+    {
+      "id": 88,
+      "name": "General Projects",
+      "slug": "general-projects",
+      "department_id": 10,
+      "department": "B.Sc Computer Science"
+    },
+    {
+      "id": 89,
+      "name": "Interdisciplinary",
+      "slug": "interdisciplinary",
+      "department_id": 10,
+      "department": "B.Sc Computer Science"
+    },
+    {
+      "id": 54,
+      "name": "Machine Learning",
+      "slug": "machine-learning",
+      "department_id": 10,
+      "department": "B.Sc Computer Science"
+    },
+    {
+      "id": 90,
+      "name": "Management Systems",
+      "slug": "management-systems",
+      "department_id": 10,
+      "department": "B.Sc Computer Science"
+    },
+    {
+      "id": 53,
+      "name": "Web Development",
+      "slug": "web-development",
+      "department_id": 10,
+      "department": "B.Sc Computer Science"
+    },
+    {
+      "id": 63,
+      "name": "Cloud Computing",
+      "slug": "cloud-computing",
+      "department_id": 12,
+      "department": "B.Sc IT"
+    },
+    {
+      "id": 62,
+      "name": "Cyber Security",
+      "slug": "cyber-security",
+      "department_id": 12,
+      "department": "B.Sc IT"
+    },
+    {
+      "id": 61,
+      "name": "Networking",
+      "slug": "networking",
+      "department_id": 12,
+      "department": "B.Sc IT"
+    },
+    {
+      "id": 60,
+      "name": "Web Development",
+      "slug": "web-development",
+      "department_id": 12,
+      "department": "B.Sc IT"
+    },
+    {
+      "id": 1,
+      "name": "Artificial Intelligence",
+      "slug": "artificial-intelligence",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 9,
+      "name": "Blockchain",
+      "slug": "blockchain",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 7,
+      "name": "Cloud Computing",
+      "slug": "cloud-computing",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 11,
+      "name": "Computer Vision",
+      "slug": "computer-vision",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 6,
+      "name": "Cyber Security",
+      "slug": "cyber-security",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 4,
+      "name": "Data Science",
+      "slug": "data-science",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 3,
+      "name": "Deep Learning",
+      "slug": "deep-learning",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 49,
+      "name": "General Projects",
+      "slug": "general-projects",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 50,
+      "name": "Interdisciplinary",
+      "slug": "interdisciplinary",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 8,
+      "name": "IoT",
+      "slug": "iot",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 2,
+      "name": "Machine Learning",
+      "slug": "machine-learning",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 51,
+      "name": "Management Systems",
+      "slug": "management-systems",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 17,
+      "name": "Mobile App Development",
+      "slug": "mobile-app-development",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 10,
+      "name": "NLP",
+      "slug": "nlp",
+      "department_id": 1,
+      "department": "CSE / IT"
+    },
+    {
+      "id": 5,
+      "name": "Web Development",
+      "slug": "web-development",
+      "department_id": 1,
+      "department": "CSE / IT"
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "startedAt": "2026-11-30T08:19:50.253Z",
+  "force": false,
+  "total": 5,
+  "already2026": 0,
+  "matchedSameTitle": 5,
+  "retitled": 0,
+  "failed": 0,
+  "errors": [],
+  "updates": [
+    {
+      "id": 681,
+      "code": "AS_MATH_07",
+      "oldTitle": "Optimization Model for Transportation Cost Minimization",
+      "newTitle": "Optimization Model for Transportation Cost Minimization",
+      "mode": "same-title",
+      "paperTitle": "An Operations Research Approach to Transportation Cost Minimization",
+      "doi": "10.64643/ijirt.208466-459",
+      "url": "https://doi.org/10.64643/ijirt.208466-459",
+      "year": "2026"
+    },
+    {
+      "id": 682,
+      "code": "AS_MATH_08",
+      "oldTitle": "Mathematical Quiz and Adaptive Learning Assessment System",
+      "newTitle": "Mathematical Quiz and Adaptive Learning Assessment System",
+      "mode": "same-title",
+      "paperTitle": "A Systematic Literature Review on AI-Based Quiz and Assessment Systems for Adaptive Learning",
+      "doi": "10.54216/ijaiet.050102",
+      "url": "https://doi.org/10.54216/ijaiet.050102",
+      "year": "2026"
+    },
+    {
+      "id": 683,
+      "code": "AS_MATH_09",
+      "oldTitle": "Differential Equation Solver with Step-by-Step Visualization",
+      "newTitle": "Differential Equation Solver with Step-by-Step Visualization",
+      "mode": "same-title",
+      "paperTitle": "Diffractive Optical Differential Equation Solver",
+      "doi": "10.1364/cleo_at.2026.jtu.78",
+      "url": "https://doi.org/10.1364/cleo_at.2026.jtu.78",
+      "year": "2026"
+    },
+    {
+      "id": 684,
+      "code": "AS_MATH_10",
+      "oldTitle": "Operations Research Model for Resource Allocation",
+      "newTitle": "Operations Research Model for Resource Allocation",
+      "mode": "same-title",
+      "paperTitle": "An Operations Research Tutorial on Fairness Metrics and Resource Allocation",
+      "doi": "10.21203/rs.3.rs-10422913/v1",
+      "url": "https://doi.org/10.21203/rs.3.rs-10422913/v1",
+      "year": "2026"
+    },
+    {
+      "id": 695,
+      "code": "AS_PHY_01",
+      "oldTitle": "Virtual Physics Laboratory Simulation Platform",
+      "newTitle": "Virtual Physics Laboratory Simulation Platform",
+      "mode": "same-title",
+      "paperTitle": "System analysis and virtual simulation integration to improve physics education through a web platform",
+      "doi": "10.56143/3030-3893-2025-4-16-19",
+      "url": "https://doi.org/10.56143/3030-3893-2025-4-16-19",
+      "year": "2026"
+    }
+  ],
+  "alreadyCompliantSkipped": 199,
+  "finishedAt": "2026-11-30T08:22:56.396Z"
+}

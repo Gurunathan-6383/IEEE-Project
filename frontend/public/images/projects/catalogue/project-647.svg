@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Social Media Trend Analysis and Visualization Platform">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#050A1F"/>
+      <stop offset="52%" stop-color="#111A45"/>
+      <stop offset="100%" stop-color="#241A55"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="84%" cy="24%" r="70%">
+      <stop offset="0%" stop-color="#8B5CF6" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#8B5CF6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#DBEAFE"/>
+    </linearGradient>
+    <pattern id="grid" width="52" height="52" patternUnits="userSpaceOnUse">
+      <path d="M52 0 H0 V52" fill="none" stroke="#A78BFA" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="titleClip"><rect x="56" y="190" width="760" height="370" rx="8"/></clipPath>
+  </defs>
+
+  <rect width="1280" height="720" fill="url(#bg)"/>
+  <rect width="1280" height="720" fill="url(#halo)"/>
+  <rect width="1280" height="720" fill="url(#grid)"/>
+
+  <g font-family="Arial, Helvetica, sans-serif">
+    <rect x="64" y="54" width="350" height="40" rx="20" fill="#070B25" fill-opacity="0.78" stroke="#38BDF8" stroke-opacity="0.55"/>
+    <text x="88" y="81" fill="#E0E7FF" font-size="18" font-weight="700" letter-spacing="1.4">IEEE PROJECTS MADURAI • 2028</text>
+    <text x="72" y="132" fill="#38BDF8" font-size="20" font-weight="700" letter-spacing="1.1">DATA ANALYTICS · DATA</text>
+
+    <rect x="960" y="54" width="256" height="40" rx="20" fill="#070B25" fill-opacity="0.78" stroke="#8B5CF6" stroke-opacity="0.45"/>
+    <text x="1088" y="81" text-anchor="middle" fill="#DBEAFE" font-size="19" font-weight="700" letter-spacing="1">AS_DS_03</text>
+
+    <rect x="64" y="204" width="5" height="330" rx="3" fill="#38BDF8"/>
+    <g clip-path="url(#titleClip)">
+      <text font-family="Arial, Helvetica, sans-serif" font-size="42" font-weight="800" fill="url(#title)"><tspan x="72" y="290">Social Media Trend Analysis and</tspan><tspan x="72" y="344">Visualization Platform</tspan></text>
+    </g>
+
+    
+    <rect x="850" y="168" width="372" height="382" rx="28" fill="#0A0D2B" fill-opacity="0.72" stroke="#38BDF8" stroke-opacity="0.38" stroke-width="2"/>
+    <circle cx="1035" cy="360" r="142" fill="#8B5CF6" fill-opacity="0.08"/>
+  
+      <g stroke-linecap="round" stroke-linejoin="round">
+        <rect x="920" y="250" width="230" height="230" rx="16" fill="#15153F" stroke="#8B5CF6" stroke-width="3"/>
+        <rect x="948" y="390" width="26" height="62" rx="6" fill="#38BDF8"/>
+        <rect x="988" y="352" width="26" height="100" rx="6" fill="#8B5CF6"/>
+        <rect x="1028" y="318" width="26" height="134" rx="6" fill="#38BDF8"/>
+        <rect x="1068" y="370" width="26" height="82" rx="6" fill="#8B5CF6"/>
+        <path d="M948 372 L1001 340 L1041 300 L1094 330" fill="none" stroke="#E0E7FF" stroke-width="4"/>
+      </g>
+
+    <rect x="48" y="612" width="1184" height="66" rx="18" fill="#070B25" fill-opacity="0.82" stroke="#8B5CF6" stroke-opacity="0.35"/>
+    <text x="72" y="654" fill="#E0E7FF" font-size="19">TECHNOLOGIES · Python, React, MySQL</text>
+    <text x="1208" y="654" text-anchor="end" fill="#8B5CF6" font-size="17" font-weight="700">FINAL YEAR PROJECT</text>
+  </g>
+</svg>
