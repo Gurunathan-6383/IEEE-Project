@@ -1,3 +1,4 @@
+
 require('dotenv').config({ path: require('path').join(__dirname, '.env') });
 const mysql = require('mysql2/promise');
 
@@ -7,6 +8,14 @@ const pool = mysql.createPool({
   user: process.env.DB_USER || 'root',
   password: process.env.DB_PASSWORD || '',
   database: process.env.DB_NAME || 'ieee_projects_madurai_new',
+
+  // TiDB Cloud secure SSL connection
+  ssl: process.env.DB_SSL === 'true'
+    ? {
+        rejectUnauthorized: true
+      }
+    : undefined,
+
   waitForConnections: true,
   connectionLimit: 10,
   queueLimit: 0,
@@ -15,9 +24,11 @@ const pool = mysql.createPool({
 
 pool.getConnection()
   .then((connection) => {
-    console.log(`Connected to new MySQL database: ${process.env.DB_NAME || 'ieee_projects_madurai_new'}`);
+    console.log(`Connected to MySQL/TiDB: ${process.env.DB_NAME || 'ieee_projects_madurai_new'}`);
     connection.release();
   })
-  .catch((error) => console.error('MySQL connection error:', error.message));
+  .catch((error) => {
+    console.error('MySQL connection error:', error.message);
+  });
 
 module.exports = pool;
