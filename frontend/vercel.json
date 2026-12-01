@@ -1,0 +1,12 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/:path*",
+      "destination": "https://ieee-project-0mpl.onrender.com/api/:path*"
+    },
+    {
+      "source": "/uploads/:path*",
+      "destination": "https://ieee-project-0mpl.onrender.com/uploads/:path*"
+    }
+  ]
+}
