@@ -1,7 +1,7 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
-import { ExternalLink, PlayCircle, ShoppingCart, X } from 'lucide-react';
-import BasePaperModal from './BasePaperModal.jsx';
+import { ExternalLink, PlayCircle, X } from 'lucide-react';
+import StudentAccessModal from './StudentAccessModal.jsx';
 
 function youtubeEmbed(url) {
   const value = String(url || '').trim();
@@ -22,98 +22,205 @@ function resolveVideo(project) {
   return { kind: 'link', url };
 }
 
-function resolvePaper(project) {
-  if (project.base_paper_file) return project.base_paper_file;
-  if (project.base_paper_path) return project.base_paper_path;
-  if (project.base_paper_url) return project.base_paper_url;
-  const status = String(project.reference_status || '').toLowerCase();
-  if (status === 'verified' && project.reference_link) return project.reference_link;
-  return null;
-}
-
 function priceInfo(project) {
-  const original = Number(project.price || 0);
-  const percent = Number(project.discount_percent || 0);
-  const hasDiscount = percent > 0 && percent < 100 && original > 0;
-  const final = hasDiscount ? Math.round((original * (100 - percent)) * 100) / 100 : original;
-  return { original, final, hasDiscount, percent };
+  const original = Number(project.price) || 0;
+  const discountPercent = Number(project.discount_percent) || 0;
+  const final = discountPercent > 0 ? Math.max(0, Math.round(original - (original * discountPercent) / 100)) : original;
+  return { original, discountPercent, final };
 }
 
-function AssetModal({ title, children, onClose }) {
+function displayProjectCode(project) {
+  return project.project_code || project.code || `PRJ-${String(project.id || '').padStart(3, '0')}`;
+}
+
+function VideoModal({ video, onClose }) {
+  useEffect(() => {
+    if (!video) return undefined;
+    const prevOverflow = document.body.style.overflow;
+    document.body.style.overflow = 'hidden';
+    const onKeyDown = (event) => {
+      if (event.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => {
+      document.body.style.overflow = prevOverflow;
+      window.removeEventListener('keydown', onKeyDown);
+    };
+  }, [video, onClose]);
+
+  if (!video) return null;
+
+  const toggleFullscreen = () => {
+    const el = document.querySelector('.video-modal-player');
+    if (!el) return;
+    if (document.fullscreenElement) {
+      document.exitFullscreen?.();
+    } else {
+      el.requestFullscreen?.().catch(() => {});
+    }
+  };
+
   return (
-    <div className="modal-backdrop" role="presentation" onMouseDown={onClose}>
-      <div className="modal asset-modal" role="dialog" aria-modal="true" aria-label={title} onMouseDown={(event) => event.stopPropagation()}>
-        <div className="modal-head">
-          <h3>{title}</h3>
-          <button type="button" className="icon-button" onClick={onClose} aria-label="Close"><X size={20} /></button>
+    <div className="modal-backdrop video-modal-backdrop" onClick={onClose}>
+      <div className="modal-card video-modal-card" onClick={(event) => event.stopPropagation()} role="dialog" aria-modal="true" aria-label="Project video">
+        <div className="modal-head video-modal-head">
+          <h3>Project Video</h3>
+          <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
+            <button type="button" className="btn btn-outline btn-sm" onClick={toggleFullscreen}>Full Screen</button>
+            <button type="button" className="icon-btn video-close-btn" onClick={onClose} aria-label="Close video"><X size={20} /></button>
+          </div>
         </div>
-        <div className="asset-modal-body">{children}</div>
+        <div className="video-frame-wrap video-modal-player">
+          {video.kind === 'youtube' ? (
+            <iframe className="project-embed" src={video.embed} title="Project video" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share; fullscreen" allowFullScreen />
+          ) : video.kind === 'file' ? (
+            <video className="project-embed" src={video.url} controls autoPlay playsInline />
+          ) : (
+            <div className="video-link-fallback">
+              <p>This video link cannot be embedded here.</p>
+              <a className="btn btn-primary" href={video.url} target="_blank" rel="noreferrer"><ExternalLink size={16} /> Open Video</a>
+            </div>
+          )}
+        </div>
       </div>
     </div>
   );
 }
 
-export default function ProjectTable({ projects = [] }) {
-  const [abstractProject, setAbstractProject] = useState(null);
-  const [videoProject, setVideoProject] = useState(null);
-  const [basePaperProject, setBasePaperProject] = useState(null);
+export default function ProjectTable({ projects, variant = 'default' }) {
+  const [video, setVideo] = useState(null);
+  const [accessModal, setAccessModal] = useState(null); // { project, requestType }
+  if (!projects?.length) return null;
 
-  if (!projects.length) return null;
+  if (variant === 'dotnet') {
+    return (
+      <>
+        <div className="table-wrap project-table-wrap">
+          <table className="project-table project-list-table dotnet-project-table">
+            <thead>
+              <tr>
+                <th className="sno-col">S.NO</th>
+                <th>PROJECT TITLE</th>
+                <th>PROJECT DETAILS</th>
+                <th>PRICE</th>
+                <th className="video-col">VIDEO</th>
+              </tr>
+            </thead>
+            <tbody>
+              {projects.map((project, index) => {
+                const resolved = resolveVideo(project);
+                const code = displayProjectCode(project);
+                const price = priceInfo(project);
+                return (
+                  <tr key={project.id} className={index % 2 ? 'row-alt' : ''}>
+                    <td className="sno-col code-cell">{code}</td>
+                    <td className="title-cell">{project.title}</td>
+                    <td className="action-cell">
+                      <div className="cell-center-flex">
+                        <Link className="btn btn-primary btn-sm project-action-btn" to={`/projects/${project.id}`}>VIEW DETAILS</Link>
+                      </div>
+                    </td>
+                    <td className="price-cell">
+                      {price.discountPercent > 0 ? (
+                        <div className="project-price-stack">
+                          <span className="project-price-old">Rs.{price.original.toLocaleString('en-IN')}</span>
+                          <span className="project-price-final">Rs.{price.final.toLocaleString('en-IN')}</span>
+                        </div>
+                      ) : (
+                        <>Rs.{price.original.toLocaleString('en-IN')}</>
+                      )}
+                    </td>
+                    <td className="action-cell video-col">
+                      <div className="cell-center-flex">
+                        {resolved ? (
+                          <button
+                            type="button"
+                            className="btn btn-outline btn-sm project-action-btn"
+                            onClick={() => setVideo(resolved)}
+                            aria-label={`Play video for ${project.title}`}
+                          >
+                            <PlayCircle size={15} /> VIDEO
+                          </button>
+                        ) : (
+                          <span className="video-unavailable">Not Available</span>
+                        )}
+                      </div>
+                    </td>
+                  </tr>
+                );
+              })}
+            </tbody>
+          </table>
+        </div>
+        <VideoModal video={video} onClose={() => setVideo(null)} />
+      </>
+    );
+  }
 
+  // Default variant: Engineering & Arts/Science listings
   return (
     <>
-      <div className="project-table-wrapper">
-        <table className="project-table">
+      <div className="table-wrap project-table-wrap">
+        <table className="project-table project-list-table">
           <thead>
             <tr>
-              <th>S.NO</th>
-              <th>DOMAIN</th>
-              <th>PROJECT TITLES</th>
-              <th>PROJECT DETAILS</th>
-              <th>ABSTRACT</th>
-              <th>BASE PAPER</th>
-              <th>GET PROJECT</th>
-              <th>COST</th>
-              <th>VIDEO</th>
+              <th className="sno-col">S.No</th>
+              <th>Project Code</th>
+              <th>Project Title</th>
+              <th>Price</th>
+              <th>View Details</th>
+              <th>Abstract &amp; Base Paper</th>
+              <th className="video-col">Video</th>
             </tr>
           </thead>
           <tbody>
-            {projects.map((project) => {
-              const paper = resolvePaper(project);
-              const video = resolveVideo(project);
+            {projects.map((project, index) => {
+              const hasVideo = Boolean(project.video_url || project.video_file || project.video_path || project.demo_video_url);
+              const code = displayProjectCode(project);
               const price = priceInfo(project);
               return (
-                <tr key={project.id}>
-                  <td data-label="S.NO"><span className="table-code">{project.project_code || '—'}</span></td>
-                  <td data-label="Domain"><span className="table-domain">{project.domain_name || '—'}</span></td>
-                  <td data-label="Project Title"><span className="table-title">{project.title}</span></td>
-                  <td data-label="Project Details">
-                    <Link className="table-action table-action-primary" to={`/projects/${project.id}`}>VIEW DETAILS</Link>
-                  </td>
-                  <td data-label="Abstract">
-                    <button type="button" className="table-action" onClick={() => setAbstractProject(project)}>ABSTRACT</button>
-                  </td>
-                  <td data-label="Base Paper">
-                    <button type="button" className="table-action" onClick={() => setBasePaperProject(project)}>BASE PAPER</button>
-                  </td>
-                  <td data-label="Get Project">
-                    <Link className="table-action table-action-get" to={`/checkout/${project.id}`}><ShoppingCart size={12} /> GET PROJECT</Link>
-                  </td>
-                  <td data-label="Cost">
-                    <span className="table-price">Rs. {price.final.toLocaleString('en-IN')}</span>
-                    {price.hasDiscount && (
-                      <span className="table-old-price">
-                        Rs. {price.original.toLocaleString('en-IN')}
-                        <span className="table-discount"> {price.percent}% off</span>
-                      </span>
-                    )}
-                  </td>
-                  <td data-label="Video">
-                    {video ? (
-                      <button type="button" className="table-action" onClick={() => setVideoProject(project)}>VIDEO</button>
+                <tr key={project.id} className={index % 2 ? 'row-alt' : ''}>
+                  <td className="sno-col">{index + 1}</td>
+                  <td className="code-cell">{code}</td>
+                  <td className="title-cell">{project.title}</td>
+                  <td className="price-cell">
+                    {price.discountPercent > 0 ? (
+                      <div className="project-price-stack">
+                        <span className="project-price-old">Rs.{price.original.toLocaleString('en-IN')}</span>
+                        <span className="project-price-final">Rs.{price.final.toLocaleString('en-IN')}</span>
+                      </div>
                     ) : (
-                      <span className="table-na">Not Available</span>
+                      <>Rs.{price.original.toLocaleString('en-IN')}</>
                     )}
+                  </td>
+                  <td className="action-cell">
+                    <div className="cell-center-flex">
+                      <Link className="btn btn-primary btn-sm project-action-btn" to={`/project/${project.id}`}>View Details</Link>
+                    </div>
+                  </td>
+                  <td className="action-cell">
+                    <div className="cell-center-flex">
+                      <button
+                        type="button"
+                        className="btn btn-outline btn-sm project-action-btn get-action-btn"
+                        onClick={() => setAccessModal({ project, requestType: 'both' })}
+                        aria-label={`Get abstract and base paper for ${project.title}`}
+                      >
+                        GET
+                      </button>
+                    </div>
+                  </td>
+                  <td className="action-cell video-col">
+                    <button
+                      type="button"
+                      className={`video-preview-btn ${hasVideo ? '' : 'disabled'}`}
+                      disabled={!hasVideo}
+                      onClick={() => hasVideo && setVideo(resolveVideo(project))}
+                      aria-label={hasVideo ? `Play video for ${project.title}` : 'Video not available'}
+                      title={hasVideo ? 'Play video' : 'Video not available'}
+                    >
+                      <PlayCircle size={26} strokeWidth={1.8} />
+                    </button>
                   </td>
                 </tr>
               );
@@ -121,46 +228,13 @@ export default function ProjectTable({ projects = [] }) {
           </tbody>
         </table>
       </div>
-
-      {abstractProject && (
-        <AssetModal title={`Abstract — ${abstractProject.project_code || abstractProject.title}`} onClose={() => setAbstractProject(null)}>
-          <h4>{abstractProject.title}</h4>
-          {abstractProject.abstract ? (
-            <div className="abstract-copy">
-              {String(abstractProject.abstract).split('\n').filter(Boolean).map((line, index) => <p key={index}>{line}</p>)}
-            </div>
-          ) : (
-            <p className="muted">{abstractProject.short_description || abstractProject.description || `This project focuses on ${abstractProject.title || 'the selected topic'} with a structured design, implementation, and evaluation approach.`}</p>
-          )}
-        </AssetModal>
-      )}
-
-      {videoProject && (() => {
-        const video = resolveVideo(videoProject);
-        if (!video) return null;
-        return (
-          <AssetModal title={`Video — ${videoProject.project_code || videoProject.title}`} onClose={() => setVideoProject(null)}>
-            <h4>{videoProject.title}</h4>
-            {video.kind === 'youtube' && (
-              <div className="video-frame">
-                <iframe src={video.embed} title={`${videoProject.title} video`} allowFullScreen allow="autoplay; encrypted-media; picture-in-picture" />
-              </div>
-            )}
-            {video.kind === 'file' && (
-              <video className="asset-video" src={video.url} controls autoPlay playsInline />
-            )}
-            {video.kind === 'link' && (
-              <div className="video-link-panel">
-                <PlayCircle size={32} />
-                <p>This project video is hosted externally.</p>
-                <a className="btn btn-primary btn-sm" href={video.url} target="_blank" rel="noreferrer">Open video <ExternalLink size={14} /></a>
-              </div>
-            )}
-          </AssetModal>
-        );
-      })()}
-
-      {basePaperProject && <BasePaperModal project={basePaperProject} onClose={() => setBasePaperProject(null)} />}
+      <VideoModal video={video} onClose={() => setVideo(null)} />
+      <StudentAccessModal
+        open={Boolean(accessModal)}
+        project={accessModal?.project}
+        requestType={accessModal?.requestType}
+        onClose={() => setAccessModal(null)}
+      />
     </>
   );
 }

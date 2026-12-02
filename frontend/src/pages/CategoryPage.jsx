@@ -1,22 +1,36 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useLocation, useNavigate, useParams } from 'react-router-dom';
-import { ArrowRight, Cpu, BookOpen, HeartPulse, Search } from 'lucide-react';
+import { ArrowRight, Cpu, BookOpen, HeartPulse, Search, Code2, CircuitBoard } from 'lucide-react';
 import { getCatalog, getProjects, getProjectsPage } from '../api';
 import { fallbackCatalog, fallbackProjects } from '../data/fallback';
 import ProjectTable from '../components/ProjectTable';
 import { buildProjectCounts, countValue, COUNT_ALIASES, formatCount } from '../lib/project-counts';
 
-const icons = { engineering: Cpu, 'arts-science': BookOpen, medical: HeartPulse };
-const names = { engineering: 'Engineering Projects', 'arts-science': 'Arts & Science Projects', medical: 'Medical Projects' };
+const icons = { engineering: Cpu, 'arts-science': BookOpen, medical: HeartPulse, 'application-projects': Code2, 'hardware-projects': CircuitBoard };
+const names = {
+  engineering: 'Engineering Projects',
+  'arts-science': 'Arts & Science Projects',
+  medical: 'Medical Projects',
+  'application-projects': 'Application Projects',
+  'hardware-projects': 'Hardware Projects',
+};
+const DOMAIN_SECTIONS = new Set(['application-projects', 'hardware-projects']);
 const PAGE_SIZE = 12;
+const humanizeSlug = (value) => String(value || '')
+  .split('-')
+  .filter(Boolean)
+  .map((part) => part.charAt(0).toUpperCase() + part.slice(1))
+  .join(' ');
 
 export default function CategoryPage() {
-  const { categorySlug, deptSlug } = useParams();
+  const { categorySlug, deptSlug, domainSlug: routeDomainSlug } = useParams();
   const location = useLocation();
   const navigate = useNavigate();
   const pageCategory = categorySlug || location.pathname.split('/')[1];
   const params = new URLSearchParams(location.search);
-  const domain = params.get('domain') || '';
+  const queryDomain = params.get('domain') || '';
+  const activeDomain = routeDomainSlug || queryDomain;
+  const isDomainSection = DOMAIN_SECTIONS.has(pageCategory);
   const searchQuery = params.get('q') || '';
   const sort = params.get('sort') || 'oldest';
   const page = Math.max(1, Number(params.get('page')) || 1);
@@ -56,6 +70,16 @@ export default function CategoryPage() {
     () => category?.departments?.find((item) => item.slug === deptSlug),
     [category, deptSlug],
   );
+  const domainEntry = useMemo(() => {
+    if (!activeDomain) return null;
+    for (const item of category?.departments || []) {
+      const match = (item.domains || []).find((domain) => domain.slug === activeDomain);
+      if (match) return { ...match, department: item };
+    }
+    return null;
+  }, [category, activeDomain]);
+  const domainName = domainEntry?.name || humanizeSlug(activeDomain);
+  const activeDepartment = isDomainSection ? null : department;
   const countSource = countProjects.length ? countProjects : (projects.length ? projects : fallbackProjects);
   const counts = useMemo(
     () => buildProjectCounts(countSource, { query: searchQuery, category: pageCategory, department: deptSlug }),
@@ -71,17 +95,22 @@ export default function CategoryPage() {
     query.pageSize = PAGE_SIZE;
     query.page = query.page || 1;
     if (deptSlug) query.department = deptSlug;
+    if (isDomainSection && activeDomain) query.domain = activeDomain;
     getProjectsPage(query)
       .then((data) => {
         setProjects(data?.projects || []);
         setTotal(Number(data?.total) || 0);
       })
       .catch(() => {
-        setProjects(fallbackProjects.filter((project) => project.category_slug === pageCategory));
-        setTotal(fallbackProjects.filter((project) => project.category_slug === pageCategory).length);
+        const offline = fallbackProjects.filter((project) => (
+          project.category_slug === pageCategory
+          && (!routeDomainSlug || project.domain_slug === routeDomainSlug)
+        ));
+        setProjects(offline);
+        setTotal(offline.length);
       })
       .finally(() => setLoading(false));
-  }, [pageCategory, deptSlug, location.search]);
+  }, [pageCategory, deptSlug, routeDomainSlug, isDomainSection, activeDomain, location.search]);
 
   const Icon = icons[pageCategory] || Cpu;
   const totalPages = Math.max(1, Math.ceil(total / PAGE_SIZE));
@@ -97,16 +126,45 @@ export default function CategoryPage() {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const selectedDomain = isDomainSection && activeDomain;
+  const bannerTitle = activeDepartment
+    ? `${activeDepartment.name} Projects`
+    : (selectedDomain ? `${domainName} Projects` : names[pageCategory] || 'Projects');
+  const breadcrumbLabel = activeDepartment?.name || (selectedDomain ? domainName : names[pageCategory] || 'Projects');
+  const bannerDescription = activeDepartment?.description
+    || (selectedDomain
+      ? `Browse ${domainName} projects from our IEEE 2026 final year project catalogue.`
+      : category?.description || 'Choose a department and domain to find your perfect IEEE 2026 final year project.');
+  const browseDomains = isDomainSection || pageCategory === 'arts-science';
+  const allLabel = browseDomains ? 'All Domains' : 'All Departments';
+  const allActive = isDomainSection ? !activeDomain : !deptSlug;
+  const domainChips = (category?.departments || []).flatMap((item) => (
+    (item.domains || []).map((domain) => ({
+      ...domain,
+      key: domain.id || `${item.slug}-${domain.slug}`,
+    }))
+  ));
+  const advancedHref = `/projects?category=${pageCategory}${deptSlug ? `&department=${deptSlug}` : ''}${activeDomain ? `&domain=${encodeURIComponent(activeDomain)}` : ''}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}`;
+
   return (
     <>
       <section className="page-banner category-banner">
         <div className="container">
-          <div className="breadcrumb"><Link to="/">Home</Link> / <strong>{department?.name || names[pageCategory] || 'Projects'}</strong></div>
+          <div className="breadcrumb">
+            <Link to="/">Home</Link> /{' '}
+            {selectedDomain ? (
+              <>
+                <Link to={`/${pageCategory}`}>{names[pageCategory]}</Link> / <strong>{domainName}</strong>
+              </>
+            ) : (
+              <strong>{breadcrumbLabel}</strong>
+            )}
+          </div>
           <div className="category-banner-head">
             <span className="category-banner-icon"><Icon size={30} /></span>
             <div>
-              <h1>{department ? `${department.name} Projects` : names[pageCategory] || 'Projects'}</h1>
-              <p>{department?.description || category?.description || 'Choose a department and domain to find your perfect IEEE 2026 final year project.'}</p>
+              <h1>{bannerTitle}</h1>
+              <p>{bannerDescription}</p>
             </div>
           </div>
         </div>
@@ -115,12 +173,16 @@ export default function CategoryPage() {
       <section className="section category-page-section">
         <div className="container">
           <div className="filter-panel">
-            <h3>{pageCategory === 'arts-science' ? 'Browse domains' : 'Browse departments'}</h3>
+            <h3>{browseDomains ? 'Browse domains' : 'Browse departments'}</h3>
             <div className="chip-row">
-              <Link className={`chip ${!deptSlug ? 'active' : ''}`} to={hrefWithQuery(`/${pageCategory}`)}>{pageCategory === 'arts-science' ? 'All Domains' : 'All Departments'}{countLabel(counts.categoryTotal, category?.project_count, true)}</Link>
-              {(category?.departments || []).map((item) => (
-                <Link className={`chip ${deptSlug === item.slug ? 'active' : ''}`} to={hrefWithQuery(`/department/${pageCategory}/${item.slug}`)} key={item.id || item.slug}>{item.name}{countLabel(countValue(counts.departmentCounts, item, COUNT_ALIASES.department), item.project_count, true)}</Link>
-              ))}
+              <Link className={`chip ${allActive ? 'active' : ''}`} to={hrefWithQuery(`/${pageCategory}`)}>{allLabel}{countLabel(counts.categoryTotal, category?.project_count, true)}</Link>
+              {isDomainSection
+                ? domainChips.map((item) => (
+                    <Link className={`chip ${activeDomain === item.slug ? 'active' : ''}`} to={hrefWithQuery(`/${pageCategory}/${item.slug}`)} key={item.key}>{item.name}{countLabel(countValue(counts.domainCounts, item, COUNT_ALIASES.domain), item.project_count, true)}</Link>
+                  ))
+                : (category?.departments || []).map((item) => (
+                    <Link className={`chip ${deptSlug === item.slug ? 'active' : ''}`} to={hrefWithQuery(`/department/${pageCategory}/${item.slug}`)} key={item.id || item.slug}>{item.name}{countLabel(countValue(counts.departmentCounts, item, COUNT_ALIASES.department), item.project_count, true)}</Link>
+                  ))}
             </div>
           </div>
 
@@ -144,18 +206,18 @@ export default function CategoryPage() {
 
           <div className="results-info">
             <p>{loading ? 'Loading projects...' : `${total} project${total === 1 ? '' : 's'} available`}</p>
-            <Link className="text-link" to={`/projects?category=${pageCategory}${deptSlug ? `&department=${deptSlug}` : ''}${domain ? `&domain=${domain}` : ''}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}`}>Advanced filters <ArrowRight size={14} /></Link>
+            <Link className="text-link" to={advancedHref}>Advanced filters <ArrowRight size={14} /></Link>
           </div>
 
           {!loading && projects.length === 0 ? (
             <div className="empty-state">
-              <h3>No projects here yet</h3>
-              <p>Try a different project ID, search term or domain, or contact us for a suggestion.</p>
+              <h3>{selectedDomain ? `${domainName} projects coming soon` : 'No projects here yet'}</h3>
+              <p>{selectedDomain ? 'We are adding projects to this domain. Please contact us for the latest project list.' : 'Try a different project ID, search term or domain, or contact us for a suggestion.'}</p>
               <Link className="btn btn-primary" to="/contact">Contact Us</Link>
             </div>
           ) : (
             <>
-              <ProjectTable projects={projects} />
+              <ProjectTable projects={projects} variant={['application-projects', 'hardware-projects'].includes(pageCategory) && activeDomain ? 'dotnet' : 'default'} />
               {totalPages > 1 && (
                 <nav className="pagination" aria-label="Project pages">
                   <button type="button" onClick={() => goToPage(page - 1)} disabled={page <= 1}>Previous</button>

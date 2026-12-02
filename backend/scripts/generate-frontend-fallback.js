@@ -1,4 +1,5 @@
-// Generates frontend offline fallback from the live database (active projects only).
+// Generates the frontend offline fallback from the live database: active
+// projects plus the fixed Application/Hardware sections even at zero projects.
 require('dotenv').config({ path: require('path').join(__dirname, '..', '.env') });
 const fs = require('fs');
 const path = require('path');
@@ -22,13 +23,8 @@ async function main() {
 
   try {
     const [projects] = await connection.query(
-      `SELECT p.id, p.project_code, p.slug, p.title, p.short_description, p.abstract, p.description,
+      `SELECT p.id, p.project_code, p.slug, p.title, p.short_description, p.description,
               p.technology, p.image_url, p.price, p.discount_percent, p.demo_video_url, p.video_url, p.video_file,
-              p.base_paper_url, p.base_paper_file, p.base_paper_pdf_url, p.reference_link, p.reference_status,
-              p.base_paper_title, p.base_paper_authors, p.base_paper_journal, p.base_paper_year, p.base_paper_doi,
-              p.base_paper_summary, p.base_paper_contribution, p.base_paper_publisher, p.base_paper_publication,
-              p.base_paper_keywords, p.base_paper_publication_type, p.base_paper_citation, p.base_paper_verified,
-              p.base_paper_source, p.base_paper_abstract, p.reference_doi, p.reference_year, p.ieee_reference,
               c.name AS category_name, c.slug AS category_slug,
               d.name AS department_name, d.slug AS department_slug,
               dm.name AS domain_name, dm.slug AS domain_slug
@@ -40,23 +36,44 @@ async function main() {
        ORDER BY p.department_id, CAST(SUBSTRING_INDEX(p.project_code,'_',-1) AS UNSIGNED), p.id`
     );
 
+    const alwaysVisible = ['application-projects', 'hardware-projects'];
+    const placeholders = alwaysVisible.map(() => '?').join(', ');
+
     const [categories] = await connection.query(
-      `SELECT c.*, COUNT(p.id) AS project_count
+      `SELECT c.*, (
+         SELECT COUNT(*) FROM projects p
+         WHERE p.category_id = c.id AND p.status = 1
+       ) AS project_count
        FROM categories c
-       JOIN projects p ON p.category_id = c.id AND p.status = 1
-       GROUP BY c.id HAVING project_count > 0 ORDER BY c.sort_order, c.id`
+       HAVING project_count > 0 OR c.slug IN (${placeholders})
+       ORDER BY c.sort_order, c.id`,
+      alwaysVisible,
     );
     const [departments] = await connection.query(
-      `SELECT d.*, COUNT(p.id) AS project_count
+      `SELECT d.*, (
+         SELECT COUNT(*) FROM projects p
+         WHERE p.department_id = d.id AND p.status = 1
+       ) AS project_count
        FROM departments d
-       JOIN projects p ON p.department_id = d.id AND p.status = 1
-       GROUP BY d.id HAVING project_count > 0 ORDER BY d.sort_order, d.id`
+       HAVING project_count > 0
+          OR d.category_id IN (SELECT id FROM categories WHERE slug IN (${placeholders}))
+       ORDER BY d.sort_order, d.id`,
+      alwaysVisible,
     );
     const [domains] = await connection.query(
-      `SELECT dm.*, COUNT(p.id) AS project_count
+      `SELECT dm.*, (
+         SELECT COUNT(*) FROM projects p
+         WHERE p.domain_id = dm.id AND p.status = 1
+       ) AS project_count
        FROM domains dm
-       JOIN projects p ON p.domain_id = dm.id AND p.status = 1
-       GROUP BY dm.id HAVING project_count > 0 ORDER BY dm.sort_order, dm.id`
+       HAVING project_count > 0
+          OR dm.department_id IN (
+            SELECT d.id FROM departments d
+            JOIN categories c ON c.id = d.category_id
+            WHERE c.slug IN (${placeholders})
+          )
+       ORDER BY dm.sort_order, dm.id`,
+      alwaysVisible,
     );
 
     const fallbackCatalog = categories.map((category) => ({
@@ -84,7 +101,6 @@ async function main() {
       status: 1,
       title: p.title,
       short_description: p.short_description || '',
-      abstract: p.abstract || '',
       description: p.description || '',
       technology: p.technology || '',
       image_url: p.image_url || '',
@@ -94,29 +110,6 @@ async function main() {
       demo_video_url: p.demo_video_url || '',
       video_url: p.video_url || '',
       video_file: p.video_file || '',
-      base_paper_url: p.base_paper_url || '',
-      base_paper_file: p.base_paper_file || '',
-      base_paper_pdf_url: p.base_paper_pdf_url || '',
-      reference_link: p.reference_link || '',
-      reference_status: p.reference_status || '',
-      base_paper_title: p.base_paper_title || '',
-      base_paper_authors: p.base_paper_authors || '',
-      base_paper_journal: p.base_paper_journal || '',
-      base_paper_year: p.base_paper_year || '',
-      base_paper_doi: p.base_paper_doi || '',
-      base_paper_summary: p.base_paper_summary || '',
-      base_paper_contribution: p.base_paper_contribution || '',
-      base_paper_publisher: p.base_paper_publisher || '',
-      base_paper_publication: p.base_paper_publication || '',
-      base_paper_keywords: p.base_paper_keywords || '',
-      base_paper_publication_type: p.base_paper_publication_type || '',
-      base_paper_citation: p.base_paper_citation || '',
-      base_paper_verified: Number(p.base_paper_verified) === 1 ? 1 : 0,
-      base_paper_source: p.base_paper_source || '',
-      base_paper_abstract: p.base_paper_abstract || '',
-      reference_doi: p.reference_doi || '',
-      reference_year: p.reference_year || '',
-      ieee_reference: p.ieee_reference || '',
       category_name: p.category_name,
       category_slug: p.category_slug,
       department_name: p.department_name,

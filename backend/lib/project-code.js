@@ -41,14 +41,38 @@ const ARTS_SCIENCE_PREFIXES = new Map([
   ['BIOTECHNOLOGY', 'AS_BIO'],
 ]);
 
+// Application/Hardware sections are domain-driven. Each domain gets its own
+// stable code prefix so admin-generated codes stay predictable.
+const DOMAIN_PREFIXES = new Map([
+  ['dotnet', 'DN'],
+  ['java', 'JA'],
+  ['matlab', 'ML'],
+  ['python', 'PY'],
+  ['vlsi', 'VL'],
+  ['ns2', 'NS'],
+  ['php', 'PH'],
+  ['android', 'AN'],
+  ['embedded', 'EM'],
+  ['iot', 'IOT'],
+  ['raspberry-pi', 'RS'],
+  ['power-electronics', 'PE'],
+  ['power-system', 'PS'],
+]);
+
 function normalize(value) {
   return String(value || '').toUpperCase().replace(/[^A-Z0-9]/g, '');
 }
 
-function prefixForDepartment(department) {
+function prefixForDepartment(department, domain) {
   if (!department) return 'IEEE_GEN';
+  const categorySlug = String(department.category_slug || '').toLowerCase();
+  const isArts = Number(department.category_id) === 2 || categorySlug === 'arts-science';
+  const isDomainSection = categorySlug === 'application-projects' || categorySlug === 'hardware-projects';
+  if (isDomainSection) {
+    const domainSlug = String(domain?.slug || domain || '').toLowerCase();
+    if (DOMAIN_PREFIXES.has(domainSlug)) return DOMAIN_PREFIXES.get(domainSlug);
+  }
   const candidates = [department.slug, department.name, department.code];
-  const isArts = Number(department.category_id) === 2 || String(department.category_slug || '').toLowerCase() === 'arts-science';
   const map = isArts ? ARTS_SCIENCE_PREFIXES : ENGINEERING_PREFIXES;
   for (const candidate of candidates) {
     const key = normalize(candidate);
@@ -92,14 +116,24 @@ async function fetchDepartment(connection, departmentId) {
   return department || null;
 }
 
+async function fetchDomain(connection, domainId) {
+  if (!domainId) return null;
+  const [[domain]] = await connection.query(
+    `SELECT dm.id, dm.name, dm.slug, dm.department_id
+     FROM domains dm WHERE dm.id = ?`,
+    [domainId],
+  );
+  return domain || null;
+}
+
 async function prefixForDepartmentId(connection, departmentId) {
   return prefixForDepartment(await fetchDepartment(connection, departmentId));
 }
 
-// Allocates the next sequence for the department prefix without ever reusing
-// a number after archiving. Caller owns the connection/transaction.
-async function allocateProjectCode(connection, department) {
-  const prefix = prefixForDepartment(department);
+// Allocates the next sequence for the prefix without ever reusing a number
+// after archiving. Caller owns the connection/transaction.
+async function allocateProjectCode(connection, department, domain) {
+  const prefix = prefixForDepartment(department, domain);
   const [[counter]] = await connection.query(
     'SELECT next_value FROM project_code_counters WHERE prefix = ? FOR UPDATE',
     [prefix],
@@ -133,10 +167,12 @@ module.exports = {
   PREFIXES: ENGINEERING_PREFIXES,
   ENGINEERING_PREFIXES,
   ARTS_SCIENCE_PREFIXES,
+  DOMAIN_PREFIXES,
   formatProjectCode,
   prefixForDepartment,
   prefixForDepartmentId,
   fetchDepartment,
+  fetchDomain,
   allocateProjectCode,
   allocateProjectCodeByDepartmentId,
   ensureCounter,

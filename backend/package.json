@@ -24,7 +24,9 @@
     "ieee2026:verify": "node scripts/verify-ieee-2026.js",
     "ieee2026:images": "node scripts/generate-ieee-2026-images.js",
     "ieee2026:images:local": "node scripts/generate-local-ieee-2026-images.js",
-    "db:catalogue-fields": "node scripts/add-catalogue-fields.js"
+    "db:catalogue-fields": "node scripts/add-catalogue-fields.js",
+    "db:abstract-requests": "node scripts/create-abstract-base-paper-requests.js",
+    "db:sections": "node scripts/add-application-hardware-sections.js"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",

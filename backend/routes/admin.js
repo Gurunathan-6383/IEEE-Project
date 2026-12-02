@@ -12,6 +12,7 @@ const { isRemovedDepartmentName, isRemovedDomainName } = require('../lib/cleanup
 const {
   allocateProjectCode,
   fetchDepartment,
+  fetchDomain,
   prefixForDepartment,
 } = require('../lib/project-code');
 
@@ -293,6 +294,7 @@ router.get('/dashboard', async (req, res) => {
         students: await count('students'),
         orders: await count('orders'),
         messages: await count('contact_messages'),
+        abstract_requests: await count('abstract_base_paper_requests'),
       },
       recentOrders,
       recentMessages,
@@ -470,15 +472,18 @@ router.get('/projects/next-code', async (req, res) => {
   try {
     const department = await fetchDepartment(pool, req.query.department_id);
     if (!department) return res.status(400).json({ message: 'Select a valid department.' });
+    const domain = await fetchDomain(pool, req.query.domain_id);
+    const prefix = prefixForDepartment(department, domain);
     const [[counter]] = await pool.query(
       'SELECT next_value FROM project_code_counters WHERE prefix = ?',
-      [prefixForDepartment(department)],
+      [prefix],
     );
     const next = counter?.next_value || 1;
     return res.json({
-      projectCode: `${prefixForDepartment(department)}_${String(next).padStart(2, '0')}`,
-      prefix: prefixForDepartment(department),
+      projectCode: `${prefix}_${String(next).padStart(2, '0')}`,
+      prefix,
       department,
+      domain,
     });
   } catch (error) {
     res.status(500).json({ message: 'Unable to generate project code.', error: error.message });
@@ -499,7 +504,9 @@ router.get('/projects/:id', async (req, res) => {
 function normalizeProjectCode(value) {
   const code = String(value || '').trim().toUpperCase();
   if (!code) return null;
-  if (!/^(IEEE|AS)_[A-Z0-9]+_\d{2,}$/.test(code)) throw new Error('Project code must use a format like IEEE_CSE_01 or AS_CS_01.');
+  if (!/^(IEEE|AS|DN|JA|JV|ML|MT|PY|VL|NS|PH|AN|EM|IOT|RS|RPI|PE|PS)_[A-Z0-9]+_\d{2,}$/.test(code) && !/^(DN|JA|JV|ML|MT|PY|VL|NS|PH|AN|EM|IOT|RS|RPI|PE|PS)_\d{2,}$/.test(code)) {
+    throw new Error('Project code must use a format like IEEE_CSE_01, AS_CS_01, or DN_01.');
+  }
   return code;
 }
 
@@ -537,6 +544,7 @@ router.post('/projects', projectUpload, async (req, res) => {
     const uploadedImage = files.image?.[0] ? publicUploadPath(files.image[0]) : null;
     const suppliedUrl = req.body.image_url ? String(req.body.image_url).trim() : '';
     const department = await fetchDepartment(connection, req.body.department_id);
+    const domain = await fetchDomain(connection, req.body.domain_id);
     const requestedCode = normalizeProjectCode(req.body.project_code);
     let projectCode = requestedCode;
     if (projectCode) {
@@ -547,7 +555,7 @@ router.post('/projects', projectUpload, async (req, res) => {
       }
       await maybeAdvanceCounter(connection, projectCode);
     } else {
-      projectCode = await allocateProjectCode(connection, department);
+      projectCode = await allocateProjectCode(connection, department, domain);
     }
 
     const [result] = await connection.query(
@@ -783,6 +791,50 @@ const simpleCrud = (table, columns, label) => {
 simpleCrud('categories', ['name', 'slug', 'description', 'icon', 'sort_order'], 'Category');
 simpleCrud('departments', ['category_id', 'name', 'slug', 'description', 'sort_order'], 'Department');
 simpleCrud('domains', ['department_id', 'name', 'slug', 'sort_order'], 'Domain');
+
+router.get('/abstract-base-paper-requests', async (req, res) => {
+  try {
+    const { q, category, request_type, from, to } = req.query;
+    const where = [];
+    const params = [];
+    if (q && String(q).trim()) {
+      const term = `%${String(q).trim()}%`;
+      where.push('(r.name LIKE ? OR r.email LIKE ? OR r.mobile LIKE ? OR r.college LIKE ? OR r.project_code LIKE ? OR r.project_title LIKE ? OR r.project_name LIKE ?)');
+      params.push(term, term, term, term, term, term, term);
+    }
+    if (category && String(category).trim()) {
+      where.push('(r.category_slug = ? OR r.category_name = ?)');
+      params.push(String(category).trim(), String(category).trim());
+    }
+    if (request_type && String(request_type).trim()) {
+      where.push('r.request_type = ?');
+      params.push(String(request_type).trim());
+    }
+    if (from) { where.push('DATE(r.submitted_at) >= ?'); params.push(String(from)); }
+    if (to) { where.push('DATE(r.submitted_at) <= ?'); params.push(String(to)); }
+    const whereSql = where.length ? `WHERE ${where.join(' AND ')}` : '';
+    const [requests] = await pool.query(
+      `SELECT r.*,
+              COALESCE(r.project_title, r.project_name) AS project_title,
+              p.project_code AS current_project_code,
+              p.title AS current_project_title,
+              p.status AS project_status,
+              c.name AS current_category_name,
+              c.slug AS current_category_slug,
+              dm.name AS current_domain_name
+       FROM abstract_base_paper_requests r
+       LEFT JOIN projects p ON p.id = r.project_id
+       LEFT JOIN categories c ON c.id = p.category_id
+       LEFT JOIN domains dm ON dm.id = p.domain_id
+       ${whereSql}
+       ORDER BY r.submitted_at DESC, r.id DESC`,
+      params,
+    );
+    res.json({ 'abstract-base-paper-requests': requests });
+  } catch (error) {
+    res.status(500).json({ message: 'Unable to load Abstract & Base Paper requests.', error: error.message });
+  }
+});
 
 router.get('/students', async (req, res) => {
   try {

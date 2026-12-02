@@ -1,9 +1,9 @@
 import { useEffect, useMemo, useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, Clock, Cpu, Download, ExternalLink, FileText, Hash, Layers, List, PlayCircle, Tag, Video } from 'lucide-react';
+import { ArrowLeft, ArrowRight, BookOpen, CheckCircle2, Clock, Cpu, ExternalLink, FileText, Hash, Layers, List, PlayCircle, Tag, Video } from 'lucide-react';
 import { getProject } from '../api';
 import ProjectCard from '../components/ProjectCard';
-import BasePaperModal from '../components/BasePaperModal.jsx';
+import StudentAccessModal from '../components/StudentAccessModal.jsx';
 import { handleImageError, PLACEHOLDER_IMAGE } from '../lib/image-fallback';
 
 const money = (value) => `Rs. ${Number(value || 0).toLocaleString('en-IN')}`;
@@ -28,13 +28,6 @@ function resolveVideo(project) {
   return { kind: 'link', url };
 }
 
-function resolvePaper(project) {
-  if (project?.base_paper_file) return project.base_paper_file;
-  if (project?.base_paper_url) return project.base_paper_url;
-  if (String(project?.reference_status || '').toLowerCase() === 'verified' && project?.reference_link) return project.reference_link;
-  return null;
-}
-
 function Content({ value }) {
   if (!value) return null;
   const lines = String(value).split('\n').map((line) => line.trim()).filter(Boolean);
@@ -53,10 +46,11 @@ export default function ProjectDetails() {
   const [data, setData] = useState(null);
   const [activeSection, setActiveSection] = useState('');
   const [error, setError] = useState(false);
-  const [showBasePaper, setShowBasePaper] = useState(false);
+  const [showAccess, setShowAccess] = useState(false);
 
   useEffect(() => {
     setError(false);
+    setShowAccess(false);
     getProject(id)
       .then((result) => {
         setData(result);
@@ -68,33 +62,17 @@ export default function ProjectDetails() {
   const project = data?.project;
   const related = data?.related || [];
   const video = useMemo(() => resolveVideo(project), [project]);
-  const paper = useMemo(() => resolvePaper(project), [project]);
-  const paperPdfUrl = useMemo(() => {
-    const clean = (v) => String(v == null ? '' : v).trim();
-    const isHttp = (v) => /^https?:\/\//i.test(clean(v));
-    const likely = (v) => {
-      const u = clean(v);
-      if (!isHttp(u)) return false;
-      return /\.pdf(\?|#|$)/i.test(u) || /\/pdf(\/|\?|$)/i.test(u) || /arxiv\.org\/pdf\//i.test(u) || /article\/download\//i.test(u) || /\/download\/[^?#]+\/[^?#]*fulltext/i.test(u) || /[?&](download|format=pdf|type=pdf)(=|&|$)/i.test(u);
-    };
-    const raw = clean(project?.base_paper_pdf_url);
-    const local = clean(project?.base_paper_file);
-    const localUrl = local ? (isHttp(local) ? local : local.startsWith('/') ? local : `/${local.replace(/^\/+/, '')}`) : '';
-    const source = clean(project?.base_paper_url || project?.reference_link);
-    const candidate = raw || localUrl || (likely(source) ? source : '');
-    return likely(candidate) ? candidate : '';
-  }, [project]);
   const finalPrice = Number(project?.final_price ?? project?.price ?? 0);
   const originalPrice = Number(project?.price ?? 0);
   const discountPercent = Number(project?.discount_percent ?? 0);
   const hasDiscount = discountPercent > 0 && finalPrice < originalPrice;
+  const hideAbstractBasePaper = ['application-projects','hardware-projects'].includes(project?.category_slug) || project?.domain_slug === 'dotnet' || /^(DN|JA|AN|PH|ML|PY|VL|NS|EM|IOT|RS|RPI|PE|PS)_\d+$/i.test(String(project?.project_code || ''));
 
   const sections = useMemo(() => {
     if (!project) return [];
-    const required = new Set(['abstract', 'introduction', 'problem', 'existing', 'existing-disadvantages', 'proposed', 'objectives', 'methodology', 'architecture', 'modules', 'module-description', 'technologies', 'software', 'hardware', 'advantages', 'disadvantages', 'applications', 'future', 'base-paper', 'conclusion']);
+    const required = new Set(['introduction', 'problem', 'existing', 'existing-disadvantages', 'proposed', 'objectives', 'methodology', 'architecture', 'modules', 'module-description', 'technologies', 'software', 'hardware', 'advantages', 'disadvantages', 'applications', 'future', 'conclusion']);
     return [
       { id: 'overview', title: 'Project Overview', icon: BookOpen, content: project.short_description || project.description || project.introduction },
-      { id: 'abstract', title: 'Abstract', icon: BookOpen, content: project.abstract },
       { id: 'introduction', title: 'Introduction', icon: BookOpen, content: project.introduction || project.description },
       { id: 'problem', title: 'Problem Statement', icon: Tag, content: project.problem_statement },
       { id: 'existing', title: 'Existing System', icon: Layers, content: project.existing_system },
@@ -112,7 +90,6 @@ export default function ProjectDetails() {
       { id: 'disadvantages', title: 'Disadvantages', icon: List, content: project.disadvantages },
       { id: 'applications', title: 'Applications', icon: Tag, content: project.applications },
       { id: 'future', title: 'Future Enhancements', icon: ArrowRight, content: project.future_scope || project.future_enhancements },
-      { id: 'base-paper', title: 'Base Paper Details', icon: FileText, content: project.base_paper_title || project.ieee_reference || (paper ? 'Base paper is available for this project.' : 'Suggested research reference available.') },
       { id: 'conclusion', title: 'Conclusion', icon: BookOpen, content: project.conclusion },
     ].map((section) => {
       if (required.has(section.id) && !String(section.content || '').trim()) {
@@ -120,7 +97,7 @@ export default function ProjectDetails() {
       }
       return section;
     }).filter((section) => section.content && String(section.content).trim());
-  }, [project, paper]);
+  }, [project]);
 
   if (error) {
     return (
@@ -196,6 +173,7 @@ export default function ProjectDetails() {
                     {section.title}
                   </button>
                 ))}
+                {!hideAbstractBasePaper && <button className={activeSection === 'abstract-base-paper' ? 'active' : ''} onClick={() => { setActiveSection('abstract-base-paper'); document.getElementById('abstract-base-paper')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>Abstract &amp; Base Paper</button>}
                 <button className={activeSection === 'video' ? 'active' : ''} onClick={() => { setActiveSection('video'); document.getElementById('video')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); }}>Project Video</button>
               </nav>
             </div>
@@ -208,26 +186,22 @@ export default function ProjectDetails() {
                 <article className="detail-section-block" id={section.id} key={section.id}>
                   <h2><span className="section-number">{String(index + 1).padStart(2, '0')}</span><Icon size={20} /> {section.title}</h2>
                   <Content value={section.content} />
-                  {section.id === 'base-paper' && (
-                    <div className="base-paper-details">
-                      <p className="muted">View the verified research paper metadata, abstract, keywords, citation, and source links in a professional format.</p>
-                      <div className="paper-actions">
-                        <button type="button" className="btn btn-primary btn-sm" onClick={() => setShowBasePaper(true)}><BookOpen size={15} /> View Base Paper Details</button>
-                        {(Number(project.base_paper_verified) === 1 || String(project.reference_status || '').toLowerCase() === 'verified') && project.base_paper_url && !/scholar\.google\.|google\.com\/search/i.test(String(project.base_paper_url)) ? (
-                          <a className="btn btn-outline btn-sm" href={project.base_paper_url} target="_blank" rel="noreferrer"><ExternalLink size={15} /> Open Original Paper</a>
-                        ) : null}
-                        {paperPdfUrl ? (
-                          <a className="btn btn-outline btn-sm" href={paperPdfUrl} target="_blank" rel="noreferrer" download><Download size={15} /> Download PDF</a>
-                        ) : null}
-                      </div>
-                    </div>
-                  )}
                 </article>
               );
             })}
 
+            {!hideAbstractBasePaper && (
+              <article className="detail-section-block student-access-card" id="abstract-base-paper">
+                <h2><FileText size={20} /> Abstract &amp; Base Paper</h2>
+                <p className="muted">Submit your student details to access the project abstract and its verified research paper.</p>
+                <div className="paper-actions">
+                  <button type="button" className="btn btn-primary btn-sm" onClick={() => setShowAccess(true)}>Get</button>
+                </div>
+              </article>
+            )}
+
             <article className="detail-section-block" id="video">
-              <h2><span className="section-number">{String(sections.length + 1).padStart(2, '0')}</span><Video size={20} /> Project Video</h2>
+              <h2><span className="section-number">{String(sections.length + (hideAbstractBasePaper ? 1 : 2)).padStart(2, '0')}</span><Video size={20} /> Project Video</h2>
               {video?.kind === 'youtube' && (
                 <div className="video-frame">
                   <iframe src={video.embed} title={`${project.title} demo video`} allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
@@ -278,7 +252,7 @@ export default function ProjectDetails() {
         </section>
       )}
 
-      {showBasePaper && <BasePaperModal project={project} onClose={() => setShowBasePaper(false)} />}
+      {showAccess && <StudentAccessModal project={project} onClose={() => setShowAccess(false)} />}
     </>
   );
 }

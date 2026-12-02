@@ -19,6 +19,7 @@ export const getProjectsPage = (params) => api.get('/projects', { params }).then
 export const getProject = (id) => api.get(`/projects/${id}`).then((res) => res.data);
 export const getProjectByCode = (code) => api.get(`/projects/code/${encodeURIComponent(code)}`).then((res) => res.data);
 export const sendContact = (payload) => api.post('/contact', payload).then((res) => res.data);
+export const requestAbstractBasePaper = (payload) => api.post('/abstract-base-paper-access', payload).then((res) => res.data);
 export const placeOrder = (payload) => api.post('/orders', payload).then((res) => res.data);
 
 export const adminApi = {
@@ -39,7 +40,7 @@ export const adminApi = {
   },
   generateProjectImage: (payload) => api.post('/admin/projects/generate-image', payload).then((res) => res.data),
   searchBasePapers: (params) => api.get('/admin/base-paper-search', { params }).then((res) => res.data),
-  nextProjectCode: (departmentId) => api.get('/admin/projects/next-code', { params: { department_id: departmentId } }).then((res) => res.data),
+  nextProjectCode: (departmentId, domainId) => api.get('/admin/projects/next-code', { params: { department_id: departmentId, domain_id: domainId } }).then((res) => res.data),
   archiveProject: (id) => api.post(`/admin/projects/${id}/archive`).then((res) => res.data),
   restoreProject: (id) => api.post(`/admin/projects/${id}/restore`).then((res) => res.data),
   patch: (resource, id, payload) => api.patch(`/admin/${resource}/${id}`, payload).then((res) => res.data),

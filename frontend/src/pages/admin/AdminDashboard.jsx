@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { LayoutDashboard, FolderKanban, ListTree, Network, Images, Users, ShoppingCart, Mail, LogOut, Plus, Edit3, Trash2, X, UploadCloud, ExternalLink, Menu, PanelLeftClose, PanelLeftOpen, Archive, RotateCcw, Hash, Search } from 'lucide-react';
+import { LayoutDashboard, FolderKanban, ListTree, Network, Images, Users, ShoppingCart, Mail, FileText, LogOut, Plus, Edit3, Trash2, X, UploadCloud, ExternalLink, Menu, PanelLeftClose, PanelLeftOpen, Archive, RotateCcw, Hash, Search } from 'lucide-react';
 import { adminApi, getProject } from '../../api';
 import { handleImageError, PLACEHOLDER_IMAGE } from '../../lib/image-fallback';
 
@@ -12,12 +12,14 @@ const tabs = [
   { key: 'domains', label: 'Domains', icon: Network },
   { key: 'images', label: 'Project Images', icon: Images },
   { key: 'students', label: 'Students', icon: Users },
+  { key: 'abstract-base-paper-requests', label: 'Abstract Requests', icon: FileText },
   { key: 'orders', label: 'Orders', icon: ShoppingCart },
   { key: 'messages', label: 'Enquiries', icon: Mail },
 ];
 
 const formatMoney = (value) => `Rs. ${Number(value || 0).toLocaleString('en-IN')}`;
 const formatDate = (value) => (value ? new Date(value).toLocaleDateString('en-IN') : '-');
+const formatDateTime = (value) => (value ? new Date(value).toLocaleString('en-IN') : '-');
 
 const FORBIDDEN_DEPARTMENT_NAMES = /^(IT|AI & Data Science|Other Departments)$/i;
 const FORBIDDEN_DOMAIN_NAMES = /^(General Projects|Interdisciplinary|Management Systems)$/i;
@@ -208,11 +210,11 @@ function ProjectForm({ initial, catalog, onSaved, onClose }) {
       return undefined;
     }
     let active = true;
-    adminApi.nextProjectCode(form.department_id)
+    adminApi.nextProjectCode(form.department_id, form.domain_id)
       .then((result) => { if (active) setNextCode(result.projectCode || ''); })
       .catch(() => { if (active) setNextCode('Select a valid department'); });
     return () => { active = false; };
-  }, [form.department_id, initial]);
+  }, [form.department_id, form.domain_id, initial]);
 
   useEffect(() => {
     if (!file) {
@@ -406,7 +408,7 @@ function ProjectForm({ initial, catalog, onSaved, onClose }) {
             <label className="full">Upload base paper PDF<input type="file" accept="application/pdf,.pdf" onChange={(event) => { setPaperFile(event.target.files?.[0] || null); if (event.target.files?.[0]) setRemovePaper(false); }} /></label>
             <div className="full asset-editor">
               <div className="asset-preview">
-                {paperFile ? <span>Selected PDF: {paperFile.name}</span> : form.base_paper_file && !removePaper ? <a href={form.base_paper_file} target="_blank" rel="noreferrer">Current base paper file</a> : <span className="muted">No base paper file uploaded.</span>}
+                {paperFile ? <span>Selected PDF: {paperFile.name}</span> : form.base_paper_file && !removePaper ? <a href={(() => { const u = String(form.base_paper_file); const t = localStorage.getItem('s3_admin_token'); return u.startsWith('/uploads/papers/') && t ? `${u}?token=${encodeURIComponent(t)}` : u; })()} target="_blank" rel="noreferrer">Current base paper file</a> : <span className="muted">No base paper file uploaded.</span>}
               </div>
               {(form.base_paper_file || paperFile) && <button type="button" className="btn btn-outline btn-sm" onClick={() => { setPaperFile(null); setRemovePaper(true); setForm((c) => ({ ...c, base_paper_file: '' })); }}>Remove paper file</button>}
             </div>
@@ -496,6 +498,7 @@ export default function AdminDashboard() {
   const [projectFilters, setProjectFilters] = useState({
     q: '', project_code: '', status: 'all', department_id: '', sort: 'code', limit: 12, offset: 0,
   });
+  const [abpFilters, setAbpFilters] = useState({ q: '', category: '', request_type: '', from: '', to: '' });
   const admin = JSON.parse(localStorage.getItem('s3_admin_user') || '{}');
 
   const handleAuthError = (error) => {
@@ -528,6 +531,10 @@ export default function AdminDashboard() {
       } else if (key === 'images') {
         const rows = await adminApi.list('projects');
         setData((current) => ({ ...current, images: rows }));
+      } else if (key === 'abstract-base-paper-requests') {
+        const params = Object.fromEntries(Object.entries(abpFilters).filter(([, v]) => String(v || '').trim() !== ''));
+        const rows = await adminApi.list(key, params);
+        setData((current) => ({ ...current, [key]: rows }));
       } else {
         const rows = await adminApi.list(key);
         setData((current) => ({ ...current, [key]: rows }));
@@ -541,7 +548,7 @@ export default function AdminDashboard() {
   useEffect(() => {
     if (tab === 'projects') loadProjects();
     else if (tab !== 'overview') load(tab);
-  }, [tab, projectFilters]);
+  }, [tab, projectFilters, abpFilters]);
 
   useEffect(() => {
     fetch('/api/catalog').then((response) => response.json()).then((result) => setCatalog(result)).catch(() => {});
@@ -769,6 +776,55 @@ export default function AdminDashboard() {
                 <td className="row-actions"><button title="Delete" onClick={() => remove('students', student.id)}><Trash2 size={16} /></button></td></tr>
             ))}</tbody>
           </table></div>
+        </>
+      );
+    }
+
+    if (tab === 'abstract-base-paper-requests') {
+      const rows = data['abstract-base-paper-requests'] || [];
+      const categories = catalog.categories || [];
+      const setAbp = (key) => (e) => setAbpFilters((c) => ({ ...c, [key]: e.target.value }));
+      const typeLabel = (t) => t === 'abstract' ? 'Abstract' : t === 'base_paper' ? 'Base Paper' : t === 'both' ? 'Abstract & Base Paper' : (t || '-');
+      return (
+        <>
+          <div className="admin-toolbar"><h2>Abstract &amp; Base Paper Requests ({rows.length})</h2></div>
+          <div className="filters-bar" style={{ display: 'flex', gap: 8, flexWrap: 'wrap', marginBottom: 12 }}>
+            <input placeholder="Search student / project..." value={abpFilters.q} onChange={setAbp('q')} style={{ minWidth: 220 }} />
+            <select value={abpFilters.category} onChange={setAbp('category')}>
+              <option value="">All Categories</option>
+              {categories.map((c) => <option key={c.id} value={c.slug || c.name}>{c.name}</option>)}
+            </select>
+            <select value={abpFilters.request_type} onChange={setAbp('request_type')}>
+              <option value="">All Request Types</option>
+              <option value="abstract">Abstract</option>
+              <option value="base_paper">Base Paper</option>
+              <option value="both">Both</option>
+            </select>
+            <input type="date" value={abpFilters.from} onChange={setAbp('from')} title="From date" />
+            <input type="date" value={abpFilters.to} onChange={setAbp('to')} title="To date" />
+            <button type="button" className="btn btn-outline btn-sm" onClick={() => setAbpFilters({ q: '', category: '', request_type: '', from: '', to: '' })}>Clear</button>
+          </div>
+          <div className="admin-table-wrapper"><table className="admin-table">
+            <thead><tr>
+              <th>Student Name</th><th>Email</th><th>Mobile</th><th>College</th>
+              <th>Project Code</th><th>Project Title</th><th>Project Category</th>
+              <th>Requested File Type</th><th>Request Date &amp; Time</th>
+            </tr></thead>
+            <tbody>{rows.map((row) => (
+              <tr key={row.id}>
+                <td>{row.name || '-'}</td>
+                <td>{row.email || '-'}</td>
+                <td>{row.mobile || '-'}</td>
+                <td>{row.college || '-'}</td>
+                <td><span className="code-chip">{row.project_code || row.current_project_code || '-'}</span></td>
+                <td>{row.project_title || row.project_name || row.current_project_title || '-'}</td>
+                <td>{row.category_name || row.current_category_name || '-'}</td>
+                <td>{typeLabel(row.request_type)}</td>
+                <td>{formatDateTime(row.submitted_at)}</td>
+              </tr>
+            ))}</tbody>
+          </table></div>
+          {rows.length === 0 && <div className="empty-state"><h3>No requests found</h3><p>Student GET requests will appear here after submission.</p></div>}
         </>
       );
     }

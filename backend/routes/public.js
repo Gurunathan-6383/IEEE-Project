@@ -1,5 +1,9 @@
 const express = require('express');
+const crypto = require('crypto');
+const fs = require('fs');
+const path = require('path');
 const pool = require('../db');
+const { buildGatedContent, stripGatedProjectFields, isLikelyPdfUrl } = require('../lib/gated-content');
 
 const router = express.Router();
 
@@ -55,7 +59,28 @@ function orderByFor(sort) {
   }[sort] || 'p.id ASC';
 }
 
+function requiredText(value, maxLength) {
+  return String(value == null ? '' : value).trim().slice(0, maxLength);
+}
+
+function validEmail(email) {
+  return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) && email.length <= 190;
+}
+
+function validMobile(mobile) {
+  const s = String(mobile || '').trim();
+  if (!/^\+?\d+$/.test(s)) return false;
+  let digits = s.replace(/\D/g, '');
+  if (digits.length === 12 && digits.startsWith('91')) digits = digits.slice(2);
+  return /^[6-9]\d{9}$/.test(digits);
+}
+
 router.get('/health', (req, res) => res.json({ ok: true, service: 'ieee-projects-madurai-backend' }));
+
+// These sections are part of the public menu even before their first project is
+// added, so the catalogue must expose their structure with a zero count.
+const ALWAYS_VISIBLE_CATEGORY_SLUGS = ['application-projects', 'hardware-projects'];
+const alwaysVisiblePlaceholders = ALWAYS_VISIBLE_CATEGORY_SLUGS.map(() => '?').join(', ');
 
 router.get('/catalog', async (req, res) => {
   try {
@@ -67,7 +92,10 @@ router.get('/catalog', async (req, res) => {
          WHERE p.category_id = c.id AND p.status = 1
            AND d.category_id = c.id AND dm.department_id = d.id
        ) AS project_count
-       FROM categories c HAVING project_count > 0 ORDER BY c.sort_order, c.id`,
+       FROM categories c
+       HAVING project_count > 0 OR c.slug IN (${alwaysVisiblePlaceholders})
+       ORDER BY c.sort_order, c.id`,
+      ALWAYS_VISIBLE_CATEGORY_SLUGS,
     );
     const [departments] = await pool.query(
       `SELECT d.*, (
@@ -77,7 +105,11 @@ router.get('/catalog', async (req, res) => {
          WHERE pd.id = d.id AND p.status = 1
            AND pd.category_id = p.category_id AND dm.department_id = pd.id
        ) AS project_count
-       FROM departments d HAVING project_count > 0 ORDER BY d.sort_order, d.id`,
+       FROM departments d
+       HAVING project_count > 0
+          OR d.category_id IN (SELECT id FROM categories WHERE slug IN (${alwaysVisiblePlaceholders}))
+       ORDER BY d.sort_order, d.id`,
+      ALWAYS_VISIBLE_CATEGORY_SLUGS,
     );
     const [domains] = await pool.query(
       `SELECT dm.*, (
@@ -86,7 +118,15 @@ router.get('/catalog', async (req, res) => {
          WHERE p.domain_id = dm.id AND p.status = 1
            AND d.id = dm.department_id AND d.category_id = p.category_id
        ) AS project_count
-       FROM domains dm HAVING project_count > 0 ORDER BY dm.sort_order, dm.id`,
+       FROM domains dm
+       HAVING project_count > 0
+          OR dm.department_id IN (
+            SELECT d.id FROM departments d
+            JOIN categories c ON c.id = d.category_id
+            WHERE c.slug IN (${alwaysVisiblePlaceholders})
+          )
+       ORDER BY dm.sort_order, dm.id`,
+      ALWAYS_VISIBLE_CATEGORY_SLUGS,
     );
 
     const catalog = categories.map((category) => ({
@@ -147,7 +187,7 @@ router.get('/projects', async (req, res) => {
       params,
     );
     res.json({
-      projects,
+      projects: projects.map(stripGatedProjectFields),
       total,
       page,
       pageSize,
@@ -165,7 +205,7 @@ router.get('/projects/code/:projectCode', async (req, res) => {
       [String(req.params.projectCode).toUpperCase()],
     );
     if (!project) return res.status(404).json({ message: 'Project not found.' });
-    return res.json({ project });
+    return res.json({ project: stripGatedProjectFields(project) });
   } catch (error) {
     res.status(500).json({ message: 'Unable to load project.', error: error.message });
   }
@@ -184,10 +224,115 @@ router.get('/projects/:id', async (req, res) => {
       `${PROJECT_SELECT} WHERE p.status = 1 AND ${VALID_ASSOCIATION} AND p.id <> ? AND (p.department_id = ? OR p.category_id = ?) ORDER BY p.id DESC LIMIT 4`,
       [project.id, project.department_id || 0, project.category_id || 0],
     );
-    res.json({ project: { ...project, images }, related });
+    res.json({
+      project: stripGatedProjectFields({ ...project, images }),
+      related: related.map(stripGatedProjectFields),
+    });
   } catch (error) {
     res.status(500).json({ message: 'Unable to load project.', error: error.message });
   }
+});
+
+function normalizeRequestType(value) {
+  const raw = String(value || '').trim().toLowerCase().replace(/[\s-]+/g, '_');
+  if (['abstract', 'base_paper', 'both'].includes(raw)) return raw;
+  return 'both';
+}
+
+function makeAccessToken() {
+  return crypto.randomBytes(24).toString('hex');
+}
+
+function buildTargetedAccess(project, requestType, requestId, token) {
+  const full = buildGatedContent(project) || {};
+  const base = {
+    projectId: project.id,
+    projectCode: full.projectCode || '',
+    projectTitle: full.projectTitle || '',
+    requestType,
+    requestId,
+  };
+  if (requestType === 'abstract') {
+    return { ...base, abstract: full.abstract || '' };
+  }
+  const gateBasePaper = (bp) => {
+    const fileEndpoint = `/api/abstract-base-paper-access/file/${requestId}?token=${encodeURIComponent(token)}`;
+    const hasFile = Boolean(bp.sourceUrl || bp.pdfUrl);
+    return {
+      ...bp,
+      sourceUrl: hasFile ? fileEndpoint : '',
+      pdfUrl: hasFile ? fileEndpoint : '',
+      protectedFileUrl: hasFile ? fileEndpoint : '',
+    };
+  };
+  if (requestType === 'base_paper') {
+    return { ...base, basePaper: gateBasePaper(full.basePaper || {}) };
+  }
+  return { ...full, ...base, basePaper: gateBasePaper(full.basePaper || {}) };
+}
+
+router.post('/abstract-base-paper-access', async (req, res) => {
+  try {
+    const body = req.body || {};
+    const projectId = Number(body.projectId ?? body.project_id);
+    const name = requiredText(body.name, 150);
+    const email = requiredText(body.email, 190);
+    const mobile = requiredText(body.mobile ?? body.mobileNumber, 30);
+    const college = requiredText(body.college, 200);
+    const requestType = normalizeRequestType(body.requestType ?? body.request_type ?? body.fileType ?? body.file_type);
+
+    if (!Number.isInteger(projectId) || projectId <= 0) {
+      return res.status(400).json({ message: 'Select a valid project.' });
+    }
+    if (!name) return res.status(400).json({ message: 'Name is required.' });
+    if (!email) return res.status(400).json({ message: 'Email is required.' });
+    if (!validEmail(email)) return res.status(400).json({ message: 'Enter a valid email address.' });
+    if (!mobile) return res.status(400).json({ message: 'Mobile number is required.' });
+    if (!validMobile(mobile)) return res.status(400).json({ message: 'Enter a valid mobile number.' });
+    if (!college) return res.status(400).json({ message: 'College name is required.' });
+
+    const [[project]] = await pool.query(
+      `SELECT p.*, c.name AS category_name, c.slug AS category_slug, dm.name AS domain_name, dm.slug AS domain_slug
+       FROM projects p
+       LEFT JOIN categories c ON c.id = p.category_id
+       LEFT JOIN domains dm ON dm.id = p.domain_id
+       WHERE p.id = ? AND p.status = 1`,
+      [projectId],
+    );
+    if (!project) return res.status(404).json({ message: 'Project not found.' });
+
+    const [saved] = await pool.query(
+      `INSERT INTO abstract_base_paper_requests
+        (project_id, project_code, project_name, project_title, category_name, category_slug, domain_name, domain_slug, request_type, name, email, mobile, college, access_token, access_token_expires_at, submitted_at)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, NOW())`,
+      [
+        project.id,
+        project.project_code || null,
+        String(project.title).slice(0, 200),
+        String(project.title).slice(0, 255),
+        project.category_name || null,
+        project.category_slug || null,
+        project.domain_name || null,
+        project.domain_slug || null,
+        requestType,
+        name, email, mobile, college,
+        null,
+        null,
+      ],
+    );
+
+    return res.status(201).json({
+      message: 'Your request has been submitted successfully. Our team will contact you soon.',
+      requestId: saved.insertId,
+      submittedAt: new Date().toISOString(),
+    });
+  } catch (error) {
+    return res.status(500).json({ message: 'Unable to save your details right now.', error: error.message });
+  }
+});
+
+router.get('/abstract-base-paper-access/file/:requestId', async (req, res) => {
+  return res.status(403).json({ message: 'Abstract and Base Paper files are not available for direct download. Our team will contact you soon.' });
 });
 
 router.post('/contact', async (req, res) => {

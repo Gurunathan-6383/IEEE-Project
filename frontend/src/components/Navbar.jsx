@@ -5,25 +5,68 @@ import logo from '../assets/brand/ieee-projects-madurai-logo.png';
 import { getCatalog } from '../api';
 import { fallbackCatalog } from '../data/fallback';
 
-// Only categories that still have active projects are returned by /api/catalog.
-// Deriving the menu from that response keeps hidden legacy streams out of the UI.
-const menuLabels = {
-  engineering: 'Engineering Projects',
-  'arts-science': 'Arts & Science Projects',
+// The catalogue can contain more streams than the public menu should show, so
+// the menu is an explicit ordered list derived from /api/catalog by slug.
+const MENU_DEFS = [
+  { key: 'engineering', label: 'Engineering Projects', kind: 'departments' },
+  { key: 'arts-science', label: 'Arts & Science Projects', kind: 'departments' },
+  { key: 'application-projects', label: 'Application Projects', kind: 'domains' },
+  { key: 'hardware-projects', label: 'Hardware Projects', kind: 'domains' },
+];
+
+const DOMAIN_MENU_LABELS = {
+  dotnet: 'Dotnet Projects',
+  java: 'Java Projects',
+  matlab: 'Matlab Projects',
+  python: 'Python Projects',
+  vlsi: 'VLSI Projects',
+  ns2: 'NS2 Projects',
+  php: 'PHP Projects',
+  android: 'Android Projects',
+  embedded: 'Embedded Projects',
+  iot: 'IoT Based Projects',
+  'raspberry-pi': 'Raspberry Pi Projects',
+  'power-electronics': 'Power Electronics',
+  'power-system': 'Power System',
 };
 
 const deptHref = (categorySlug, department) => `/department/${categorySlug}/${department.slug}`;
+const supportsHover = () => typeof window !== 'undefined' && window.matchMedia('(hover: hover) and (pointer: fine)').matches;
+const domainLabel = (domain) => DOMAIN_MENU_LABELS[domain.slug] || `${domain.name} Projects`;
 
 export default function Navbar() {
   const [catalog, setCatalog] = useState(fallbackCatalog);
   const [openMenu, setOpenMenu] = useState(null);
   const [mobileOpen, setMobileOpen] = useState(false);
   const navRef = useRef(null);
+  const closeTimer = useRef(null);
   const location = useLocation();
   const siteUrl = import.meta.env.VITE_SITE_URL || window.location.origin;
-  const menus = catalog
-    .filter((category) => menuLabels[category.slug])
-    .map((category) => ({ key: category.slug, label: menuLabels[category.slug], to: `/${category.slug}` }));
+
+  const clearCloseTimer = () => {
+    if (closeTimer.current) {
+      window.clearTimeout(closeTimer.current);
+      closeTimer.current = null;
+    }
+  };
+
+  const openDropdown = (key) => {
+    clearCloseTimer();
+    setOpenMenu(key);
+  };
+
+  const scheduleClose = () => {
+    clearCloseTimer();
+    closeTimer.current = window.setTimeout(() => {
+      setOpenMenu(null);
+      closeTimer.current = null;
+    }, 180);
+  };
+  const menus = MENU_DEFS.map((menu) => ({
+    ...menu,
+    to: `/${menu.key}`,
+    category: catalog.find((category) => category.slug === menu.key),
+  }));
 
   useEffect(() => {
     let active = true;
@@ -34,16 +77,23 @@ export default function Navbar() {
   }, []);
 
   useEffect(() => {
+    clearCloseTimer();
     setOpenMenu(null);
     setMobileOpen(false);
   }, [location.pathname]);
 
   useEffect(() => {
     const onDown = (event) => {
-      if (navRef.current && !navRef.current.contains(event.target)) setOpenMenu(null);
+      if (navRef.current && !navRef.current.contains(event.target)) {
+        clearCloseTimer();
+        setOpenMenu(null);
+      }
     };
     document.addEventListener('mousedown', onDown);
-    return () => document.removeEventListener('mousedown', onDown);
+    return () => {
+      document.removeEventListener('mousedown', onDown);
+      clearCloseTimer();
+    };
   }, []);
 
   return (
@@ -69,26 +119,49 @@ export default function Navbar() {
             <Link className="nav-link" to="/">Home</Link>
 
             {menus.map((menu) => {
-              const category = catalog.find((item) => item.slug === menu.key);
               const isOpen = openMenu === menu.key;
+              const departments = menu.category?.departments || [];
+              const isDomainMenu = menu.kind === 'domains';
+              const domains = departments.flatMap((department) => (
+                (department.domains || []).map((domain) => ({ ...domain, key: `${department.id || department.slug}-${domain.slug}` }))
+              ));
               return (
-                <div className={`nav-dropdown ${isOpen ? 'open' : ''}`} key={menu.key}>
+                <div
+                  className={`nav-dropdown ${isOpen ? 'open' : ''}`}
+                  key={menu.key}
+                  onMouseEnter={() => { if (supportsHover()) openDropdown(menu.key); }}
+                  onMouseLeave={() => { if (supportsHover()) scheduleClose(); }}
+                >
                   <button
                     className="nav-link dropdown-trigger"
-                    onClick={() => setOpenMenu(isOpen ? null : menu.key)}
+                    onClick={() => {
+                      clearCloseTimer();
+                      setOpenMenu(isOpen ? null : menu.key);
+                    }}
                     aria-expanded={isOpen}
+                    aria-haspopup="true"
                   >
                     {menu.label} <ChevronDown className={isOpen ? 'rotated' : ''} size={15} />
                   </button>
                   {isOpen && (
-                    <div className="dropdown-panel">
+                    <div
+                      className={`dropdown-panel ${isDomainMenu ? 'dropdown-panel-domains dropdown-panel-right' : ''}`}
+                      onMouseEnter={() => { if (supportsHover()) openDropdown(menu.key); }}
+                      onMouseLeave={() => { if (supportsHover()) scheduleClose(); }}
+                    >
                       <div className="dropdown-heading">{menu.label}</div>
-                      <div className="dropdown-grid">
-                        {(category?.departments || []).map((department) => (
-                          <Link key={department.id || department.slug} to={deptHref(menu.key, department)} className="dropdown-item">
-                            {department.name}
-                          </Link>
-                        ))}
+                      <div className={`dropdown-grid ${isDomainMenu ? 'dropdown-grid-two' : ''}`}>
+                        {isDomainMenu
+                          ? domains.map((domain) => (
+                              <Link key={domain.key} to={`/${menu.key}/${domain.slug}`} className="dropdown-item">
+                                {domainLabel(domain)}
+                              </Link>
+                            ))
+                          : departments.map((department) => (
+                              <Link key={department.id || department.slug} to={deptHref(menu.key, department)} className="dropdown-item">
+                                {department.name}
+                              </Link>
+                            ))}
                       </div>
                       <Link className="dropdown-all" to={menu.to}>View all {menu.label.toLowerCase()} →</Link>
                     </div>

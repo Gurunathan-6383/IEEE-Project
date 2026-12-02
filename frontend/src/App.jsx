@@ -26,10 +26,15 @@ export default function App() {
         <Route path="/" element={<Home />} />
         <Route path="/projects" element={<Projects />} />
         <Route path="/projects/:id" element={<ProjectDetails />} />
+        <Route path="/project/:id" element={<ProjectDetails />} />
         <Route path="/checkout/:id" element={<Checkout />} />
         <Route path="/engineering" element={<CategoryPage />} />
         <Route path="/arts-science" element={<CategoryPage />} />
         <Route path="/medical" element={<CategoryPage />} />
+        <Route path="/application-projects" element={<CategoryPage />} />
+        <Route path="/application-projects/:domainSlug" element={<CategoryPage />} />
+        <Route path="/hardware-projects" element={<CategoryPage />} />
+        <Route path="/hardware-projects/:domainSlug" element={<CategoryPage />} />
         <Route path="/department/:categorySlug/:deptSlug" element={<CategoryPage />} />
         <Route path="/contact" element={<Contact />} />
         <Route path="/admin/login" element={<AdminLogin />} />
