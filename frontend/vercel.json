@@ -1,3 +1,4 @@
+
 {
   "rewrites": [
     {
@@ -7,6 +8,10 @@
     {
       "source": "/uploads/:path*",
       "destination": "https://ieee-project-0mpl.onrender.com/uploads/:path*"
+    },
+    {
+      "source": "/:path*",
+      "destination": "/index.html"
     }
   ]
 }
