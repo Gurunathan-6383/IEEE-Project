@@ -78,47 +78,6 @@ export default function Home() {
           </div>
         </div>
       </section>
-
-      <section className="section categories-section">
-        <div className="container">
-          <div className="section-heading center">
-            <span className="eyebrow">Browse by stream</span>
-            <h2>Choose your field of study</h2>
-            <p>Find projects that match your degree, department and interested domain.</p>
-          </div>
-          <div className="category-grid">
-            {categories.map((category) => {
-              const Icon = category.icon;
-              return (
-                <Link to={category.to} className="category-card" key={category.to}>
-                  <div className={`category-icon ${category.to.slice(1)}`}><Icon size={30} /></div>
-                  <span className="category-count">{category.project_count ? `${category.project_count} projects` : 'Browse projects'}</span>
-                  <h3>{category.title}</h3>
-                  <p>{category.text}</p>
-                  <span className="category-link">Explore projects <ArrowRight size={16} /></span>
-                </Link>
-              );
-            })}
-          </div>
-        </div>
-      </section>
-
-      <section className="section featured-section">
-        <div className="container">
-          <div className="section-heading split">
-            <div>
-              <span className="eyebrow">Handpicked for you</span>
-              <h2>Featured projects</h2>
-              <p>Popular final year projects selected by our faculty team.</p>
-            </div>
-            <Link className="btn btn-outline" to="/projects">View all projects <ArrowRight size={16} /></Link>
-          </div>
-          <div className="project-grid">
-            {featured.slice(0, 6).map((project) => <ProjectCard project={project} key={project.id} />)}
-          </div>
-        </div>
-      </section>
-
       <section className="section process-section">
         <div className="container">
           <div className="section-heading center">
