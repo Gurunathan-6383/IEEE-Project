@@ -40,7 +40,6 @@ export default function Footer() {
       </div>
       <div className="footer-bottom container">
         <span>© {new Date().getFullYear()} S3 Technologies, Madurai. All rights reserved.</span>
-        <Link to="/admin/login">Admin Login</Link>
       </div>
     </footer>
   );
