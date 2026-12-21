@@ -186,6 +186,22 @@ const schema = [
     password_hash VARCHAR(255) NOT NULL,
     created_at DATETIME DEFAULT CURRENT_TIMESTAMP
   ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci`,
+
+  `CREATE TABLE IF NOT EXISTS abstract_base_paper_requests (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    project_id INT NULL,
+    project_code VARCHAR(64) NULL,
+    project_name VARCHAR(200) NOT NULL,
+    name VARCHAR(150) NOT NULL,
+    email VARCHAR(190) NOT NULL,
+    mobile VARCHAR(30) NOT NULL,
+    college VARCHAR(200) NOT NULL,
+    submitted_at DATETIME NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    INDEX idx_abp_project (project_id),
+    INDEX idx_abp_email (email),
+    INDEX idx_abp_submitted (submitted_at),
+    FOREIGN KEY (project_id) REFERENCES projects(id) ON DELETE SET NULL
+  ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci`,
 ];
 
 const catalog = {
@@ -229,6 +245,22 @@ const catalog = {
       'Health Monitoring': ['IoT', 'Wearable Devices', 'Remote Monitoring', 'Mobile Health'],
       'Medical Technology': ['Medical Devices', 'Lab Automation', 'Healthcare Analytics'],
       'Hospital Management': ['Hospital Management', 'Appointment Systems', 'Electronic Health Records', 'Billing Systems'],
+    },
+  },
+  'application-projects': {
+    name: 'Application Projects',
+    description: 'Application, software and simulation projects for final year students.',
+    icon: 'code',
+    departments: {
+      'Application Projects': ['Dotnet', 'Java', 'Matlab', 'Python', 'VLSI', 'NS2', 'PHP', 'Android'],
+    },
+  },
+  'hardware-projects': {
+    name: 'Hardware Projects',
+    description: 'Embedded, IoT and power electronics hardware projects for final year students.',
+    icon: 'cpu',
+    departments: {
+      'Hardware Projects': ['Embedded', { name: 'IoT Based', slug: 'iot' }, 'Raspberry Pi', 'Power Electronics', 'Power System'],
     },
   },
 };
@@ -298,10 +330,12 @@ async function main() {
         departmentIds[`${catSlug}:${name}`] = result.insertId;
 
         let domainOrder = 0;
-        for (const domainName of domains) {
+        for (const domainEntry of domains) {
+          const domainName = typeof domainEntry === 'string' ? domainEntry : domainEntry.name;
+          const domainSlug = typeof domainEntry === 'string' ? slugify(domainEntry) : domainEntry.slug;
           const [domainResult] = await connection.query(
             'INSERT INTO domains (department_id, name, slug, sort_order) VALUES (?, ?, ?, ?)',
-            [result.insertId, domainName, slugify(domainName), domainOrder++],
+            [result.insertId, domainName, domainSlug, domainOrder++],
           );
           domainIds[`${catSlug}:${name}:${domainName}`] = domainResult.insertId;
         }

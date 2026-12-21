@@ -138,12 +138,15 @@ export default function CategoryPage() {
   const browseDomains = isDomainSection || pageCategory === 'arts-science';
   const allLabel = browseDomains ? 'All Domains' : 'All Departments';
   const allActive = isDomainSection ? !activeDomain : !deptSlug;
-  const domainChips = (category?.departments || []).flatMap((item) => (
-    (item.domains || []).map((domain) => ({
-      ...domain,
-      key: domain.id || `${item.slug}-${domain.slug}`,
-    }))
-  ));
+  const domainChips = (() => {
+    const seen = new Set();
+    return (category?.departments || []).flatMap((item) => (item.domains || [])).filter((domain) => {
+      const key = String(domain?.slug || '').trim().toLowerCase();
+      if (!key || seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+  })();
   const advancedHref = `/projects?category=${pageCategory}${deptSlug ? `&department=${deptSlug}` : ''}${activeDomain ? `&domain=${encodeURIComponent(activeDomain)}` : ''}${searchQuery ? `&q=${encodeURIComponent(searchQuery)}` : ''}`;
 
   return (
@@ -178,7 +181,7 @@ export default function CategoryPage() {
               <Link className={`chip ${allActive ? 'active' : ''}`} to={hrefWithQuery(`/${pageCategory}`)}>{allLabel}{countLabel(counts.categoryTotal, category?.project_count, true)}</Link>
               {isDomainSection
                 ? domainChips.map((item) => (
-                    <Link className={`chip ${activeDomain === item.slug ? 'active' : ''}`} to={hrefWithQuery(`/${pageCategory}/${item.slug}`)} key={item.key}>{item.name}{countLabel(countValue(counts.domainCounts, item, COUNT_ALIASES.domain), item.project_count, true)}</Link>
+                    <Link className={`chip ${activeDomain === item.slug ? 'active' : ''}`} to={hrefWithQuery(`/${pageCategory}/${item.slug}`)} key={item.slug}>{item.name}{countLabel(countValue(counts.domainCounts, item, COUNT_ALIASES.domain), item.project_count, true)}</Link>
                   ))
                 : (category?.departments || []).map((item) => (
                     <Link className={`chip ${deptSlug === item.slug ? 'active' : ''}`} to={hrefWithQuery(`/department/${pageCategory}/${item.slug}`)} key={item.id || item.slug}>{item.name}{countLabel(countValue(counts.departmentCounts, item, COUNT_ALIASES.department), item.project_count, true)}</Link>

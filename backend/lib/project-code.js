@@ -54,6 +54,7 @@ const DOMAIN_PREFIXES = new Map([
   ['android', 'AN'],
   ['embedded', 'EM'],
   ['iot', 'IOT'],
+  ['iot-based', 'IOT'],
   ['raspberry-pi', 'RS'],
   ['power-electronics', 'PE'],
   ['power-system', 'PS'],

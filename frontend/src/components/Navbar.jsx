@@ -25,6 +25,7 @@ const DOMAIN_MENU_LABELS = {
   android: 'Android Projects',
   embedded: 'Embedded Projects',
   iot: 'IoT Based Projects',
+  'iot-based': 'IoT Based Projects',
   'raspberry-pi': 'Raspberry Pi Projects',
   'power-electronics': 'Power Electronics',
   'power-system': 'Power System',
@@ -122,9 +123,15 @@ export default function Navbar() {
               const isOpen = openMenu === menu.key;
               const departments = menu.category?.departments || [];
               const isDomainMenu = menu.kind === 'domains';
-              const domains = departments.flatMap((department) => (
-                (department.domains || []).map((domain) => ({ ...domain, key: `${department.id || department.slug}-${domain.slug}` }))
-              ));
+              const domains = (() => {
+                const seen = new Set();
+                return departments.flatMap((department) => (department.domains || [])).filter((domain) => {
+                  const key = String(domain?.slug || '').trim().toLowerCase();
+                  if (!key || seen.has(key)) return false;
+                  seen.add(key);
+                  return true;
+                });
+              })();
               return (
                 <div
                   className={`nav-dropdown ${isOpen ? 'open' : ''}`}
@@ -153,7 +160,7 @@ export default function Navbar() {
                       <div className={`dropdown-grid ${isDomainMenu ? 'dropdown-grid-two' : ''}`}>
                         {isDomainMenu
                           ? domains.map((domain) => (
-                              <Link key={domain.key} to={`/${menu.key}/${domain.slug}`} className="dropdown-item">
+                              <Link key={domain.slug} to={`/${menu.key}/${domain.slug}`} className="dropdown-item">
                                 {domainLabel(domain)}
                               </Link>
                             ))

@@ -52,6 +52,20 @@ async function main() {
   try {
     await connection.beginTransaction();
 
+    const [[categoryMax]] = await connection.query(
+      'SELECT COALESCE(MAX(id), 0) AS max_id FROM categories'
+    );
+    const [[departmentMax]] = await connection.query(
+      'SELECT COALESCE(MAX(id), 0) AS max_id FROM departments'
+    );
+    const [[domainMax]] = await connection.query(
+      'SELECT COALESCE(MAX(id), 0) AS max_id FROM domains'
+    );
+
+    let nextCategoryId = Number(categoryMax.max_id) + 1;
+    let nextDepartmentId = Number(departmentMax.max_id) + 1;
+    let nextDomainId = Number(domainMax.max_id) + 1;
+
     for (const [categorySlug, category] of Object.entries(CATALOG)) {
       let categoryId;
 
@@ -63,11 +77,12 @@ async function main() {
       if (existingCategory) {
         categoryId = existingCategory.id;
       } else {
-        const [result] = await connection.query(
-          'INSERT INTO categories (name, slug, sort_order) VALUES (?, ?, ?)',
-          [category.name, categorySlug, 10],
+        categoryId = nextCategoryId++;
+
+        await connection.query(
+          'INSERT INTO categories (id, name, slug, sort_order) VALUES (?, ?, ?, ?)',
+          [categoryId, category.name, categorySlug, 10],
         );
-        categoryId = result.insertId;
       }
 
       for (const [departmentName, domainNames] of Object.entries(category.departments)) {
@@ -82,13 +97,14 @@ async function main() {
         if (existingDepartment) {
           departmentId = existingDepartment.id;
         } else {
-          const [result] = await connection.query(
+          departmentId = nextDepartmentId++;
+
+          await connection.query(
             `INSERT INTO departments
-              (category_id, name, slug, sort_order)
-             VALUES (?, ?, ?, ?)`,
-            [categoryId, departmentName, departmentSlug, 10],
+              (id, category_id, name, slug, sort_order)
+             VALUES (?, ?, ?, ?, ?)`,
+            [departmentId, categoryId, departmentName, departmentSlug, 10],
           );
-          departmentId = result.insertId;
         }
 
         for (const domainName of domainNames) {
@@ -100,11 +116,13 @@ async function main() {
           );
 
           if (!existingDomain) {
+            const domainId = nextDomainId++;
+
             await connection.query(
               `INSERT INTO domains
-                (department_id, name, slug, sort_order)
-               VALUES (?, ?, ?, ?)`,
-              [departmentId, domainName, domainSlug, 10],
+                (id, department_id, name, slug, sort_order)
+               VALUES (?, ?, ?, ?, ?)`,
+              [domainId, departmentId, domainName, domainSlug, 10],
             );
           }
         }
@@ -112,8 +130,12 @@ async function main() {
     }
 
     await connection.commit();
+
     console.log('Application and Hardware sections prepared successfully.');
     console.log('Existing categories, departments and domains preserved.');
+    console.log('Next category ID:', nextCategoryId);
+    console.log('Next department ID:', nextDepartmentId);
+    console.log('Next domain ID:', nextDomainId);
   } catch (error) {
     await connection.rollback();
     throw error;

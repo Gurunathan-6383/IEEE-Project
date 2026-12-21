@@ -129,15 +129,50 @@ router.get('/catalog', async (req, res) => {
       ALWAYS_VISIBLE_CATEGORY_SLUGS,
     );
 
-    const catalog = categories.map((category) => ({
-      ...category,
-      departments: departments
-        .filter((department) => department.category_id === category.id)
-        .map((department) => ({
-          ...department,
-          domains: domains.filter((domain) => domain.department_id === department.id),
-        })),
-    }));
+    const uniqueBySlug = (items) => {
+      const map = new Map();
+      const order = [];
+      for (const item of items || []) {
+        const key = String(item?.slug || '').trim().toLowerCase();
+        if (!key) continue;
+        if (!map.has(key)) {
+          map.set(key, item);
+          order.push(key);
+        } else {
+          const prev = map.get(key);
+          const prevCount = Number(prev?.project_count || 0);
+          const nextCount = Number(item?.project_count || 0);
+          if (nextCount > prevCount) map.set(key, { ...prev, ...item, project_count: nextCount });
+        }
+      }
+      return order.map((key) => map.get(key));
+    };
+
+    const catalog = uniqueBySlug(categories).map((category) => {
+      const categoryDepartments = uniqueBySlug(
+        departments.filter((department) => department.category_id === category.id),
+      );
+      const seenDomains = new Map();
+      return {
+        ...category,
+        departments: categoryDepartments.map((department) => {
+          const deptDomains = uniqueBySlug(domains.filter((domain) => domain.department_id === department.id));
+          const uniqueDomains = [];
+          for (const domain of deptDomains) {
+            const key = String(domain?.slug || '').trim().toLowerCase();
+            if (!key) continue;
+            if (!seenDomains.has(key)) {
+              seenDomains.set(key, domain);
+              uniqueDomains.push(domain);
+            } else {
+              const prev = seenDomains.get(key);
+              prev.project_count = Number(prev.project_count || 0) + Number(domain.project_count || 0);
+            }
+          }
+          return { ...department, domains: uniqueDomains };
+        }),
+      };
+    });
 
     res.json({ categories: catalog });
   } catch (error) {
