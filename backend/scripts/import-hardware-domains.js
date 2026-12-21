@@ -526,11 +526,17 @@ async function main(){
       resolved.push({ cfg, cat, dept, domain: domainRows[0] });
     }
 
-    if (!dryRun && !hasSourceCodeColumn) {
-      await conn.query('ALTER TABLE projects ADD COLUMN source_code VARCHAR(64) NULL');
-    } else if (dryRun && !hasSourceCodeColumn) {
-      console.log('NOTE: projects.source_code column does not exist yet (would be added during live import).');
+    if (!hasSourceCodeColumn) {
+      console.log('NOTE: projects.source_code column does not exist. The script will continue without altering the projects table; source_code will be omitted from inserts/selects.');
     }
+
+    // TiDB production may not have AUTO_INCREMENT on projects.id; assign explicit IDs.
+    const [[idRow]] = await conn.query('SELECT COALESCE(MAX(id), 0) AS max_id FROM projects');
+    let nextProjectId = Number(idRow.max_id) + 1;
+    if (!Number.isInteger(nextProjectId) || nextProjectId < 1) {
+      throw new Error(`Invalid next project id computed from projects table: ${idRow.max_id}`);
+    }
+    console.log(`${dryRun ? '[DRY-RUN] ' : ''}Starting project id: ${nextProjectId} (current MAX(id)=${idRow.max_id})`);
 
     for (const { cfg, cat, dept, domain } of resolved) {
       const records = parseLines(cfg.raw, cfg.prefix);
@@ -592,9 +598,8 @@ async function main(){
           const slug = `${slugify(title)}-${slugify(code)}`.slice(0,180);
           const price = priceFor(title, cfg.slug);
           try {
-            const [res] = await conn.query(
-              `INSERT INTO projects (
-                project_code,title,slug,category_id,department_id,domain_id,
+            const newId = nextProjectId;
+            const baseCols = `id,project_code,title,slug,category_id,department_id,domain_id,
                 short_description,description,technology,image_url,price,duration,project_level,
                 featured,status,created_at,updated_at,
                 abstract,problem_statement,existing_system,proposed_system,system_architecture,
@@ -607,10 +612,9 @@ async function main(){
                 base_paper_title,base_paper_authors,base_paper_journal,base_paper_year,base_paper_doi,
                 base_paper_summary,base_paper_contribution,conclusion,
                 base_paper_publisher,base_paper_publication,base_paper_keywords,base_paper_publication_type,
-                base_paper_citation,base_paper_pdf_url,base_paper_verified,base_paper_source,base_paper_abstract,
-                source_code
-              ) VALUES (${Array(66).fill('?').join(',')})`,
-              [code,title,slug,cat.id,dept.id,domain.id,
+                base_paper_citation,base_paper_pdf_url,base_paper_verified,base_paper_source,base_paper_abstract`;
+            const cols = hasSourceCodeColumn ? `${baseCols},source_code` : baseCols;
+            const baseVals = [newId,code,title,slug,cat.id,dept.id,domain.id,
                ctn.overview,ctn.overview,ctn.technology,null,price,'3 - 6 months','Final Year',
                0,1,now,now,
                ctn.overview,ctn.problem,ctn.existing,ctn.proposed,ctn.architecture,
@@ -623,13 +627,17 @@ async function main(){
                null,null,null,null,null,
                null,null,null,
                null,null,null,null,
-               null,null,0,null,null,
-               originalCode]
+               null,null,0,null,null];
+            const vals = hasSourceCodeColumn ? [...baseVals, originalCode] : baseVals;
+            await conn.query(
+              `INSERT INTO projects (${cols}) VALUES (${Array(vals.length).fill('?').join(',')})`,
+              vals
             );
+            nextProjectId = newId + 1; // increment only after a successful insert
             r.imported++;
-            r.generatedCodes.push({ originalCode, generatedCode: code, title, id: res.insertId });
+            r.generatedCodes.push({ originalCode, generatedCode: code, title, id: newId });
             assignedCodes.add(code);
-            existingByTitleAndSource.set(key, { id: res.insertId, project_code: code, title, source_code: originalCode });
+            existingByTitleAndSource.set(key, { id: newId, project_code: code, title, source_code: originalCode });
           } catch (e) {
             r.failed.push({ title, originalCode, generatedCode: code, error: e.message });
           }
@@ -668,11 +676,22 @@ async function main(){
       console.log(`${dryRun ? '[DRY-RUN] ' : ''}DOMAIN ${cfg.slug} (dept=${dept.slug}#${dept.id}, domain=${domain.slug}#${domain.id}): received=${r.received} imported=${r.imported} existing=${r.existing} dupTitles=${r.duplicateTitlesInInput.length} dupCodes=${r.duplicateOriginalCodesInInput.length} malformed=${r.malformedCodes.length} failed=${r.failed.length}`);
     }
 
+    const totals = report.reduce((acc, r) => {
+      acc.received += r.received;
+      acc.imported += r.imported;
+      acc.skipped_existing += r.existing;
+      acc.failed += r.failed;
+      return acc;
+    }, { received: 0, imported: 0, skipped_existing: 0, failed: 0 });
+    console.log('TOTALS:', JSON.stringify(totals));
     if (dryRun) console.log('DRY RUN ONLY: No projects were inserted, schema was not altered, and project_code_counters were not modified.');
     console.log(JSON.stringify(report, null, 2));
   } finally {
-    if (conn) await conn.end();
+    if (conn) {
+      try { await Promise.race([conn.end(), new Promise((resolve) => setTimeout(resolve, 5000))]); } catch (_) {}
+      try { conn.destroy(); } catch (_) {}
+    }
   }
 }
 
-main().catch(e=>{ console.error(e); process.exit(1); });
+main().then(() => process.exit(0)).catch(e=>{ console.error(e); process.exit(1); });

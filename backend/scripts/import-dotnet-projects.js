@@ -492,6 +492,14 @@ async function main() {
       ...dnCodes.map((r) => String(r.project_code)),
     ]);
 
+    // TiDB production may not have AUTO_INCREMENT on projects.id; assign explicit IDs.
+    const [[idRow]] = await connection.query('SELECT COALESCE(MAX(id), 0) AS max_id FROM projects');
+    let nextProjectId = Number(idRow.max_id) + 1;
+    if (!Number.isInteger(nextProjectId) || nextProjectId < 1) {
+      throw new Error(`Invalid next project id computed from projects table: ${idRow.max_id}`);
+    }
+    console.log(`${dryRun ? '[DRY-RUN] ' : ''}Starting project id: ${nextProjectId} (current MAX(id)=${idRow.max_id})`);
+
     const processItems = async (nextValueStart) => {
       let nextValue = nextValueStart;
       for (let i = 0; i < TITLES.length; i += 1) {
@@ -526,9 +534,10 @@ async function main() {
         const now = new Date();
         const slug = `${slugify(title)}-${slugify(code)}`.slice(0, 180);
 
-        const [result] = await connection.query(
+        const newId = nextProjectId;
+        await connection.query(
           `INSERT INTO projects (
-            project_code, title, slug, category_id, department_id, domain_id,
+            id, project_code, title, slug, category_id, department_id, domain_id,
             short_description, description, technology, image_url, price, duration, project_level,
             featured, status, created_at, updated_at,
             abstract, problem_statement, existing_system, proposed_system, system_architecture,
@@ -543,7 +552,7 @@ async function main() {
             base_paper_publisher, base_paper_publication, base_paper_keywords, base_paper_publication_type,
             base_paper_citation, base_paper_pdf_url, base_paper_verified, base_paper_source, base_paper_abstract
           ) VALUES (
-            ?, ?, ?, ?, ?, ?,
+            ?, ?, ?, ?, ?, ?, ?,
             ?, ?, ?, ?, ?, ?, ?,
             ?, ?, ?, ?,
             ?, ?, ?, ?, ?,
@@ -559,7 +568,7 @@ async function main() {
             ?, ?, ?, ?, ?
           )`,
           [
-            code, title, slug, category.id, department.id, domain.id,
+            newId, code, title, slug, category.id, department.id, domain.id,
             content.shortDescription, content.abstract, content.technology, null, price, '3 - 6 months', 'Final Year',
             0, 1, now, now,
             content.abstract, content.problemStatement, content.existingSystem, content.proposedSystem, 'Three-tier Dotnet application architecture with UI, business logic, and database layers.',
@@ -575,9 +584,10 @@ async function main() {
             null, null, 0, null, null,
           ]
         );
-        report.imported.push({ id: result.insertId, projectCode: code, title });
+        nextProjectId = newId + 1; // increment only after a successful insert
+        report.imported.push({ id: newId, projectCode: code, title });
         assignedCodes.add(code);
-        existingByTitle.set(key, { id: result.insertId, project_code: code, title });
+        existingByTitle.set(key, { id: newId, project_code: code, title });
       }
       return nextValue;
     };
