@@ -50,7 +50,6 @@ export default function Home() {
         <div className="hero-shape two" />
         <div className="container hero-inner">
           <div className="hero-copy">
-            <span className="hero-pill"><BadgeCheck size={16} /> Trusted by students across Madurai</span>
             <h1>Find Your Perfect <span>Final Year Project</span></h1>
             <p>Browse IEEE project ideas by degree, department and domain. Get complete source code, documentation and guided support from S3 Technologies, Madurai.</p>
             <form className="hero-search" onSubmit={search}>

@@ -140,7 +140,7 @@ textarea { resize: vertical; }
 .section-heading.split { display: flex; align-items: flex-end; justify-content: space-between; gap: 24px; }
 .section-heading h2 { font-size: clamp(28px, 3vw, 38px); letter-spacing: -0.02em; }
 .section-heading p { color: var(--muted); }
-.eyebrow { display: inline-block; color: var(--orange); font-size: 12px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
+.eyebrow { display: inline-block; color: var(--orange); font-size: 20px; font-weight: 800; letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 10px; }
 
 .category-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
 .category-card { position: relative; background: var(--bg); border: 1px solid var(--line); border-radius: var(--radius); padding: 30px; transition: 0.25s ease; }

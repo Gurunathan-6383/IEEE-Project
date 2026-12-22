@@ -178,7 +178,7 @@ export default function Navbar() {
             })}
 
             <Link className="nav-link" to="/contact">Contact Us</Link>
-            <a className="btn btn-buy" href="http://localhost:5173/projects">Buy Now</a>
+            <a className="btn btn-buy" href="https://final-year-project-e-commerce.vercel.app/projects">Buy Now</a>
           </nav>
         </div>
       </header>
