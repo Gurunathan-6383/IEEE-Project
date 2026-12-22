@@ -62,11 +62,6 @@ export default function Home() {
               <Link className="btn btn-orange" to="/projects">Explore Projects <ArrowRight size={17} /></Link>
               <a className="btn btn-ghost" href="https://wa.me/919789339435?text=Hi%2C%20I%20need%20help%20choosing%20an%20IEEE%20project" target="_blank" rel="noreferrer">Talk to an Expert</a>
             </div>
-            <div className="hero-stats">
-              <div><strong>{stats?.projects || '150+'}</strong><span>Projects</span></div>
-              <div><strong>{stats?.departments || '6'}</strong><span>Departments</span></div>
-              <div><strong>100%</strong><span>Guidance</span></div>
-            </div>
           </div>
           <div className="hero-visual">
             <img src="/images/coding.jpg" alt="Student working on a final year project" />

@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
 import logo from '../assets/brand/ieee-projects-madurai-logo.png';
-
 export default function Footer() {
   return (
     <footer className="site-footer">
@@ -10,7 +9,6 @@ export default function Footer() {
           <img src={logo} alt="IEEE Projects Madurai" />
           <p>Helping college students find the right final year project with complete guidance, source code and support.</p>
         </div>
-
         <div>
           <h4>Quick Links</h4>
           <ul className="footer-links">
@@ -23,14 +21,12 @@ export default function Footer() {
             <li><Link to="/contact">Contact Us</Link></li>
           </ul>
         </div>
-
         <div>
           <h4>Visit Us</h4>
           <p className="footer-address"><MapPin size={16} /> #43, First Floor, North Masi Street, (Opp to Krishnan Kovil), Subburaja Lorry Services Upstairs, Simmakkal, Madurai – 625001.</p>
           <p><Phone size={16} /> <a href="tel:9789339435">97893-39435</a> / <a href="tel:9629868306">96298-68306</a></p>
           <p><Clock size={16} /> Mon – Sat, 9:30 AM – 7:00 PM</p>
         </div>
-
         <div>
           <h4>Need Help?</h4>
           <p>Talk to our team to choose a project that matches your degree and domain.</p>
