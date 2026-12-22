@@ -179,7 +179,7 @@ textarea { resize: vertical; }
 .process-section { background: var(--bg); }
 .process-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
 .process-card { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; }
-.process-card > span { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 30px; font-weight: 800; color: #d7e7f8; }
+.process-card > span { font-family: 'Plus Jakarta Sans', sans-serif; font-size: 30px; font-weight: 800; color: #0e2946; }
 .process-card h3 { font-size: 16px; margin-top: 8px; }
 .process-card p { font-size: 13px; color: var(--muted); }
 
